@@ -985,3 +985,19 @@ Ten research requirements:
 - **Verification activities by Claude**: line references and recalculations only. None of this is human verification, and none is recorded as such.
 - **Case documents**: unchanged.
 - **Next steps**: the student works through Round 3; record only confirmed results; then Rounds 4–6, the 80-word statement and the Pledge explanation.
+
+### Continuation, same session (2026-12-14): Round 3 recorded, Round 4 prepared
+
+- **Student input (verbatim)**: "I have personally reviewed Sources H through O for Round 3. Record my confirmations against R3-01 through R3-23 where supported by my review. Distinguish personal confirmation from screenshot evidence, and retain any inaccessible sources or unresolved discrepancies." The student also asked for one consolidated checklist of every outstanding item after Round 6.
+- **Recorded**:
+  - R3-01 to R3-13 and R3-15 to R3-22 (21 checks), plus R2-19 and R2-20, recorded as confirmed by the student at source-group level.
+  - No screenshots were supplied for Round 3, so these confirmations rest on the student's statement alone; the workbook says so.
+  - No discrepancy and no inaccessible source were reported.
+- **Kept pending, with the reason**: R3-14 (a search of the case PDFs) and R3-23 (the no-invention reading of the Main Case). Both check the case itself, so the statement about Sources H–O does not cover them.
+- **Round 4 prepared**: 27 checks in groups P–Y (BCG/Jayatunga, FDA draft guidance, FDA drug-development steps and Zepbound label, cost-per-drug estimates, Deloitte, Jacobson, IQVIA, MELLODDY, privacy research, competition and portability), plus a label test (R4-27).
+  - Claude traced each expected passage to the local source copy or extracted PDF text, with page or line, and checked case PDF page numbers.
+  - The dollar years were confirmed in the sources: 2018 (Wouters), "2019 $ US" (RAND), 2013 (DiMasi abstract).
+- **Flagged for the student**:
+  - R4-12: the Supplement says the FDA "describes five steps", but the repository copy holds Steps 1–4 only; the student is asked to check the live FDA page.
+  - DiMasi [A14] was read only as an abstract.
+- **Case documents**: unchanged.

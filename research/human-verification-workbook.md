@@ -14,9 +14,9 @@
 | Round | Scope | Status |
 |---|---|---|
 | 1 | Financial figures and calculations | 11 of 13 human-verified (R1-01 to R1-06, R1-08 to R1-12); R1-07 prior range and R1-13 pending at the student's request |
-| 2 | AI investments, NVIDIA partnership, TuneLab, supercomputer | 17 of 32 confirmed by the student; 12 pending; 3 optional audio checks not done |
-| 3 | Leadership, organizational transformation, executive quotations | Prepared (23 checks in 8 source groups, plus R2-19 and R2-20 carried over); awaiting student |
-| 4 | Scientific evidence, drug-discovery economics, regulatory claims | Not started |
+| 2 | AI investments, NVIDIA partnership, TuneLab, supercomputer | 19 of 32 confirmed by the student (R2-19 and R2-20 in Round 3); 10 pending; 3 optional audio checks not done |
+| 3 | Leadership, organizational transformation, executive quotations | 21 of 23 confirmed by the student at group level (no screenshots), plus R2-19 and R2-20; R3-14 and R3-23 pending |
+| 4 | Scientific evidence, drug-discovery economics, regulatory claims | Prepared (27 checks in 10 source groups); awaiting student |
 | 5 | Source independence, bias, missing evidence, strategic interpretations | Not started |
 | 6 | Previously identified AI errors and their corrections | Not started |
 
@@ -213,8 +213,8 @@ When you check a passage, look at the verb as well as the number. "Is building",
 | R2-16 | Lilly said it "is building" a supercomputer "powered by more than 1,000 B300 GPUs" (MC §4, p. 3; AS §4.3, §5.1) | `is building`; `B300` | Lines 12, 14. Check the tense: **building**, not built | ☑ **Student confirmed** (2026-12-14): supercomputer announcement ("is building"; B300 GPUs). No screenshot |
 | R2-17 | "the most powerful supercomputer owned and operated by a pharmaceutical company" (MC §1, p. 1; AS §4.3) | `owned and operated` | Line 12. This is the company's claim; no independent benchmark was found | ☑ **Student confirmed** (2026-12-14): ownership ("owned and operated"). No screenshot |
 | R2-18 | Some proprietary models would be offered through TuneLab (MC §4, p. 3) | `TuneLab` | Line 16 | ☑ **Student confirmed** (2026-12-14): intended capabilities (models offered through TuneLab). No screenshot |
-| R2-19 | Fuchs: "Lilly is shifting from using AI as a tool to embracing it as a scientific collaborator" (AS §4.1) | `scientific collaborator` | Line 22 | ⏳ **Pending**: Fuchs quotation not named in the student's confirmation; it is carried into Round 3 |
-| R2-20 | Rau: "As a 150-year-old medicine company, one of our most powerful assets is decades of data." (AS §4.4) | `decades of data` | Line 18 | ⏳ **Pending**: Rau quotation not named in the student's confirmation; it is carried into Round 3 |
+| R2-19 | Fuchs: "Lilly is shifting from using AI as a tool to embracing it as a scientific collaborator" (AS §4.1) | `scientific collaborator` | Line 22 | ☑ **Student confirmed** (2026-12-14) in Round 3, Group J: group-level statement covering Sources H–O. The requested screenshot was not supplied |
+| R2-20 | Rau: "As a 150-year-old medicine company, one of our most powerful assets is decades of data." (AS §4.4) | `decades of data` | Line 18 | ☑ **Student confirmed** (2026-12-14) in Round 3, Group J: group-level statement covering Sources H–O. The requested screenshot was not supplied |
 | R2-21 | Absence: no cost and no completion date stated (AS §5.1, p. 5) | `cost`, `$`, `complete`, `operational`, `2026` | None expected | ⏳ **Pending**: the absence of a cost or completion date has not been reported |
 | R2-22 | "developed in partnership with NVIDIA [Q3]" (MC §4, p. 3) | In the **Q3 release** you already checked, search `supercomputer` | Q3 release line 416, announcement title: "Lilly partners with NVIDIA to build the industry's most powerful AI supercomputer …" | ⏳ **Pending**: the cross-check of the Q3 announcement title has not been reported |
 
@@ -277,7 +277,8 @@ Also confirm that no sentence says any of these had produced a scientific or fin
 - **Confirmed by the student, at source-group level, in the student's words:** R2-01 to R2-06, R2-09 to R2-12, R2-14, R2-16 to R2-18, R2-23, R2-24, R2-27. That is 17 checks.
 - **Screenshot evidence:** 4 screenshots of NVIDIA's copy of the joint release (Group A). There are no screenshots for Groups B to F.
 - **Excluded from the evidence:** one image the student supplied, a diagram titled "Understand what Lilly is trying to build". It is not part of any cited source.
-- **Pending:** R2-07 (the student has not confirmed the quotation; **VD02 is unresolved**, Lilly's copy not checked), R2-08, R2-13, R2-15, R2-19 to R2-22, R2-25, R2-26, R2-28, R2-32.
+- **Pending:** R2-07 (the student has not confirmed the quotation; **VD02 is unresolved**, Lilly's copy not checked), R2-08, R2-13, R2-15, R2-21, R2-22, R2-25, R2-26, R2-28, R2-32.
+- **Update from Round 3:** R2-19 and R2-20 were confirmed by the student in Group J, without screenshots.
 - **Optional audio checks, not verified:** R2-29 to R2-31.
 
 ---
@@ -300,10 +301,10 @@ https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.ht
 
 | ID | Case wording (document, section, PDF page) | Search for | Expected | Result |
 |---|---|---|---|---|
-| R3-01 | "By early 2025 Ricks had spent 28 years at Lilly, including as president of its Lilly Bio-Medicines business, and had been chief executive since 2017" (MC §3, p. 2) | `Ricks` in the executive officers section (Part I) | Ricks: "Chair, President, and Chief Executive Officer (CEO) (since 2017)"; earlier "senior vice president and president, Lilly Bio-Medicines"; 28 years with Lilly as of the filing | ☐ |
-| R3-02 | Rau "joined from Apple in 2021 as executive vice president and chief information and digital officer" (MC §3, p. 2; AS §4.5, "since 2021") | `Rau`; `Apple` | "Executive Vice President and Chief Information and Digital Officer (since 2021)"; earlier at Apple, 2011 to 2021 | ☐ |
-| R3-03 | Lilly's annual report "lists "data leakage" among the possible unintended consequences of AI" (MC §5, p. 4) | `data leakage` | Risk factor: "…use of AI technologies could lead to unintended consequences, such as data leakage, …" | ☐ |
-| R3-04 | "The algorithms and models utilized in AI systems may have limitations, including biases, errors, or inability to handle certain data types" (AS §4.4, p. 3) | `biases, errors` | The same words, in the risk factor headed "Our use of artificial intelligence (AI) or other emerging technologies could adversely impact our business and financial results." **This is the first full-text check of this quotation**: Claude read it only as an excerpt | ☐ |
+| R3-01 | "By early 2025 Ricks had spent 28 years at Lilly, including as president of its Lilly Bio-Medicines business, and had been chief executive since 2017" (MC §3, p. 2) | `Ricks` in the executive officers section (Part I) | Ricks: "Chair, President, and Chief Executive Officer (CEO) (since 2017)"; earlier "senior vice president and president, Lilly Bio-Medicines"; 28 years with Lilly as of the filing || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-02 | Rau "joined from Apple in 2021 as executive vice president and chief information and digital officer" (MC §3, p. 2; AS §4.5, "since 2021") | `Rau`; `Apple` | "Executive Vice President and Chief Information and Digital Officer (since 2021)"; earlier at Apple, 2011 to 2021 || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-03 | Lilly's annual report "lists "data leakage" among the possible unintended consequences of AI" (MC §5, p. 4) | `data leakage` | Risk factor: "…use of AI technologies could lead to unintended consequences, such as data leakage, …" || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-04 | "The algorithms and models utilized in AI systems may have limitations, including biases, errors, or inability to handle certain data types" (AS §4.4, p. 3) | `biases, errors` | The same words, in the risk factor headed "Our use of artificial intelligence (AI) or other emerging technologies could adversely impact our business and financial results." **This is the first full-text check of this quotation**: Claude read it only as an excerpt || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
 
 ### Group I: pharmaphorum, "Lilly names Thomas Fuchs as its first chief AI officer," Oct 9, 2024 [A26]
 https://pharmaphorum.com/news/lilly-names-thomas-fuchs-its-first-chief-ai-officer
@@ -312,10 +313,10 @@ The full text is held locally but not committed: `sources/_restricted/2024-10-09
 
 | ID | Case wording | Search for | Expected (local line) | Result |
 |---|---|---|---|---|
-| R3-05 | Fuchs became Lilly's first chief AI officer (MC §1, p. 1; §3, p. 2). The AS timeline says he was "reported … to start later that month", and AS §7.2 says his exact dates are unconfirmed | `first chief AI officer` | Line 98 | ☐ |
-| R3-06 | "previously a dean for AI and human health at Mount Sinai and founder of the cancer-diagnostics start-up Paige.AI" (MC §3, p. 2) | `Mount Sinai`; `Paige` | Lines 105, 109 | ☐ |
-| R3-07 | Mandate: "vision, strategic direction, and overall leadership of AI initiatives across Lilly, including drug discovery, clinical trials, manufacturing, commercial activities and internal functions." (AS §4.5, p. 4). The MC §3 quotes the last part | `strategic direction` | Line 104. Check the words exactly | ☐ |
-| R3-08 | He would work "alongside" Rau; public sources did not say who reports to whom (MC §3, p. 2; AS §4.5) | `alongside` | Line 111. Also confirm the article **does not** give a reporting line | ☐ |
+| R3-05 | Fuchs became Lilly's first chief AI officer (MC §1, p. 1; §3, p. 2). The AS timeline says he was "reported … to start later that month", and AS §7.2 says his exact dates are unconfirmed | `first chief AI officer` | Line 98 || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-06 | "previously a dean for AI and human health at Mount Sinai and founder of the cancer-diagnostics start-up Paige.AI" (MC §3, p. 2) | `Mount Sinai`; `Paige` | Lines 105, 109 || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-07 | Mandate: "vision, strategic direction, and overall leadership of AI initiatives across Lilly, including drug discovery, clinical trials, manufacturing, commercial activities and internal functions." (AS §4.5, p. 4). The MC §3 quotes the last part | `strategic direction` | Line 104. Check the words exactly || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-08 | He would work "alongside" Rau; public sources did not say who reports to whom (MC §3, p. 2; AS §4.5) | `alongside` | Line 111. Also confirm the article **does not** give a reporting line || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
 
 ### Group J: the Fuchs and Rau quotations in the supercomputer release [A3]
 These are **R2-19 and R2-20**, still pending from Round 2. Use the same PR Newswire link:
@@ -336,12 +337,12 @@ The full text is held locally but not committed: `sources/_restricted/2025-09-04
 
 | ID | Case paraphrase | Search for | Source says (local line) | Result |
 |---|---|---|---|---|
-| R3-09 | Lilly should "buy tools that accelerate its work and build what differentiates it, chiefly decades of experimental data, including on molecules that failed" (MC §3, p. 2; §6, p. 4; AS §4.5, p. 3) | `differentiates` | Line 102: "we should buy what accelerates us and build what differentiates us … decades of data … All the molecules that didn't work are enormously valuable" | ☐ |
-| R3-10 | An internal registry tracked hundreds of AI projects; riskier uses were reviewed by compliance, legal and cybersecurity (MC §3; §6, p. 4; AS §4.5) | `registry` | Line 96: "an AI registry which actually tracks all our AI projects, so the hundreds and hundreds and hundreds of projects … depending on the risk … compliance, legal, cyber security" | ☐ |
-| R3-11 | Discovery chemists had to be brought on board through consensus building and explanation (MC §3; §5, p. 4; AS §4.5) | `chemists` | Line 56: "you really need, for example, discovery, the chemists on board … consensus building, a lot of explaining what AI can do and what it cannot do" | ☐ |
-| R3-12 | He described the industry as at a tipping point while acknowledging that examples of AI-designed drugs remain few (AS §4.2, p. 3; §7.1) | `tipping point` | Line 62: "We are at the tipping point … there are very few examples out there" | ☐ |
-| R3-13 | End-to-end AI drug generation "would not arrive in the next two or three years," with ten years mentioned as a possible horizon (AS §4.2, p. 3). This is paraphrased, so there should be no quotation marks in the case | `two, three years` | Line 109: "We are not there yet, and it will not be in the next two, three years. In 10 years, yes, maybe sooner, maybe later." | ☐ |
-| R3-14 | Reading check: search the three case PDFs for `tipping point` and `registry`. Neither should appear inside quotation marks attributed to Fuchs | — | — | ☐ |
+| R3-09 | Lilly should "buy tools that accelerate its work and build what differentiates it, chiefly decades of experimental data, including on molecules that failed" (MC §3, p. 2; §6, p. 4; AS §4.5, p. 3) | `differentiates` | Line 102: "we should buy what accelerates us and build what differentiates us … decades of data … All the molecules that didn't work are enormously valuable" || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-10 | An internal registry tracked hundreds of AI projects; riskier uses were reviewed by compliance, legal and cybersecurity (MC §3; §6, p. 4; AS §4.5) | `registry` | Line 96: "an AI registry which actually tracks all our AI projects, so the hundreds and hundreds and hundreds of projects … depending on the risk … compliance, legal, cyber security" || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-11 | Discovery chemists had to be brought on board through consensus building and explanation (MC §3; §5, p. 4; AS §4.5) | `chemists` | Line 56: "you really need, for example, discovery, the chemists on board … consensus building, a lot of explaining what AI can do and what it cannot do" || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-12 | He described the industry as at a tipping point while acknowledging that examples of AI-designed drugs remain few (AS §4.2, p. 3; §7.1) | `tipping point` | Line 62: "We are at the tipping point … there are very few examples out there" || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-13 | End-to-end AI drug generation "would not arrive in the next two or three years," with ten years mentioned as a possible horizon (AS §4.2, p. 3). This is paraphrased, so there should be no quotation marks in the case | `two, three years` | Line 109: "We are not there yet, and it will not be in the next two, three years. In 10 years, yes, maybe sooner, maybe later." || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-14 | Reading check: search the three case PDFs for `tipping point` and `registry`. Neither should appear inside quotation marks attributed to Fuchs | — | — || ⏳ **Pending**: this is a search of the case PDFs, not of a source; the student's statement covered Sources H–O only |
 
 ### Group L: Ricks on T. Rowe Price's *The Angle*, Nov 19, 2025 [A11]: the publisher's transcript
 https://www.troweprice.com/financial-intermediary/lu/en/lp/the-angle-podcast/the-long-view-eli-lilly.html
@@ -350,9 +351,9 @@ The full text is held locally but not committed: `sources/_restricted/2025-11-19
 
 | ID | Case wording | Search for | Expected (local line) | Result |
 |---|---|---|---|---|
-| R3-15 | "And here it's kind of I think we're it's early innings. We don't have big breakthroughs. But, you know, maybe someday I think we're investing in this Nvidia supercomputer to build, like, foundational models for science, which is a big training exercise. We have a lot of data that's not in the public domain." (AS §4.2, p. 2) | `early innings` | Line 380. The disfluencies are **in the published transcript** and are kept on purpose; check word for word | ☐ |
-| R3-16 | Paraphrase: "Ricks called AI in science still early, with no major breakthroughs yet at Lilly, according to the publisher's transcript" (MC §1, p. 1) | (same passage) | The context is "how can we speed up science?" Is the paraphrase fair? | ☐ |
-| R3-17 | "So we have really clean data that you can just train, off the shelf, open source LLM, and ask it to predict what will happen next." (AS §4.5, p. 4) | `really clean data` | Line 376. The topic is **manufacturing** data, as the case's attribution says | ☐ |
+| R3-15 | "And here it's kind of I think we're it's early innings. We don't have big breakthroughs. But, you know, maybe someday I think we're investing in this Nvidia supercomputer to build, like, foundational models for science, which is a big training exercise. We have a lot of data that's not in the public domain." (AS §4.2, p. 2) | `early innings` | Line 380. The disfluencies are **in the published transcript** and are kept on purpose; check word for word || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-16 | Paraphrase: "Ricks called AI in science still early, with no major breakthroughs yet at Lilly, according to the publisher's transcript" (MC §1, p. 1) | (same passage) | The context is "how can we speed up science?" Is the paraphrase fair? || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-17 | "So we have really clean data that you can just train, off the shelf, open source LLM, and ask it to predict what will happen next." (AS §4.5, p. 4) | `really clean data` | Line 376. The topic is **manufacturing** data, as the case's attribution says || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
 
 **Optional:** the page may have audio. Listening to the "early innings" passage would also be an audio check.
 
@@ -363,7 +364,7 @@ The full text is held locally but not committed: `sources/_restricted/2025-10-30
 
 | ID | Case wording | How to check | Expected | Result |
 |---|---|---|---|---|
-| R3-18 | "On the October 30 earnings call, according to the transcript, analysts asked mainly about incretin medicines, pricing and the pipeline, and AI was not discussed" (MC §2, p. 2; AS §6) | Search `AI`, `artificial intelligence`, `NVIDIA`, `supercomputer`, `TuneLab`. Skim the analysts' questions | **Watch for the trap:** "AI" matches the website's menu ("Best AI Stocks"), a "Summarize with AI" button, a sidebar headline about an "AI Bubble" and the footer. None of these is part of the call. There should be no AI discussion between the operator's opening and closing | ☐ |
+| R3-18 | "On the October 30 earnings call, according to the transcript, analysts asked mainly about incretin medicines, pricing and the pipeline, and AI was not discussed" (MC §2, p. 2; AS §6) | Search `AI`, `artificial intelligence`, `NVIDIA`, `supercomputer`, `TuneLab`. Skim the analysts' questions | **Watch for the trap:** "AI" matches the website's menu ("Best AI Stocks"), a "Summarize with AI" button, a sidebar headline about an "AI Bubble" and the footer. None of these is part of the call. There should be no AI discussion between the operator's opening and closing || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
 
 ### Group N: Semafor, "How Paul Hudson runs Sanofi's AI 'Fight Club'," Sept 12, 2025 [F10]
 https://www.semafor.com/article/09/12/2025/how-paul-hudson-runs-sanofis-ai-fight-club
@@ -372,8 +373,8 @@ The full text is held locally but not committed: `sources/_restricted/2025-09-12
 
 | ID | Case wording | Search for | Expected (local line) | Result |
 |---|---|---|---|---|
-| R3-19 | Hudson argued that chief executives should not delegate AI strategy: "You don't delegate the revolution" (MC §7, p. 5; AS §4.6, p. 4). In the Supplement, peers who delegate to a digital officer are mistaken (§6) | `delegate the revolution`; `chief digital officer` | Lines 86–88. Hudson calls peers who hand AI strategy to their CDO "Idiots" | ☐ |
-| R3-20 | "what he called his "AI Fight Club," drawing one person from each major function" (MC §7, p. 5) | `Fight Club`; `each major function` | Lines 91, 94: "We just picked one person who didn't know anything about AI from each major function…" | ☐ |
+| R3-19 | Hudson argued that chief executives should not delegate AI strategy: "You don't delegate the revolution" (MC §7, p. 5; AS §4.6, p. 4). In the Supplement, peers who delegate to a digital officer are mistaken (§6) | `delegate the revolution`; `chief digital officer` | Lines 86–88. Hudson calls peers who hand AI strategy to their CDO "Idiots" || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-20 | "what he called his "AI Fight Club," drawing one person from each major function" (MC §7, p. 5) | `Fight Club`; `each major function` | Lines 91, 94: "We just picked one person who didn't know anything about AI from each major function…" || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
 
 ### Group O: Fortune, "CEO of pharma giant Sanofi says businesses should stop 'AI washing'," Nov 11, 2024 [F11]
 https://fortune.com/2024/11/11/sanofi-ceo-ai-washing-biopharma-companies-tech-implementation/
@@ -382,8 +383,8 @@ This may be paywalled. The full text is held locally but not committed: `sources
 
 | ID | Case wording | Search for | Expected (local line) | Result |
 |---|---|---|---|---|
-| R3-21 | "There is a lot of AI washing and CEOs talking about AI projects," (AS §4.6, p. 4; Supplement §6, p. 2) | `AI washing` | Line 44 | ☐ |
-| R3-22 | Sanofi "requires projects to pass an AI ethical review board" (Supplement §6, p. 2) | `ethical review` | Line 45: "Sanofi's AI ethical review board, which projects are required to go through" | ☐ |
+| R3-21 | "There is a lot of AI washing and CEOs talking about AI projects," (AS §4.6, p. 4; Supplement §6, p. 2) | `AI washing` | Line 44 || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
+| R3-22 | Sanofi "requires projects to pass an AI ethical review board" (Supplement §6, p. 2) | `ethical review` | Line 45: "Sanofi's AI ethical review board, which projects are required to go through" || ☑ **Student confirmed** (2026-12-14): group-level statement, "I have personally reviewed Sources H through O". No individual discrepancy reported. No screenshot |
 
 ### Round 3: the no-invention test
 R3-23 is a reading check of Main Case §§3 and 7. Confirm that the case:
@@ -393,4 +394,125 @@ R3-23 is a reading check of Main Case §§3 and 7. Confirm that the case:
 
 Lilly's leadership structure is described only from the 10-K and pharmaphorum, and the unknowns are stated as unknown. ☐ Confirmed ☐ Found an invention (quote it).
 
-**Round 3 summary.** To be completed after the student records results.
+**Result**: ⏳ Pending. This is a reading check of the Main Case, not of a source, so the student's statement on Sources H–O does not cover it.
+
+**Round 3 summary (2026-12-14).**
+- **Student's statement, verbatim:** "I have personally reviewed Sources H through O for Round 3." The student asked for confirmations to be recorded "where supported by my review".
+- **Confirmed by the student, at source-group level:** R3-01 to R3-13 and R3-15 to R3-22 (21 checks), plus R2-19 and R2-20 from Group J. No per-check results were reported, and no discrepancy was reported.
+- **Screenshot evidence:** none supplied for Round 3. The screenshots requested for Groups H, I, J, K, L and N were not provided. These confirmations therefore rest on the student's statement alone.
+- **Access:** the student did not report any source as inaccessible, including the possibly paywalled Fortune article (Group O).
+- **Pending:** R3-14 (search of the case PDFs) and R3-23 (no-invention reading check). Both check the case itself, not Sources H–O.
+
+---
+
+## Round 4: Scientific evidence, drug-discovery economics, regulatory claims
+
+**Why this round matters.** These claims frame whether Lilly's AI bet is reasonable. Three risks:
+1. A **forecast or interested source** being presented as a measured fact. BCG, Deloitte, IQVIA and Jacobson's firm all have a commercial interest.
+2. **Cost-per-drug estimates** being compared without their definitions.
+3. A **regulatory scope** being overstated. The FDA draft guidance excludes drug discovery.
+
+**How to work:** as in Round 3. Open each source once, search, and report results by check ID. Page numbers ("p.") for sources are PDF pages. "Line" means the local text file.
+
+### Group P: Jayatunga et al. (BCG), *Drug Discovery Today*, June 2024 [A22]
+https://doi.org/10.1016/j.drudis.2024.104009 (open access). Local copy: `sources/reports/2024-06_Jayatunga-BCG_DrugDiscoveryToday_AI-clinical-success.pdf`. **Screenshot to take:** the Phase I "21 were successful" passage.
+
+| ID | Case wording (document, section, PDF page) | Search for | Expected (source page) | Result |
+|---|---|---|---|---|
+| R4-01 | "21 of 24 AI-discovered molecules completing Phase I trials by December 2023 had succeeded, above historical averages" (MC §5, p. 3; AS p. 5) | `24 AI-discovered` | p. 2: "As of 2023 December, 24 AI-discovered molecules had completed Phase I trials, of which 21 were successful … 80–90%, which is substantially higher than historical industry averages" | ☐ |
+| R4-02 | "Phase II results were comparable to historical averages on a small sample" (MC §5, p. 3) | `limited sample`; `30–40%` | pp. 1–2: Phase II "40%, albeit on a limited sample size, comparable to historic industry averages"; "in line with historical industry averages of 30–40%" | ☐ |
+| R4-03 | "very much a preliminary analysis which, over time, will need to be confirmed" (MC §5, p. 3) | `preliminary analysis` | p. 2. Check word for word | ☐ |
+| R4-04 | Described as "BCG authors, whose firm sells AI advisory services" (MC §5, p. 3; AS p. 1) | `Boston Consulting Group` | p. 1: author affiliations are all BCG. The "sells AI advisory services" part is the case's characterization; judge whether it is fair | ☐ |
+| R4-05 | "Historical industry success rates cited in one review were about 40% to 65% in Phase I and 30% to 40% in Phase II, from separate studies" (Supplement §2, p. 1) | `65%`; `30–40%` | p. 2: Phase I historical averages "from 40% … to 55–65%"; Phase II "30–40%" | ☐ |
+
+### Group Q: FDA draft guidance, *Considerations for the Use of AI to Support Regulatory Decision-Making for Drug and Biological Products*, January 2025 [A13]
+https://www.fda.gov/media/184830/download. Local copy: `sources/reports/2025-01_FDA_Draft-Guidance_AI-Regulatory-Decision-Making.pdf`. **Screenshot to take:** the scope sentence excluding drug discovery.
+
+| ID | Case wording | Search for | Expected (source page) | Result |
+|---|---|---|---|---|
+| R4-06 | "does not address the use of AI models (1) in drug discovery" (Supplement §5, p. 3); "excludes drug discovery from its scope" (MC §5, p. 3) | `in drug discovery` | p. 6: "This guidance does not address the use of AI models (1) in drug discovery or (2) when used for …". Check that the case does not drop the second exclusion in a way that changes the meaning | ☐ |
+| R4-07 | Machine learning: "a set of techniques that can be used to train AI algorithms to improve performance at a task based on data" (Supplement §3, p. 1) | `set of techniques` | p. 5 | ☐ |
+| R4-08 | A "risk-based framework for establishing an AI model's credibility for a defined context of use" (Supplement §5, p. 3) | `risk-based credibility`; `context of use` | pp. 5–8: "risk-based credibility assessment framework" | ☐ |
+| R4-09 | The document is a **draft** guidance, not a final rule (Supplement §5; AS bibliography) | `Draft` on the cover page | p. 1 | ☐ |
+
+### Group R: FDA, *The Drug Development Process*, Steps 1–4 [F14] and Zepbound label [F12]
+Steps: https://www.fda.gov/patients/drug-development-process (Step 3 is https://www.fda.gov/patients/drug-development-process/step-3-clinical-research). Local copy: `sources/regulatory/2018-01-04_FDA_Drug-Development-Process_steps1-4.txt`.
+Label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217806s003lbl.pdf
+
+| ID | Case wording | Search for | Expected | Result |
+|---|---|---|---|---|
+| R4-10 | Phase 1 "20 to 100 volunteers"; Phase 2 "up to several hundred patients"; Phase 3 "300 to 3,000 patients over one to four years" (Supplement §4, p. 1) | `20 to 100`; `several hundred`; `300 to 3,000` | Lines 130, 139, 147 (Step 3 page). Also check "1 to 4 years" for Phase 3 | ☐ |
+| R4-11 | NDA must "demonstrate that a drug is safe and effective for its intended use" (Supplement glossary, p. 3) | `safe and effective` | Line 220 (Step 4 page): "…for its intended use in the population studied" | ☐ |
+| R4-12 | "The FDA describes five steps" (Supplement §4, p. 1). The repository copy holds Steps 1–4 only | the Drug Development Process landing page | **Check that the FDA page lists five steps.** If it does not, report it: this would be a factual discrepancy | ☐ |
+| R4-13 | Zepbound is tirzepatide "approved for chronic weight management" (MC §2, p. 2) | `chronic weight management` in the label's Indications | Label p. 1 | ☐ |
+
+### Group S: Cost per approved drug: Wouters [F08], RAND [F09], DiMasi [A14]
+- Wouters, *JAMA* 2020: https://pmc.ncbi.nlm.nih.gov/articles/PMC7054832/
+- RAND: https://www.rand.org/news/press/2025/01/07.html. It returned 403 to automation, but should open in your browser. The full study is in *JAMA Network Open* 8(1):e2453275.
+- DiMasi, *J. Health Econ.* 2016: https://doi.org/10.1016/j.jhealeco.2016.01.012. **Only the abstract was read** (T2); the full paper is paywalled.
+
+| ID | Case wording | Search for | Expected | Result |
+|---|---|---|---|---|
+| R4-14 | Wouters: median "$985 million in 2018 dollars", counting failures and the cost of capital, from public filings that over-represent smaller firms (Supplement §2, p. 1) | `985` | Key Points / Abstract: "median capitalized research and development cost per product was $985 million, counting expenditures on failed trials". Check "2018 US dollars", and the limitation on smaller firms | ☐ |
+| R4-15 | RAND: median "$708 million" and mean "$1.31 billion in 2019 dollars" (Supplement §2, p. 1; AS p. 5) | `708`; `1.31` | Key Points of the JAMA Netw Open paper: "Median and mean costs per 2019 new approved drug were $708 million and $1.31 billion". Methods: SEC filings "(in 2019 $ US)". Also in the RAND release | ☐ |
+| R4-16 | DiMasi: "$2.56 billion, in 2013 dollars", from "confidential data supplied by ten companies" (Supplement §2, p. 1) | `2,558`; `10 firms` (abstract) | Abstract: $2,558 million (rounded to $2.56 billion); survey of 10 firms. Check "2013 dollars" | ☐ |
+| R4-17 | "Each answers a slightly different question; they are not a range" (Supplement §2, p. 1) | (reading check) | Do the three definitions in R4-14 to R4-16 actually differ? | ☐ |
+
+### Group T: Deloitte, *Measuring the return from pharmaceutical innovation*, 15th ed., March 2025 [A27]
+https://www.deloitte.com/content/dam/assets-shared/docs/industries/life-sciences-health-care/2025/deloitte-measuring-return-from-pharmaceutical-innovation-2025.pdf
+
+| ID | Case wording | Search for | Expected (source page) | Result |
+|---|---|---|---|---|
+| R4-18 | Top-20 cohort forecast IRR "5.9% … for 2024, falling to 3.8% when GLP-1 drugs … were excluded"; "estimates for the group as a whole, not measures of Lilly's own returns" (MC §2, p. 2; AS p. 6) | `5.9 per cent`; `3.8` | p. 3: "forecast internal rate of return (IRR) has increased to 5.9 per cent"; p. 8: excluding GLP-1s "reduces the IRR to 3.8 per cent for 2024". "Top 20" is on p. 3. Note the label: **forecast** | ☐ |
+
+### Group U: Jacobson, *npj Drug Discovery*, June 4, 2025 [A24]
+https://doi.org/10.1038/s44386-025-00013-6 (open access)
+
+| ID | Case wording | Search for | Expected (local line) | Result |
+|---|---|---|---|---|
+| R4-19 | "nearly 95% failure rate between Phase 1 and BLA"; the author's "firm advocates a particular AI approach" (Supplement §2, p. 1; AS p. 5) | `95%` | Line 29. Check the author's affiliation and competing-interests statement | ☐ |
+| R4-20 | Most AI-first molecules in the clinic act on "previously established targets" (Supplement §3, p. 2) | `previously established` | Line 35 | ☐ |
+
+### Group V: IQVIA [A28, A29]
+- Press release, April 15, 2025: https://www.iqvia.com/newsroom/2025/04/stabilization-and-improvement-seen-in-multiple-key-biopharma
+- Webinar deck: https://www.iqvia.com/-/media/iqvia/pdfs/events/presentation_global-meds-webinar_public.pdf
+
+| ID | Case wording | Search for | Expected | Result |
+|---|---|---|---|---|
+| R4-21 | Excluding the 2020–21 pandemic peaks, biopharma funding "reached a 10-year high of $102 billion in 2024" (Supplement §2, p. 1; AS p. 6) | `102 billion` | Release line 27. Check the "excluding pandemic" qualification | ☐ |
+| R4-22 | Global medicine spending of "$2.4Tn by 2029" at list prices (Supplement §2, p. 1) | `2.4Tn` | Deck p. 4: "reaching $2.4Tn by …". Check "list prices" (or invoice-level), and the label: **forecast** | ☐ |
+
+### Group W: MELLODDY, *J. Chem. Inf. Model.* 2024 [A23]
+https://pubs.acs.org/doi/10.1021/acs.jcim.3c00799. It returned 403 to automation; if it blocks you too, search PubMed Central for "MELLODDY" (open-access copy).
+
+| ID | Case wording | Search for | Expected (local line) | Result |
+|---|---|---|---|---|
+| R4-23 | Ten pharmaceutical companies, "Lilly not among them"; gains for most partners, "with returns that flattened as data was added"; "real but saturating gains" (Supplement §3, p. 2; MC §5, p. 4; AS p. 6) | `10 pharma partners`; `saturating` | Line 43: the ten partners listed (no Lilly); line 31: "continued to boost predictive performance, albeit with a saturating return" | ☐ |
+
+### Group X: Privacy limits of federated learning [F03, F04, F05]
+- Pejó et al. 2022: https://arxiv.org/abs/2205.06506
+- Krüger et al. 2025: https://pmc.ncbi.nlm.nih.gov/articles/PMC11948693/
+- Zhu, Liu, Han 2019: https://arxiv.org/abs/1906.08935
+
+| ID | Case wording | Search for | Expected | Result |
+|---|---|---|---|---|
+| R4-24 | Shared updates "can reveal information about the underlying training data" [F05]; the risk "applies to collaborative drug discovery" [F03]; published models "can reveal whether a given molecule was in their training set" [F04]; defenses "typically cost some accuracy" [F03] (Supplement §3, p. 2; MC §5, p. 4) | F05 abstract: `private training data`; F04 abstract: `membership inference`; F03: `accuracy` | F05: "it is possible to obtain the private training data from the publicly shared gradients"; F04 abstract; F03 pp. 2–4 ("accuracy drop", "accuracy degradation") | ☐ |
+
+### Group Y: Competition and portability [F01, F02]
+- Autorité de la concurrence press release, June 28, 2024: https://www.autoritedelaconcurrence.fr/en/press-release/generative-artificial-intelligence-autorite-issues-its-opinion-competitive
+- Davis et al.: https://arxiv.org/abs/2402.08950
+
+| ID | Case wording | Search for | Expected | Result |
+|---|---|---|---|---|
+| R4-25 | "the sector's dependence on Nvidia's CUDA chip programming software" (MC §5, p. 4; AS p. 3); foundation model and fine-tuning definitions (Supplement glossary, p. 3) | `dependence on Nvidia`; `foundation model` | Release line 82 (word for word); line 41: "training: the initial learning process of a model (often called "foundation model" …), during which its parameters, known as "weights", are determined" | ☐ |
+| R4-26 | Portability "improving but not guaranteed"; tests "used scientific-computing benchmarks rather than AI workloads" (MC §5, p. 4; Supplement §4, p. 2) | Abstract; `mini-app` or `benchmark` | Abstract: performance portability across GPU programming models. Judge whether "not guaranteed" and "scientific-computing benchmarks" are fair summaries | ☐ |
+
+### Round 4: the label test
+R4-27 is a reading check of Main Case §5 and Supplement §§2–5. Confirm that:
+- every **forecast** (Deloitte IRR, IQVIA spending) is presented as a forecast or estimate;
+- every **interested** source (BCG, Deloitte, IQVIA, Jacobson) has its interest stated or is otherwise not presented as neutral;
+- the FDA guidance is never described as regulating drug discovery.
+
+☐ Confirmed ☐ Found a mislabel (quote it).
+
+**Round 4 summary.** To be completed after the student records results.
