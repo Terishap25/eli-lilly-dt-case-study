@@ -14,10 +14,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 18 | Full text committed in `sources/`: A1, A5, A13, A22, A23, A24, A28, B1, F01, F02, F03, F04, F06, F07, F09, F12, F13, Q3 |
+| T1 — Primary | 19 | Full text committed in `sources/`: A1, A5, A13, A22, A23, A24, A28, B1, F01, F02, F03, F04, F06, F07, F09, F12, F13, F14, Q3 |
 | T2 — Partial | 16 | Excerpts or notes committed (full text of some held locally in `sources/_restricted/`): A2, A3, A10, A11, A12, A14, A16, A25, A26, A27, A29, A30, F05, F08, F10, F11 |
 | T3 — Referenced | 13 | Not retrieved: A4, A6, A7, A8, A9, A15, A17, A18, A19, A20, A21, A31, A32 |
-| **Total** | **47** | |
+| **Total** | **48** | |
 
 Changes on 2026-12-14:
 - Follow-up: added F01–F11, A25 and A26; A14 moved T3 → T2.
@@ -136,6 +136,7 @@ Found in the targeted follow-up (`research/followup-sources-2026-12-14.md`) plus
 | F11 | Fortune, Sanofi CEO on "AI washing" | T2 | 2024-11-11 | Alexa Mikhail (Fortune) | INDEPENDENT outlet; **COMPANY claims of a competitor** | CHECKED-FULL (article) | VERBATIM | `news/2024-11-11_Fortune_Sanofi-Hudson-AI-washing_NOTES.md` (+ restricted) | Ethics review board; caution on overclaiming. Sanofi only |
 | F12 | FDA-approved prescribing information, ZEPBOUND (tirzepatide), NDA 217806, revised 03/2024 | T1 | 2024-03 | U.S. FDA (Drugs@FDA); labeling text written by Lilly and approved by FDA | COMPANY text, **regulator-approved** | `regulatory/2024_FDA_Zepbound-prescribing-information_217806s003.pdf` | "ZEPBOUND (tirzepatide) ... contains tirzepatide, a GIP receptor and GLP-1 receptor agonist" (§11). Resolves VD22. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217806s003lbl.pdf |
 | F13 | Novo Nordisk Foundation, "Denmark's first AI supercomputer is now operational" (Gefion) | T1 | 2024-10-23 | Novo Nordisk Foundation (press release) | INTERESTED (funder; NVIDIA CEO quoted) | `news/2024-10-23_NovoNordiskFoundation_Gefion-operational_release.txt` | NVIDIA DGX SuperPOD, 1,528 H100 GPUs; owned and operated by DCAI, funded by the Foundation (~DKK 600M) and EIFO (DKK 100M); offered to customers; GPUs faster than CPUs for AI. Does not say Novo Nordisk (the company) uses it. https://novonordiskfonden.dk/en/news/denmarks-first-ai-supercomputer-is-now-operational/ |
+| F14 | U.S. FDA, "The Drug Development Process", Steps 1–4 (discovery and development; preclinical research; clinical research; FDA drug review) | T1 | Content current as of 2018-01-04 | U.S. FDA (patient information pages) | INDEPENDENT (regulator) | `regulatory/2018-01-04_FDA_Drug-Development-Process_steps1-4.txt` | Phase 1 "20 to 100", "Safety and dosage"; Phase 2 "Efficacy and side effects"; Phase 3 "300 to 3,000", "1 to 4 years"; IND "must go through before clinical research begins"; NDA contents. Resolves most of VD29. https://www.fda.gov/patients/drug-development-process/step-3-clinical-research (and steps 1, 2, 4) |
 | A25 | *Inside the ICE House*: Thomas Fuchs interview | T2 (full transcript local) | **2025-09-04** | Thomas Fuchs (Lilly SVP & chief AI officer); host Lance Glinn (ICE) | **COMPANY** speaker, **INTERESTED** venue (ICE/NYSE, Lilly's listing exchange) | CHECKED-FULL (transcript); not checked against audio | ⚠ **EDITED** (stated) with visible transcription errors | `transcripts/2025-09-04_ICE-House_Fuchs_NOTES.md` (+ restricted) | Pre-decision Fuchs voice: build-vs-buy rule, "AI registry" with risk review, chemist buy-in, timeline caution. **Outcome claims unverified** |
 | A26 | pharmaphorum, "Lilly names Thomas Fuchs as its first chief AI officer" | T2 | 2024-10-09 | Phil Taylor (pharmaphorum) | INDEPENDENT outlet; facts from Lilly | CHECKED-FULL (article) | VERBATIM | `news/2024-10-09_pharmaphorum_Lilly-names-Fuchs-CAIO_NOTES.md` (+ restricted) | Appointment, mandate, prior roles. Exact announcement/effective dates (Oct 8 / Oct 21) unverified |
 

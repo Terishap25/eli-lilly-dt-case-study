@@ -23,12 +23,12 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Main Case approved conditionally (D42; final-edit list recorded). Technical Supplement drafted (D43), awaiting student review. Then: final editing pass, independent verification, exports, report. No Teaching Note.
+**Phase**: Final editing pass complete (D44). All three documents drafted and edited. **Next: independent verification in a fresh session** (`research/independent-verification-brief.md`), after the student's approval. No Teaching Note.
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
-- [~] Additional Sources: revised in `case-study/Lilly_Additional_Sources.md`, 4,685 words, 32 sources; document-level review by student + ChatGPT; independent source verification pending (VD19)
-- [~] Main Case: complete draft in `case-study/Lilly_Main_Case.md`: sections 300 / 346 / 335 / 451 / 431 / 406 / 91 / 134 = 2,494 words; 2,668 including title, header and disclaimer (range 1,500–3,000). Open: VD02 (archival), VD23–VD28; independent verification pending (VD28)
-- [~] Technical Supplement: draft in `case-study/Lilly_Technical_Supplement.md` (1,227 words in sections; 1,375 in the document; range 500–1,500). Open: VD29, VD30
+- [~] Additional Sources: 4,853 word tokens (limit 3,000–5,000); F12–F14 added to the source list. Independent verification pending (VD19)
+- [~] Main Case: final-edited draft (D44), 2,909 word tokens incl. IDs and URLs (limit 1,500–3,000). Independent verification pending (VD28)
+- [~] Technical Supplement: final-edited draft (D44), 1,480 word tokens (limit 500–1,500; small margin). Open: VD29 (remaining background items), VD30
 - [ ] Teaching Note — OPTIONAL, not graded, not planned without the student's approval
 
 **Central question** (approved, D21): How should David Ricks allocate resources, govern strategic technology partnerships, and redesign Lilly's drug discovery operating model to capture the value of artificial intelligence while protecting scientific integrity, proprietary data, and long-term competitive advantage?

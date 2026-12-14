@@ -330,6 +330,7 @@ Dates are publication dates. "Restricted" means the full text is held locally fo
 - **[F11]** Alexa Mikhail, "CEO of pharma giant Sanofi says businesses should stop 'AI washing'," *Fortune*, Nov. 11, 2024. https://fortune.com/2024/11/11/sanofi-ceo-ai-washing-biopharma-companies-tech-implementation/. Hudson's caution about overclaiming AI. Independent outlet; a competitor's own claims. Restricted.
 - **[F12]** U.S. Food and Drug Administration, ZEPBOUND (tirzepatide) prescribing information, NDA 217806, revised March 2024. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217806s003lbl.pdf. Identifies Zepbound's active ingredient as tirzepatide, "a GIP receptor and GLP-1 receptor agonist." Labeling text is written by Lilly and approved by the FDA.
 - **[F13]** Novo Nordisk Foundation, "Denmark's first AI supercomputer is now operational," Oct. 23, 2024. https://novonordiskfonden.dk/en/news/denmarks-first-ai-supercomputer-is-now-operational/. The Gefion supercomputer: 1,528 NVIDIA H100 GPUs, owned and operated by a company funded by the Foundation and Denmark's state investment fund, offered to outside customers. A contrasting model of compute access. INTERESTED.
+- **[F14]** U.S. Food and Drug Administration, "The Drug Development Process," Steps 1–4, content current as of Jan. 4, 2018. https://www.fda.gov/patients/drug-development-process/step-3-clinical-research (and linked steps). The stages of drug development, the purpose and size of each clinical-trial phase, the IND process and the NDA. INDEPENDENT (regulator).
 
 ### Regulators
 

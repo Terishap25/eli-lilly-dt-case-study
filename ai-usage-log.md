@@ -758,3 +758,47 @@ Ten research requirements:
   - Final editing pass (D42).
   - Independent verification (VD19, VD28, VD30).
 - **Verifier**: author and verifier were the same session.
+
+## Session 2026-12-14, 09:48 EST (start), Claude Code (Opus 5.5): final editing pass
+
+*Time source: Claude Code transcript timestamp of the student's prompt (14:48:58 UTC), converted to EST.*
+
+- **Objectives**:
+  - Apply the D42 Main Case revisions.
+  - Resolve VD29 with authoritative sources.
+  - Qualify the market-size statement.
+  - Check consistency across the three documents and their word limits.
+  - Prepare an independent-verification brief.
+- **Tools**: Claude Code (Bash, file tools, Python). curl fetch of four FDA "Drug Development Process" pages (US government work).
+- **Key prompts**: the student's pasted instructions ("The Technical Supplement is conditionally approved…").
+- **Major actions**:
+  - **Main Case, all eight D42 items applied**:
+    - Alternative C now carries coordination, accountability and implementation costs.
+    - Sanofi given context (Hudson's "AI Fight Club", from F10), with the limit of the comparison stated.
+    - BCG's AI-native pipeline count distinguished from Ricks's "machine-driven discovery" standard.
+    - The FDA exclusion clarified: discovery candidates still pass preclinical testing and trials (F14).
+    - The lab start now uses the release's wording ("expected to begin … early this year").
+    - The Ricks A5 statement paraphrased (VD02 resolved).
+  - **Supplement**:
+    - Lifecycle, phases, IND, NDA and the regulatory point now cite FDA (F14).
+    - ML definition from A13; foundation model and fine-tuning from F01.
+    - Market-size statement qualified.
+    - Trimmed to fit the 1,500 limit, counted including citation IDs.
+  - **New source F14** (FDA pages, content dated 2018-01-04) added to the registry and to the Additional Sources list.
+  - **Brief written**: `research/independent-verification-brief.md`.
+- **Corrections** (before commit):
+  - First Sanofi wording ("made AI a personal priority … group he called a 'Fight Club'") was checked against the article and reworded to its text ("what he calls his 'AI Fight Club'").
+  - "Sanofi had not published measured results" was an unverified absence claim; narrowed to "the press account describes … not measured results".
+  - F01 glossary wording ("reused") went beyond the source; corrected.
+  - Phase 3 size made exact (300 to 3,000).
+- **Verification activities** (same session; self-check):
+  - Quotes traced: Main Case 33 (BCG by reading; ligature); Supplement 12.
+  - Citation IDs in all three documents checked against the source list. A7, A19 and A20 in Additional Sources are named as not retrieved, as before.
+  - Key figures compared across documents; no conflicts found.
+  - No post-boundary dates.
+  - Word counts (tokens incl. IDs and URLs): Main Case 2,909; Supplement 1,480; Additional Sources 4,853.
+- **Next steps**:
+  - Student approval.
+  - Independent verification in a fresh session per the brief.
+  - Disclaimers, exports and report afterwards.
+- **Verifier**: author and verifier were the same session. This pass is not independent verification.
