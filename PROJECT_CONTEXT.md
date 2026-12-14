@@ -27,6 +27,8 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 - [ ] Technical Supplement — not started (target 1,200; range 500–1,500)
 - [ ] Teaching Note — OPTIONAL, not graded, not started (target 1,300 if attempted)
 
+**Follow-up (2026-12-14)**: 11 candidate sources found and checked (`research/followup-sources-2026-12-14.md`), all general-industry, none Lilly-specific; not yet registered. No pre-cutoff analyst view of Lilly found.
+
 ## Source Quality
 
 **Source Registry**: 26 core entries: T1 7 · T2 7 · T3 12 (14 retrieved and checked). Parts B and C referenced; Part C quarantined

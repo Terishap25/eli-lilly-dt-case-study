@@ -11,7 +11,7 @@ Status key:
 - **PARTIAL**: some of the question is answered.
 - **OPEN**: not answered.
 
-**Summary** (counted from the table): ADDRESSED 12 · ADDRESSED-UNCHECKED 3 · PARTIAL 6 · OPEN 2 · REVISED (post-decision) 2 = 25
+**Summary** (counted from the table): ADDRESSED 12 · ADDRESSED-UNCHECKED 3 · PARTIAL 7 · OPEN 1 · REVISED (post-decision) 2 = 25 (updated 2026-12-14 after the follow-up investigation)
 
 | Prompt | Question (short) | Status | Covered by | What remains |
 |--------|------------------|--------|-----------|--------------|
@@ -33,17 +33,19 @@ Status key:
 | 3B-1 | Disclosed AI spending | **ADDRESSED** | A5, A1, A3, Q3 | Finding: only the lab "up to $1B" ceiling is disclosed |
 | 4A-1 | Clinical track record of AI-discovered drugs | **ADDRESSED** | A22 (verified); A21 unchecked | — |
 | 4A-2 | Independent scientific criticism | **ADDRESSED** | A24 (verified; INTERESTED); A21 unchecked; Ricks's own caveats (A10, A11) | A disinterested academic critic would strengthen this (optional) |
-| 4B-1 | Risks of dependence on NVIDIA | **OPEN** | Only Perplexity's own analysis (Part E) | **Targeted search 4** |
+| 4B-1 | Risks of dependence on NVIDIA | **PARTIAL** | F01, F02 (follow-up 2026-12-14; general, not Lilly-specific) | Lilly's own terms and switching costs undisclosed |
 | 4B-2 | Lilly's other AI partnerships | **ADDRESSED-UNCHECKED** | B7 Isomorphic, B10 Creyon, B13 a16z | Retrieve B7 if build-vs-buy features in the case |
 | 4C-1 | Pharma data-sharing for AI, e.g. MELLODDY | **ADDRESSED** | A23 (verified) | — |
-| 4C-2 | Competitors' AI strategies | **PARTIAL** | A18, B8, B9 (unchecked) | Novo Nordisk, Pfizer, Roche, AstraZeneca missing. **Targeted search 5** (Supplement) |
-| 4D-1 | Named analysts on Lilly's AI strategy | **OPEN** | — | **Targeted search 6**; Kogod library (Capital IQ, Bloomberg) |
+| 4C-2 | Competitors' AI strategies | **PARTIAL** | A18, B8, B9 (unchecked) | F10, F11 add Sanofi (CEO statements). Novo Nordisk, Pfizer, Roche, AstraZeneca still missing (Supplement) |
+| 4D-1 | Named analysts on Lilly's AI strategy | **OPEN** | Follow-up 2026-12-14 found none before the cutoff | Kogod library (Capital IQ, Bloomberg); Q3 2025 call Q&A |
 | 5-1 | Market size for AI in drug discovery | **ADDRESSED-UNCHECKED** → effectively OPEN | Not in bibliography | **Targeted search 7** (Supplement) |
-| 5-2 | Glossary: foundation model, federated learning, etc. | **PARTIAL** | A13 (context of use), A23 (federated learning), B12 (AI factory) | Vendor-neutral FL explainer plus FL privacy-attack literature (with search 1) |
+| 5-2 | Glossary: foundation model, federated learning, etc. | **PARTIAL** | A13 (context of use), A23 (federated learning), B12 (AI factory) | FL privacy-attack literature now found (F03–F05); vendor-neutral FL explainer still needed |
 
 ---
 
 ## Targeted Perplexity searches still needed (7)
+
+> **Update 2026-12-14:** Claude ran its own searches for 1 (FL privacy), 4 (NVIDIA dependency), 5 (competitors) and 6 (analysts). Results: `research/followup-sources-2026-12-14.md`. Search 1 has candidate sources; 4 has general but not Lilly-specific evidence; 5 is thin (Sanofi only); 6 found nothing before the cutoff. Searches 2, 3 and 7 were not attempted.
 
 Worded as open questions, as in the original plan. **Do not repeat searches already covered above.**
 

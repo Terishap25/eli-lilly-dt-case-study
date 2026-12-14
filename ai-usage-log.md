@@ -257,3 +257,29 @@ prepare the source-collection research plan. No drafting.
 - **Completed**: retrieval, verification, registry (26 core entries: T1 7 / T2 7 / T3 12), assessment (**YELLOW**), all research records updated, milestone commit and push.
 - **Not done**: no drafting (awaiting approval, D20); 7 targeted Perplexity searches and 5 manual retrievals listed in `research/research-plan-coverage.md`.
 - **Next**: student reviews the assessment and decides; student saves A19, A20, A7 and the financial PDFs.
+
+## Session 2026-12-14 (continued), Claude Code (Opus 5.5): follow-up source investigation
+
+**Key prompt (student, summarized)**: Find 8 to 12 more credible sources, published no later than 2026-01-12, on seven areas: analyst views of Lilly's AI capital allocation; NVIDIA dependency and lock-in; federated-learning privacy attacks; limits of AI drug discovery; R&D cost estimates after 2016; competitor AI strategies; organizational and cultural barriers. For each, give title, author, date, URL, findings, affiliations, limits and relevance, and separate general-industry from Lilly-specific evidence. No invented sources; report gaps honestly.
+
+### Observed / verified by Claude
+- Web searches, then direct fetches of each candidate page. **11 sources** were checked against fetched text (title, authors, date, findings): F01–F11 in `research/followup-sources-2026-12-14.md`.
+- **All 11 are general industry, technical or regulatory evidence. None is evidence about Lilly.**
+- Area coverage:
+  - Areas 2, 3 and 5 are well covered.
+  - Area 4 adds one academic review.
+  - Areas 6 and 7 rest on two journalist accounts of Sanofi's CEO.
+  - **Area 1 (independent analyst views of Lilly) found nothing usable before the cutoff.**
+- **Not added**: a *Clinical Therapeutics* 2019 interview study (journal page returned 403, so title and authors unverified); competitor material from company or consulting sources; aggregator blogs.
+- **Affiliations**: several were not on the fetched pages and come from Claude's recollection. They are marked as such in the report and need checking before use.
+- These are **candidates**, not registered sources; registry and assessment unchanged pending the student's decision.
+
+### Where AI output was wrong
+| Entry | Tool | What |
+|------|------|------|
+| E11 | **Claude** | Carried a PMC link as Bender & Cortés-Ciriano "Part 1"; the page is Part 2 |
+| (not logged as an error) | Web-search results | Gave Wouters et al.'s **pre-correction** median; the 2022 correction was found and the corrected figure ($985.3M) used |
+
+### Closing summary
+- **Completed**: follow-up report; gap tracker (G10, G11, G12 now partly closed; G15 still open; counts recomputed: Open 7 · Partly closed 8 · Closed 5); research-plan coverage updated; E11 logged; milestone commit and push.
+- **Not done**: no drafting (still awaiting approval, D20); the sources are not registered; Part 1 of Bender & Cortés-Ciriano and the RAND underlying paper were not read.
