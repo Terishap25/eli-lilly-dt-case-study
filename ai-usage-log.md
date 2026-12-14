@@ -1080,3 +1080,14 @@ Ten research requirements:
   - Privacy scan: no university or personal email in files, history or PDF metadata; no secrets.
   - Author and verifier were the same session.
 - **Not done**: the Pledge was not modified (signature date flagged to the student); no visibility change; nothing submitted.
+
+### Continuation, same session (2026-12-14, 16:21 EST, from the transcript timestamp): final corrections
+
+- **Student instruction**: approved the final audit and asked for three corrections only:
+  - report §2 heading changed to "Errors identified during verification";
+  - the error-log sentence changed to "I directed Claude to maintain an error log documenting 40 AI errors identified through student review, scripted checks and independent AI verification";
+  - "December 14, 2026" added beside the existing Pledge signature ("I explicitly authorize this date addition only").
+- **Actions**: the three corrections were applied exactly as worded; the rest of each sentence is unchanged, and the signature and attestations are untouched.
+- **Layout adjustment, no text change**: the new sentence pushed the report's last line onto a third page. Because no other text could change, the report's top and bottom margins were reduced from 0.75 in to about 0.69 in (54 pt to 50 pt).
+- **Result**: 2 pages, no blank page, body text measured at 11.0 pt, repository link clickable.
+- **Not modified**: the reflection, the verification statement and attestations, the Main Case, the Technical Supplement and Additional Sources.
