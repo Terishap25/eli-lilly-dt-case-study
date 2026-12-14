@@ -65,3 +65,27 @@ The announcements described capabilities. Whether those capabilities would produ
 
 **Differentiation and partner dependence.** On the day of the Lilly announcement, NVIDIA also announced a collaboration with Thermo Fisher and named other companies building on BioNeMo, which it describes as "an open development platform" [B1]. The platform was not exclusive to Lilly. A cross-industry federated project, MELLODDY, found real but saturating gains from pooling data across ten firms [A23], which leaves open how far more data sustains an edge. France's competition authority had reported concern about "the sector's dependence on Nvidia's CUDA chip programming software" [F01], while independent researchers found that code portability across GPU vendors was improving but not guaranteed [F02]. None of this showed that Lilly was locked in. It did raise the question of how much of the platform Lilly should own, and how easily it could change course.
 
+## 6. Three Strategic Alternatives
+
+The choices before Ricks can be grouped into three broad approaches. They are constructed for classroom discussion: none is a documented Lilly proposal, and elements of each were already visible in what Lilly had announced.
+
+**Alternative A: Accelerate through strategic partnerships.** Lilly would lean on partners for computing, model-building and platform technology, and concentrate its own effort on biology, data and medicines. The NVIDIA lab was framed in these terms: Lilly's data and scientific knowledge combined with NVIDIA's "computational power and model-building expertise" [A5]. Partnership could bring speed and specialist talent Lilly would struggle to assemble alone. The trade-offs lay in what Lilly would not control. The release did not say who would own the lab's models or discoveries [A5], NVIDIA's platform was open to other companies [B1], and France's competition authority had raised concern about the sector's dependence on NVIDIA's software [F01]. The question for this path is what Lilly must retain so that partners' gains remain Lilly's advantage.
+
+**Alternative B: Prioritize proprietary internal capabilities.** Lilly would build and own more of the stack: its supercomputer [A3], its models and above all its data. Fuchs had argued for buying what accelerates and building what differentiates, and pointed to decades of Lilly data, including on molecules that failed [A25]. Ownership could protect the asset Lilly's executives repeatedly described as distinctive. The trade-offs were cost, speed and talent. Lilly would compete for AI specialists with technology companies, carry more of the investment risk itself, and could move more slowly than partners with deeper technical bases. MELLODDY's finding of saturating returns from pooled data [A23] also raises the question of how far any single company's data extends its lead.
+
+**Alternative C: Pursue a governed hybrid transformation.** Lilly would partner where speed matters and own what differentiates, under explicit rules: which data may be shared and on what terms, who owns jointly developed models, what validation a prediction needs before it shapes an experiment, and who answers for results. Lilly's AI project registry and risk reviews, as Fuchs described them [A25], suggest a starting point, though their scope was not public. The appeal is balance. The risk is that governance becomes the bottleneck, or that a compromise captures the full benefit of neither path. This path also turns on the accountability questions Section 3 left open: who would arbitrate between partner speed and proprietary control, and with what authority?
+
+The alternatives differ less in whether Lilly uses AI than in where it places control, cost and risk.
+
+## 7. The Decision
+
+On January 12, 2026, the lab's work had not begun, the supercomputer had not been reported as operational and, by Ricks's own account, machine-driven discovery had yet to put a drug into the clinic [A10]. Lilly's incretin growth gave him room to invest. At Sanofi, chief executive Paul Hudson had argued that chief executives should not delegate AI strategy: "You don't delegate the revolution" [F10]. Ricks had to decide how much of Lilly's future to tie to partners, how much to keep in-house, and how he would know whether the bet was working.
+
+## 8. Discussion Questions
+
+1. Which of the three alternatives best fits Lilly's position on January 12, 2026, and what evidence would change your answer?
+2. Through TuneLab, Lilly shares models trained on proprietary data that cost it over $1 billion to generate. Under what conditions does sharing strengthen, rather than erode, a data advantage?
+3. With no measured AI outcome yet, what milestones should Ricks use to judge the NVIDIA lab, and who should own them?
+4. Who should lead AI at Lilly: the CEO, the chief information and digital officer or the chief AI officer? What does Sanofi's approach suggest, and where does the comparison break down?
+5. The FDA's draft guidance leaves discovery-stage AI outside its scope. What validation standard should a company set for itself, and how would outsiders know it is being met?
+

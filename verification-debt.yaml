@@ -14,8 +14,8 @@
 #
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
-last_updated: "2026-12-14"  # Main Case §5
-document_debt_count: 7   # VD19-VD20 (Additional Sources), VD23-VD27 (Main Case §§1-5); VD21, VD22 resolved
+last_updated: "2026-12-14"  # Main Case complete (§§6-8)
+document_debt_count: 8   # VD19-VD20 (Additional Sources), VD23-VD28 (Main Case); VD21, VD22 resolved
 items:
   - id: VD01
     claim: "Size of the NVIDIA co-innovation lab commitment: 'up to $1 billion' (A5) vs. reported 'will spend $1 billion' (A19, Reuters) and 'more than $1 billion' (A20, Fierce)"
@@ -205,4 +205,11 @@ items:
     status: flagged
     blocks: "Presenting absence of public evidence as evidence that controls or metrics do not exist"
     resolution: "Scoped to public evidence in the text. Leakage research (F03, F04) concerns other systems, and the text says so. Lock-in is not asserted (F01 is a sector concern; F02 portability)"
+
+  - id: VD28
+    claim: "Lilly_Main_Case.md as a whole: quotations, figures, attributions and framing"
+    refs: [case-study/Lilly_Main_Case.md]
+    status: flagged
+    blocks: "Treating the Main Case as verified for submission"
+    resolution: "Independent verification pass (fresh session or another person), as for VD19. Same-session audit at completion: 33 quoted spans (32 matched by script; the BCG quotation matched by reading, PDF ligature); 23 citation IDs all present in the Additional Sources list; 57.4% and 24.4% each appear once and recompute. The §6 alternatives are classroom constructs, labelled as such"
 

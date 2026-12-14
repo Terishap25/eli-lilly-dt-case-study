@@ -23,11 +23,11 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Main Case being written section by section (D37). Sections 1–4 conditionally approved; Section 5 drafted (D40). **Pause for student review before Section 6.** No Technical Supplement or Teaching Note yet.
+**Phase**: Main Case **complete as a draft** (D41), awaiting student review. **Pause before the Technical Supplement.** No Teaching Note.
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
 - [~] Additional Sources: revised in `case-study/Lilly_Additional_Sources.md`, 4,685 words, 32 sources; document-level review by student + ChatGPT; independent source verification pending (VD19)
-- [~] Main Case: §§1–5 drafted in `case-study/Lilly_Main_Case.md`: sections 300 / 346 / 335 / 451 / 431 = 1,863 words; 2,027 including title, header and disclaimer. §§6–8 to come (target ~2,550; range 1,500–3,000). Open: VD02 (archival), VD19, VD23–VD27
+- [~] Main Case: complete draft in `case-study/Lilly_Main_Case.md`: sections 300 / 346 / 335 / 451 / 431 / 406 / 91 / 134 = 2,494 words; 2,668 including title, header and disclaimer (range 1,500–3,000). Open: VD02 (archival), VD23–VD28; independent verification pending (VD28)
 - [ ] Technical Supplement — not started (target 1,200; range 500–1,500)
 - [ ] Teaching Note — OPTIONAL, not graded, not planned without the student's approval
 

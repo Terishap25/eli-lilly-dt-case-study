@@ -12,7 +12,7 @@ A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
 **Last updated**: 2026-12-14 (source-level verification; C23 added after follow-up)
-**Summary** (computed): 41 claims · PARTIAL 6 · SUPPORTED 5 · VERIFIED 30
+**Summary** (computed): 42 claims · PARTIAL 6 · SUPPORTED 6 · VERIFIED 30
 
 ---
 
@@ -105,6 +105,7 @@ MECHANISM claims, record which of these was verified.
 | C39 | TuneLab terms and architecture: data from "hundreds of thousands of unique molecules"; partners contribute training data in return for access; third-party hosting; federated learning; 16 launch models on Rhino FCP with NVIDIA FLARE; about a dozen start-ups | EXISTENCE; MECHANISM; QUANT | SOURCE | VERIFIED (as announced and attributed) | A1; A16; A2 | Claude Code 2026-12-14 | COMPANY and vendor claims; privacy protection untested (C07) |
 | C40 | The lab would use BioNeMo, "expands on" the supercomputer, adds NVIDIA Clara models to TuneLab, and would explore clinical, manufacturing and commercial uses; NVIDIA present in all three initiatives | EXISTENCE; FRAMING | SOURCE | SUPPORTED (facts verified in A5, A2, A3, Q3; the "every layer" reading is the author's) | A5; A2; A3; Q3 headline | Claude Code 2026-12-14 | Labelled "Author's interpretation" (VD26) |
 | C41 | Section 5 tensions: BCG early clinical figures and "preliminary" caveat; FDA guidance scope; TuneLab data terms; leakage research on other systems; 10-K "data leakage"; NVIDIA's same-day BioNeMo announcements ("an open development platform"); MELLODDY saturating gains; CUDA concern; portability | FRAMING (built on verified QUANT, ATTRIBUTION, MECHANISM) | SOURCE | SUPPORTED | A22 (C18); A13 (C19); A16; F03, F04 (C27); A12; B1; A23 (C20); F01 (C31); F02 | Claude Code 2026-12-14 | Absence statements tracked as VD27 |
+| C42 | Sections 6–7: three classroom alternatives (not Lilly proposals); status on 2026-01-12 (lab not begun; supercomputer not reported operational; no machine-discovered drug in the clinic, per Ricks); Hudson's "You don't delegate the revolution" | FRAMING | SOURCE | SUPPORTED | A5, B1, F01, A3, A25, A23 (alternatives); A5 "expected to begin… early this year", C17, A10 (status); F10 | Claude Code 2026-12-14 | Alternatives labelled as constructs (D36) |
 
 ---
 
@@ -134,3 +135,4 @@ so they are kept out of the matrix count.
 | 2026-12-14 | C34–C37 added for Main Case Section 3 and the §2 revision; C33 wording set to 57.4% | Claude Code (same session as the draft) |
 | 2026-12-14 | C38–C40 added (Zepbound label; Main Case Section 4) | Claude Code (same session as the draft) |
 | 2026-12-14 | C41 added (Main Case Section 5) | Claude Code (same session as the draft) |
+| 2026-12-14 | C42 added (Main Case Sections 6–7) | Claude Code (same session as the draft) |

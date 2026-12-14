@@ -691,3 +691,34 @@ Ten research requirements:
 - **Word-count reconciliation**: the earlier "1,590" was the whole-document count, including title, header and disclaimer. The sections then summed to 1,432. Now: sections 1,863; document 2,027.
 - **Next steps**: student review of Section 5, then Section 6.
 - **Verifier**: author and verifier were the same session.
+
+## Session 2026-12-14, 09:39 EST (start), Claude Code (Opus 5.5): Main Case, Sections 6–8 and completion audit
+
+*Time source: Claude Code transcript timestamp of the student's prompt (14:39:54 UTC), converted to EST.*
+
+- **Objectives**:
+  - write Section 6 (three alternatives);
+  - complete the Main Case (Section 7, the decision; Section 8, five discussion questions);
+  - audit the whole document.
+- **Tools**: Claude Code (Bash, file tools, Python). No web access.
+- **Key prompts**: the student's pasted instructions ("Section 5 is approved subject to the previously identified qualifications…").
+- **Major actions**:
+  - Section 6: 406 words. Three alternatives given parallel treatment, labelled as classroom constructs.
+  - Section 7: 91 words. Returns to Ricks; adds Hudson's "You don't delegate the revolution" [F10] so that discussion question 4 has a basis in the case.
+  - Section 8: five questions, revised from the plan drafts.
+  - Approved Sections 1–5 were not rewritten.
+- **Corrections** (before commit):
+  - "regulators had raised concern" → France's competition authority (one regulator, F01).
+  - "the supercomputer was still being built" → "had not been reported as operational" (C17).
+  - "no AI-discovered Lilly medicine had reached patients" → attributed to Ricks's own account [A10].
+  - "but not unlimited time" removed, as an unsupported interpretation.
+  - Hudson paraphrase narrowed to delegation of AI strategy.
+  - Discussion question 2 relied on a Rau phrase not quoted in the case; reworded to TuneLab's data cost [A1].
+- **Verification activities** (same session; self-check):
+  - 33 quoted spans: 32 matched by script; the BCG quote matched by reading (PDF ligature).
+  - 23 citation IDs, all present in the Additional Sources list.
+  - Word counts by script: sections 2,494; document 2,668.
+  - No bullets; no "reportedly" or "analysts say".
+- **Useful outputs**: complete Main Case draft; matrix C42; VD28; decision D41; compliance R26–R32 and R63–R68 set to DRAFTED.
+- **Next steps**: student review of the complete Main Case; then the Technical Supplement (after the student's go-ahead).
+- **Verifier**: author and verifier were the same session.
