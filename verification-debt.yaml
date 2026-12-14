@@ -15,7 +15,7 @@
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
 last_updated: "2026-12-14"  # Additional Sources revision
-document_debt_count: 2   # VD19-VD20 open from the Additional Sources draft; VD21 resolved by removal
+document_debt_count: 4   # VD19-VD20 (Additional Sources), VD22-VD23 (Main Case §§1-2); VD21 resolved
 items:
   - id: VD01
     claim: "Size of the NVIDIA co-innovation lab commitment: 'up to $1 billion' (A5) vs. reported 'will spend $1 billion' (A19, Reuters) and 'more than $1 billion' (A20, Fierce)"
@@ -163,4 +163,18 @@ items:
     status: resolved  # 2026-12-14: claim removed from the document; not to be cited
     blocks: "Stating the spread as fact"
     resolution: "Comes from search summaries, not the reports. Either check two vendor figures or drop the ratio"
+
+  - id: VD22
+    claim: "Lilly's incretin medicines (Mounjaro, Zepbound) belong to the 'GLP-1' drug class that Deloitte excludes in its 3.8% return scenario (Main Case §2 juxtaposition)"
+    refs: [Q3, A27, A11]
+    status: flagged  # partly resolved
+    blocks: "Treating Zepbound as GLP-1-class on a source basis"
+    resolution: "Q3 calls them the 'incretin portfolio'; Deloitte names 'GLP-1s for diabetes and weight-loss' but not the products. PARTLY RESOLVED: Q3 describes Mounjaro (tirzepatide) as 'a GIP/GLP-1 dual receptor agonist', now quoted in §2. A11 (Ricks) also calls tirzepatide GIP/GLP. No source in hand states Zepbound's molecule or mechanism"
+
+  - id: VD23
+    claim: "Plain-language definitions of wet labs and dry labs (Main Case §1)"
+    refs: [A5]
+    status: unverified
+    blocks: "Nothing material; definitional"
+    resolution: "Written from general knowledge to explain the release's terms; a reader can confirm with any introductory source"
 

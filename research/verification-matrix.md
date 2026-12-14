@@ -12,7 +12,7 @@ A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
 **Last updated**: 2026-12-14 (source-level verification; C23 added after follow-up)
-**Summary** (computed): 31 claims · PARTIAL 6 · SUPPORTED 3 · VERIFIED 22
+**Summary** (computed): 33 claims · PARTIAL 6 · SUPPORTED 3 · VERIFIED 24
 
 ---
 
@@ -95,6 +95,8 @@ MECHANISM claims, record which of these was verified.
 | C29 | Deloitte top-20 cohort forecast IRR 5.9% (3.8% excluding GLP-1s); cost per asset $2.23B | QUANT | SOURCE | VERIFIED | A27 (restricted PDF text) | Claude Code 2026-12-14 | Cohort membership unverified (VD18) |
 | C30 | No AI-related term appears in the transcribed Q3 2025 earnings call | ABSENCE | SOURCE | VERIFIED (transcript) | A30, script search | Claude Code 2026-12-14 | Transcript partly LLM-generated; not checked against the webcast |
 | C31 | The French competition authority named the sector's dependence on NVIDIA's CUDA software as a concern (June 28, 2024) | ATTRIBUTION | SOURCE | VERIFIED | F01 press release | Claude Code 2026-12-14 | Full opinion not read. Says nothing about Lilly's own switching costs (VD06) |
+| C32 | Q3 2025: Mounjaro revenue $6,515.1M (+109%); Zepbound $3,588.1M (+185%); Ricks attributes growth to "continued demand for our incretin portfolio" | QUANT | SOURCE | VERIFIED | Q3 full release text, Selected Revenue Highlights table and Ricks quote | Claude Code 2026-12-14 | Located via web search; figures read from the release, not from the search summary. Motley Fool "Takeaways" (LLM-generated) not used |
+| C33 | R&D was about 24.4% of 2024 revenue; Mounjaro plus Zepbound were about 57% of Q3 2025 revenue | QUANT (author calculation) | CLAUDE (calculation) | VERIFIED (arithmetic) | 10,990.6 / 45,042.7 = 24.4%; (6,515.1 + 3,588.1) / 17,600.8 = 57.4% | Claude Code 2026-12-14 | Labelled "author's calculation" in the case |
 
 ---
 
@@ -120,3 +122,4 @@ so they are kept out of the matrix count.
 | 2026-12-14 | C01–C14 updated from retrieved sources; C15–C22 added. Statuses SUPPORTED (framing or absence-of-contrary) added | Claude Code |
 | 2026-12-14 | C24–C31 added from the Additional Sources draft (claims used there and not already in the matrix) | Claude Code (same session as the draft) |
 | 2026-12-14 | C18–C20 notes updated after the document-level review (benchmarks, FDA scope, MELLODDY interest) | Claude Code |
+| 2026-12-14 | C32–C33 added for Main Case Section 2 | Claude Code |

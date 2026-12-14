@@ -14,14 +14,15 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 15 | Full text committed in `sources/`: A1, A5, A13, A22, A23, A24, A28, B1, F01, F02, F03, F04, F06, F07, F09 |
-| T2 — Partial | 17 | Excerpts or notes committed (full text of some held locally in `sources/_restricted/`): A2, A3, A10, A11, A12, A14, A16, A25, A26, A27, A29, A30, Q3, F05, F08, F10, F11 |
+| T1 — Primary | 16 | Full text committed in `sources/`: A1, A5, A13, A22, A23, A24, A28, B1, F01, F02, F03, F04, F06, F07, F09, Q3 |
+| T2 — Partial | 16 | Excerpts or notes committed (full text of some held locally in `sources/_restricted/`): A2, A3, A10, A11, A12, A14, A16, A25, A26, A27, A29, A30, F05, F08, F10, F11 |
 | T3 — Referenced | 13 | Not retrieved: A4, A6, A7, A8, A9, A15, A17, A18, A19, A20, A21, A31, A32 |
 | **Total** | **45** | |
 
 Changes on 2026-12-14:
 - Follow-up: added F01–F11, A25 and A26; A14 moved T3 → T2.
 - Compliance milestone: added A27–A32.
+- Main Case Section 2 (2026-12-14): Q3 moved T2 → T1 after the full release text was retrieved and committed.
 
 **Local-only full texts** (`sources/_restricted/`, git-ignored for copyright): A2, A10 (partial), A11, A16, F05, F08, F10, F11, A25, A26, A27, A29, A30. They stay available on this machine for `/verify-quotes`, but **someone cloning the public repo will see only the notes files**.
 
@@ -74,7 +75,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | # | Source | Tier | Date | Type | Independence | Local File | Key Data |
 |---|--------|------|------|------|--------------|------------|----------|
 | A12 | Lilly Form 10-K FY2024 (accn 0000059478-25-000067) | T2 | Filed 2025-02-19 | Annual report | COMPANY | `financial/2025-02-19_Lilly_10-K-FY2024_NOTES.md` | Revenue $45,042.7M; R&D $10,990.6M; net income $10,590.0M (2024). Titles of Ricks and Rau. AI risk factor. **Acquired IPR&D and capex unverified.** Needs a T1 PDF |
-| Q3 | Lilly Q3 2025 results (8-K Ex. 99.1) | T2 | 2025-10-30 | Earnings release | COMPANY | `financial/2025-10-30_Lilly_Q3-2025-results_NOTES.md` | Revenue $17,600.8M (+54%); R&D $3,465.7M; FY25 guidance $63.0–63.5B; no AI spend disclosed |
+| Q3 | Lilly Q3 2025 results (8-K Ex. 99.1) | T1 | 2025-10-30 | Earnings release | COMPANY | `financial/2025-10-30_Lilly_Q3-2025-results_release.txt` (full release, PR Newswire text via Finviz, retrieved 2026-12-14; earlier notes file kept) | Revenue $17,600.8M (+54%); R&D $3,465.7M; FY25 guidance $63.0–63.5B; **Mounjaro $6,515.1M (+109%), Zepbound $3,588.1M (+185%)**; Ricks: "continued demand for our incretin portfolio"; no AI spend disclosed |
 
 ---
 

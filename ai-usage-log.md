@@ -553,3 +553,37 @@ Ten research requirements:
   - An ellipsis was placed where nothing was omitted; the exact wording was restored.
 - **Next step**: student feedback on Section 1, then Section 2.
 - **Verifier**: author and verifier were the same session.
+
+## Session 2026-12-14, 01:25 EST (start), Claude Code (Opus 5.5): Main Case, Section 1 revision and Section 2
+
+*Time source: Claude Code transcript timestamp of the student's prompt (06:25:26 UTC), converted to EST.*
+
+- **Student decisions**:
+  - Section 1 approved with minor revisions:
+    - drop "under the dateline of";
+    - prose instead of lists;
+    - explain wet and dry labs in plain language;
+    - paraphrase Ricks's November remarks;
+    - keep facts separate from the decision framing.
+  - Section 2 specified: six required elements; no implied allocation of GLP-1 revenue to AI; no comparison of annual R&D with the five-year ceiling; the earnings-call absence must not be read as investor indifference.
+- **Tools**: Claude Code (Bash, file tools, Python); one web search; one direct HTTP fetch (Finviz copy of the Q3 release).
+- **Major actions**:
+  - **Section 1 revised**: 300 words, prose. The November remarks are now paraphrased, with the transcript named. The case question is presented as the case's framing.
+  - **Section 2 drafted**: 344 words. Covers FY2024 figures; R&D at 24.4% of revenue (author's calculation); Q3 growth and guidance; Mounjaro and Zepbound (57% of the quarter's revenue, author's calculation); Deloitte's 5.9% vs 3.8%; the two "$1 billion" figures; the earnings-call absence, without interpretation.
+  - **GLP-1 evidence gap closed**:
+    - The repository held no verified product revenue. The only figures came from the Motley Fool's LLM-generated "Takeaways", which misspell Zepbound ("Zepan") and were **not used**.
+    - A web search found syndicated copies of the Q3 release. The search summary's figures were **not used**.
+    - The full release was fetched from Finviz, saved as `sources/financial/2025-10-30_Lilly_Q3-2025-results_release.txt` (press release, D18), and Q3 was moved from T2 to T1. The figures were read from its revenue table.
+- **Verification** (same session):
+  - Nine quoted spans traced to source files.
+  - Nine Q3 figures matched to the release text.
+  - Both calculations re-run by script.
+  - Section word counts computed by script.
+  - Registry tier counts recomputed: T1 16, T2 16.
+- **Records**:
+  - matrix C32–C33 (33 claims);
+  - VD22 (GLP-1 class link; partly resolved by the release's description of Mounjaro as "a GIP/GLP-1 dual receptor agonist"; Zepbound unsourced);
+  - VD23 (wet- and dry-lab definitions from general knowledge).
+- **Process note**: after one write, the draft file on disk had been changed by something other than these edits: prose had become bullet lists. The cause was not identified. The sections were rewritten as prose, and a later check found no bullet lists left. A partial edit had also duplicated a phrase; it was fixed in the rewrite. Neither is a factual AI error, so neither is in the error log.
+- **Next step**: student review of Sections 1–2, then Section 3 (leadership and organizational transformation).
+- **Verifier**: author and verifier were the same session.
