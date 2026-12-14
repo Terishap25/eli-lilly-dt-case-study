@@ -966,3 +966,22 @@ Ten research requirements:
   - The 10-K full text is not in the repository; the student must check it on SEC.gov.
   - No result has been recorded yet.
 - **Case documents**: unchanged.
+
+### Continuation, same session (2026-12-14): human verification, Rounds 1 and 2 recorded, Round 3 prepared
+
+- **Objectives**: record only the checks the student personally reports; keep student confirmations separate from screenshot evidence; prepare Round 3 grouped by source.
+- **Tools**: Claude Code (Opus 5.5); the student used SEC.gov, Lilly IR, the NVIDIA newsroom and other original source pages in their own browser.
+- **Key prompts (student)**: "Wait for my personal confirmation before recording anything as human-verified"; "Record my personal confirmations separately from screenshot-supported evidence. Do not mark the optional podcast audio checks as verified unless I explicitly confirm listening to them. Retain any unresolved quotation discrepancies…"
+- **Round 1 (financial), as reported by the student**:
+  - R1-01 to R1-06 confirmed against the 10-K (Item 8, on SEC.gov) and the Q3 2025 release (Lilly IR). Eight screenshots saved under `research/human-verification-evidence/`.
+  - R1-08 to R1-12 confirmed (Ricks quote, GIP/GLP-1 description, Mounjaro and Zepbound figures, the 57.4% recalculation).
+  - R1-07: raised range confirmed; prior range kept PENDING at the student's request. R1-13 (full-release AI search) PENDING.
+- **Round 2 (AI investments), as reported by the student**:
+  - 17 checks recorded as confirmed by the student at source-group level (R2-01 to R2-06, R2-09 to R2-12, R2-14, R2-16 to R2-18, R2-23, R2-24, R2-27).
+  - Four NVIDIA–Lilly release screenshots saved. A fifth image the student supplied ("Understand what Lilly is trying to build") was excluded: it is an explanatory diagram, not a page of any source.
+  - PENDING: R2-07 (the NVIDIA copy shows "volumes", but the student has not confirmed it and Lilly's copy is unchecked, so VD02 stays open), R2-08, R2-13, R2-15, R2-19, R2-20 (carried into Round 3), R2-21, R2-22, R2-25, R2-26, R2-28, R2-32.
+  - Audio checks R2-29 to R2-31: NOT VERIFIED; the student has not confirmed listening.
+- **Round 3 (leadership, organization, executive quotations) prepared**: 23 checks (R3-01 to R3-23) in source groups H–O, plus R2-19 and R2-20 carried over. Expected passages were rechecked against the repository copies before hand-off (pharmaphorum lines 98–111 match).
+- **Verification activities by Claude**: line references and recalculations only. None of this is human verification, and none is recorded as such.
+- **Case documents**: unchanged.
+- **Next steps**: the student works through Round 3; record only confirmed results; then Rounds 4–6, the 80-word statement and the Pledge explanation.
