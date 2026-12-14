@@ -10,18 +10,20 @@ Central registry of all source materials for the case study, with quality tier c
 
 ## Source Summary
 
-**Registered 2026-12-14**; follow-up sources added the same day with the student's approval. Counts cover the 39 core entries (A1–A26, Q3, B1, F01–F11), computed from the tables below by script. Parts B and C are listed separately below and are not counted.
+**Registered 2026-12-14**; follow-up and compliance-milestone sources added the same day with the student's approval. Counts cover the 45 core entries (A1–A32, Q3, B1, F01–F11), computed from the tables below by script. Parts B and C are listed separately below and are not counted.
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 14 | Full text committed in `sources/`: A1, A5, A13, A22, A23, A24, B1, F01, F02, F03, F04, F06, F07, F09 |
-| T2 — Partial | 14 | Excerpts or notes committed (full text of some held locally in `sources/_restricted/`): A2, A3, A10, A11, A12, A14, A16, Q3, F05, F08, F10, F11, A25, A26 |
-| T3 — Referenced | 11 | Not retrieved: A4, A6, A7, A8, A9, A15, A17, A18, A19, A20, A21 |
-| **Total** | **39** | |
+| T1 — Primary | 15 | Full text committed in `sources/`: A1, A5, A13, A22, A23, A24, A28, B1, F01, F02, F03, F04, F06, F07, F09 |
+| T2 — Partial | 17 | Excerpts or notes committed (full text of some held locally in `sources/_restricted/`): A2, A3, A10, A11, A12, A14, A16, A25, A26, A27, A29, A30, Q3, F05, F08, F10, F11 |
+| T3 — Referenced | 13 | Not retrieved: A4, A6, A7, A8, A9, A15, A17, A18, A19, A20, A21, A31, A32 |
+| **Total** | **45** | |
 
-Change on 2026-12-14 (follow-up): +11 (F01–F11), +2 (A25, A26); A14 moved T3 → T2 (abstract).
+Changes on 2026-12-14:
+- Follow-up: added F01–F11, A25 and A26; A14 moved T3 → T2.
+- Compliance milestone: added A27–A32.
 
-**Local-only full texts** (`sources/_restricted/`, git-ignored for copyright): A2, A10 (partial), A11, A16, F05, F08, F10, F11, A25, A26. They stay available on this machine for `/verify-quotes`, but **someone cloning the public repo will see only the notes files**.
+**Local-only full texts** (`sources/_restricted/`, git-ignored for copyright): A2, A10 (partial), A11, A16, F05, F08, F10, F11, A25, A26, A27, A29, A30. They stay available on this machine for `/verify-quotes`, but **someone cloning the public repo will see only the notes files**.
 
 ### Tier Definitions
 
@@ -133,6 +135,19 @@ Found in the targeted follow-up (`research/followup-sources-2026-12-14.md`) plus
 | F11 | Fortune, Sanofi CEO on "AI washing" | T2 | 2024-11-11 | Alexa Mikhail (Fortune) | INDEPENDENT outlet; **COMPANY claims of a competitor** | CHECKED-FULL (article) | VERBATIM | `news/2024-11-11_Fortune_Sanofi-Hudson-AI-washing_NOTES.md` (+ restricted) | Ethics review board; caution on overclaiming. Sanofi only |
 | A25 | *Inside the ICE House*: Thomas Fuchs interview | T2 (full transcript local) | **2025-09-04** | Thomas Fuchs (Lilly SVP & chief AI officer); host Lance Glinn (ICE) | **COMPANY** speaker, **INTERESTED** venue (ICE/NYSE, Lilly's listing exchange) | CHECKED-FULL (transcript); not checked against audio | ⚠ **EDITED** (stated) with visible transcription errors | `transcripts/2025-09-04_ICE-House_Fuchs_NOTES.md` (+ restricted) | Pre-decision Fuchs voice: build-vs-buy rule, "AI registry" with risk review, chemist buy-in, timeline caution. **Outcome claims unverified** |
 | A26 | pharmaphorum, "Lilly names Thomas Fuchs as its first chief AI officer" | T2 | 2024-10-09 | Phil Taylor (pharmaphorum) | INDEPENDENT outlet; facts from Lilly | CHECKED-FULL (article) | VERBATIM | `news/2024-10-09_pharmaphorum_Lilly-names-Fuchs-CAIO_NOTES.md` (+ restricted) | Appointment, mandate, prior roles. Exact announcement/effective dates (Oct 8 / Oct 21) unverified |
+
+### Added 2026-12-14 (compliance milestone): market size and industry-analyst perspectives
+
+See `research/market-and-analyst-evidence.md`. Same columns as above.
+
+| # | Source | Tier | Date | Authors / publisher | Independence | Verification status | Processing | Local file | Use and limits |
+|---|---|---|---|---|---|---|---|---|---|
+| A27 | Deloitte, *Measuring the return from pharmaceutical innovation*, 15th ed. | T2 | March 2025 | Deloitte Centre for Health Solutions | **INTERESTED** (consultancy selling to biopharma) | CHECKED-PARTIAL: method, IRR, cost, AI passages | EXTRACTED (PDF, local) | `reports/2025-03_Deloitte_Measuring-return-pharma-innovation-15th_NOTES.md` (+ restricted) | **Industry-analyst perspective.** Top-20 cohort IRR 5.9% (3.8% excl. GLP-1s); cost per asset $2.23B; AI's "upfront … costs are significant" |
+| A28 | IQVIA Institute, *Global Trends in R&D 2025*, press release | T1 (release) | 2025-04-15 | IQVIA | **INTERESTED** (sells R&D, data and AI services) | CHECKED-FULL (release); report not retrieved | VERBATIM | `reports/2025-04-15_IQVIA_Global-Trends-in-RD-2025_press-release.txt` | Biopharma funding $102B in 2024 (funding, not R&D spend); 65 launches; trial starts |
+| A29 | IQVIA Institute, *Global Use of Medicines 2025: Outlook to 2029*, webinar deck | T2 | 2025-08-27 | IQVIA | **INTERESTED** | CHECKED-PARTIAL: deck pages 1–13 | EXTRACTED (PDF, local) | `reports/2025-08-27_IQVIA_Global-Use-of-Medicines-2025-webinar_NOTES.md` (+ restricted) | **Market size.** FORECAST $2.4Tn by 2029 (list prices); MEASURED oncology $252Bn in 2024; obesity +$50.7Bn forecast |
+| A30 | Lilly Q3 2025 earnings call (Motley Fool transcript) | T2 | 2025-10-30 | Lilly management; 14 sell-side analysts | COMPANY answers; analysts INTERESTED | CHECKED-FULL (transcript); not checked against webcast | ⚠ Not verbatim: publisher warns of errors and partial LLM generation | `transcripts/2025-10-30_Lilly-Q3-2025-earnings-call_NOTES.md` (+ restricted) | Investor lens: no AI-related term in the transcribed call, two days after the supercomputer release. **Absence, not an analyst conclusion** |
+| A31 | McKinsey Global Institute generative-AI value estimate for pharma and medical products ("$60–110 billion a year", per search snippets) | T3 | 2023–24 (unverified) | McKinsey | INTERESTED | **NOT VERIFIED**: four fetch attempts failed | — | — | Do not cite until read from the source |
+| A32 | CBO, *Research and Development in the Pharmaceutical Industry* | T3 | 2021-04 (per search) | U.S. Congressional Budget Office | INDEPENDENT | **NOT VERIFIED**: cbo.gov returned 403 | — | — | Snippets give $83B industry R&D in 2019. Do not cite until saved (US government work: committable in full) |
 
 ---
 

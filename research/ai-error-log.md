@@ -6,7 +6,7 @@ with how each was caught and what was done about it. This is primary evidence fo
 Per `AGENTS.md`, these are material worth naming, not mistakes to hide.
 
 **Last updated**: 2026-12-14
-**Entries**: 15 (E01–E15). E04 is unresolved
+**Entries**: 17 (E01–E17). E04 is unresolved
 
 ## Status as of 2026-12-14
 
@@ -61,3 +61,5 @@ STUDENT-KNOWLEDGE · VERIFY-SKILL (a `/verify-*` run) · INDEPENDENT-VERIFIER (a
 | E13 | 2026-12-14 | **Claude Code** | `research/followup-sources-2026-12-14.md`, Area 5 intro; closing chat summary ("Use these as a range") | DISTORTION (proposed merging incomparable figures) | "Report them as a range, not as a single number", over estimates that mix medians and means, capital rates of 8.1–11%, and 2013/2018/2019 dollars | The studies' own methods (F07, F08, F09, A14) define different statistics, stages and bases; see `research/rd-cost-comparison.md` | STUDENT-KNOWLEDGE (requirement 5 of the student's 2026-12-14 instructions) | Replaced by a like-for-like comparison table with permitted pairings | — |
 | E14 | 2026-12-14 | **Claude Code** | `sources/reports/2016_DiMasi-…_ABSTRACT-NOTES.md` (draft, before commit) | FABRICATION (detail from memory) | Wrote DiMasi et al.'s page range as "47:20-33" | Europe PMC returned volume 47 but no pages; the page range had not been read from any source | SOURCE-CHECK (Claude re-read its own draft against the retrieved metadata, before commit) | Removed; the citation now says "pages not checked" | — |
 | E15 | 2026-12-14 | **Claude Code** | `research/followup-sources-2026-12-14.md` (F03, F04 affiliations) | UNSUPPORTED → partly confirmed (incomplete recollection) | Recalled F03 as CrySyS + Owkin and F04 as AstraZeneca + Helmholtz + AI Sweden | Papers' author blocks also list Cambridge and KU Leuven (F03), and TU Munich and Chalmers (F04). F03 is funded by the MELLODDY IMI2 grant (EU/EFPIA), which the recollection did not mention | SOURCE-CHECK | Registry now uses the affiliations and funding read from the papers. The labels did not change, but the funding detail strengthens F03's INTERESTED label | — |
+| E16 | 2026-12-14 | **Claude Code** | `assignment/assignment-compliance.md` R48 (draft, before commit) | FABRICATION (a count stated from memory; **third pattern instance after E01, E10**) | "9 commits pushed" | `git rev-list --count HEAD` gives 7 | SOURCE-CHECK (Claude re-checked its own figure before commit) | Corrected to the computed count | — |
+| E17 | 2026-12-14 | **Claude Code** | `research/market-and-analyst-evidence.md` A30 (draft, before commit) | DISTORTION (incomplete summary partly taken from a search summary) | Listed the Q3 2025 analysts' topics as "incretin products, orforglipron, pricing and competition" | Reading the opening of all 14 questions also shows Mounjaro's international ramp, payer rebate changes, M&A and Alzheimer's programmes (A30 transcript) | SOURCE-CHECK | Topic list rewritten from the transcript | — |

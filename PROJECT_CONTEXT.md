@@ -17,30 +17,36 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 **Central question** (reframed 2026-12-14, draft; see `case-config.yaml`): how Ricks should implement, govern and scale Lilly's AI transformation after the Jan 12, 2026 NVIDIA lab announcement
 
+## Assignment Compliance (read first)
+
+**Controlling checklist: `assignment/assignment-compliance.md`.** Consult it at the start and end of every major milestone (D30). The professor's PDF governs; kit-only safeguards never block progress.
+
 ## Current Status
 
-**Phase**: Follow-up sources registered; **YELLOW retained as provisional** (D24). **Additional Sources approved to proceed (D27); drafting not started.** The Main Case stays gated until the financial-filing and executive-interview requirements are resolved (VD03, VD11)
+**Phase**: Compliance milestone complete (2026-12-14). **Next: Additional Sources**, after the student confirms personally having read `READING_A_CASE.md` (PDF §2.1; checklist R13). The missing financial PDF is **not** a blocker (D29).
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
-- [ ] Additional Sources — approved, not started (target 4,000; range 3,000–5,000)
-- [ ] Main Case — not started; gated (target 2,500; range 1,500–3,000)
+- [ ] Additional Sources — approved, not started (target 4,000–4,500; range 3,000–5,000)
+- [ ] Main Case — not started; 2–3 opening options first (target 2,500; range 1,500–3,000)
 - [ ] Technical Supplement — not started (target 1,200; range 500–1,500)
-- [ ] Teaching Note — OPTIONAL, not graded, not started (target 1,300 if attempted)
+- [ ] Teaching Note — OPTIONAL, not graded, not planned without the student's approval
 
 **Central question** (approved, D21): How should David Ricks allocate resources, govern strategic technology partnerships, and redesign Lilly's drug discovery operating model to capture the value of artificial intelligence while protecting scientific integrity, proprietary data, and long-term competitive advantage?
 
-**People**: Ricks (protagonist); Rau (supporting executive); Fuchs (technical stakeholder, D22, partly verified: C23). Broad source discovery has stopped (D25); Perplexity is at its usage limit.
+**People**: Ricks (protagonist); Rau and Fuchs (supporting executives, D34). Decision date 2026-01-12. Group project: Dominion Energy. Tool path: Claude Code, VS Code, GitHub, Perplexity (at its limit), ChatGPT.
+
+**Template provenance**: all 93 first-commit files are byte-identical to the course template. **Student to confirm** GitHub's "generated from" line (D32).
 
 ## Source Quality
 
-**Source Registry**: 39 core entries: T1 14 · T2 14 · T3 11 (28 retrieved and checked; computed by script). Parts B and C referenced; Part C quarantined
-**Last Assessment**: 2026-12-14 (follow-up): **YELLOW** retained. Overall independent share 0.43 (no cap) but **0.18 for Lilly-specific sources**; dimensions 3/3/3/3. Minimum-viable gate still fails on the T1 financial source
+**Source Registry**: 45 core entries: T1 15 · T2 17 · T3 13 (32 retrieved and checked; computed by script)
+**Last Assessment**: **YELLOW** retained. Overall independent share 0.43; Lilly-specific 0.18. Analyst perspective (industry level) and market size now covered (D33)
 
 ## Verification Debt
 
-**Open Items**: 14 in `verification-debt.yaml` (VD01–VD14: 10 unverified, 4 flagged); scope widened to pre-drafting claims (D26). 0 document-level items
+**Open Items**: 18 in `verification-debt.yaml` (12 unverified, 6 flagged); 0 document-level items
 **Pre-drafting claims**: 23 in `research/verification-matrix.md`: VERIFIED 15 · PARTIAL 6 · SUPPORTED 2
-**AI errors logged**: E01–E15 (`research/ai-error-log.md`)
+**AI errors logged**: E01–E17 (`research/ai-error-log.md`)
 
 ## Research Records
 
@@ -58,6 +64,9 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 | `research/source-verification.md` | Source-by-source check of the Perplexity bibliography |
 | `research/followup-sources-2026-12-14.md` | Follow-up search report (F01–F11), with corrections banner |
 | `research/rd-cost-comparison.md` | R&D cost estimates compared by method; no merged range (D28) |
+| `research/market-and-analyst-evidence.md` | Market size and industry-analyst evidence (MEASURED vs FORECAST vs OPINION) |
+| `assignment/assignment-compliance.md` | **Controlling checklist** against the professor's PDF |
+| `assignment/template-provenance.md` | File-by-file comparison with the course template |
 | `research/evidence-boundaries.md` | Reading depth per source; general vs. Lilly-specific evidence; analyst-commentary limitation |
 | `research/perplexity-annotated-bibliography.pdf` | The student's Perplexity bibliography (AI-generated; leads, not evidence) |
 
@@ -71,12 +80,12 @@ See `research/decision-log.md`. Headlines:
 
 ## Open Questions
 
-- Was this repository created from the course fork (RSilverAU …-Fall2026) or the upstream kit? (decision-log D11)
-- Whether the independent-verifier rule (D13) will be met by a fresh session or another person
+- Template provenance: what does GitHub's "generated from" line say? (D32, student)
+- Canvas file names for the PDF exports (checklist R49, student)
 
 ## Next Steps
 
-1. **Student**: browser-save the FY2024 10-K and Q3 2025 results PDFs (VD03; blocking under the kit's gate) and A7 or another pre-cutoff Rau interview (VD11). These close requirement 10
-2. **Student**: browser-save A19, A20 and the Lilly IR copies of A1, A3, A5 (VD01, VD02, VD08)
-3. Begin the **Additional Sources** document (approved, D27), with gaps marked inside it
-4. Read `READING_A_CASE.md` before drafting (assignment §2.1)
+1. **Student**: confirm personally having read `READING_A_CASE.md` (R13), then draft Additional Sources
+2. **Student**: check the GitHub "generated from" line (R06)
+3. Optional student retrievals: A19, A20 (VD01); A7 (VD11); 10-K/Q3 PDFs (VD03); McKinsey A31 and CBO A32 (VD15, VD16)
+4. At each milestone end: update `assignment/assignment-compliance.md`, commit and push

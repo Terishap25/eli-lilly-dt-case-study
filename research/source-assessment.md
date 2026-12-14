@@ -70,7 +70,7 @@ Lilly-specific subset:          11   INDEPENDENT  2 → independent_share = 0.18
 | Requirement | Met? | Change |
 |---|---|---|
 | T1 protagonist-voice source | NO in git; YES locally | Unchanged (A11 local) |
-| **T1 financial source** | **NO** | Unchanged. investor.lilly.com refuses automated fetches (403) and SEC requires a declared contact email, which Claude will not send. **Blocking under the kit rule until the student saves the PDF in a browser** |
+| **T1 financial source** | **NO** | Unchanged. investor.lilly.com refuses automated fetches (403) and SEC requires a declared contact email, which Claude will not send. ~~Blocking under the kit rule~~ **Not blocking (D29, compliance milestone):** the assignment requires credible financial data, which C16 and C22 meet, traceable to the original filings. The safeguard is kept: only filing-traced figures may be used |
 | 2+ news/industry sources | YES | Strengthened |
 
 ---
@@ -176,4 +176,5 @@ fast to fix, and the figures are already verified.
 |------|--------|------------------|---------|-----------------|-------|
 | 2026-12-13 | Claude Code (setup) | 0 | NOT RUN | — | No sources yet |
 | 2026-12-14 | Claude Code | 14 retrieved and checked (26 registered) | **YELLOW** (independence cap 0.21; dimensions 3/3/3/3) | Retained as provisional (student, 2026-12-14) | Three fixes recommended before the Main Case |
+| 2026-12-14 (compliance) | Claude Code | 32 retrieved and checked (45 registered) | **YELLOW** unchanged | Student: financial gate is not a blocker (D29); analyst and market-size evidence added (D33) | Assessed against the assignment PDF, not kit defaults |
 | 2026-12-14 (follow-up) | Claude Code | 28 retrieved and checked (39 registered) | **YELLOW** (overall share 0.43, no cap; Lilly-specific share 0.18; dimensions 3/3/3/3) | **Student: retain YELLOW provisionally; Additional Sources approved** | T1 financial source and A19/A20 still open |

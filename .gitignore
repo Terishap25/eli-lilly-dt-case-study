@@ -60,3 +60,7 @@ evals/fixtures/*/golden/
 # The repository will be made public; journalism, vendor blogs and podcast
 # transcripts are represented in git by NOTES files with short excerpts.
 sources/_restricted/
+
+# Professor's assignment PDF: kept locally as the governing reference, not
+# redistributed in the public repository (redistribution not authorized).
+assignment/*.pdf

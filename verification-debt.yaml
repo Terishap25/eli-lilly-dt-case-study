@@ -14,7 +14,7 @@
 #
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
-last_updated: "2026-12-14"
+last_updated: "2026-12-14"  # compliance milestone
 document_debt_count: 0   # no case documents drafted yet
 items:
   - id: VD01
@@ -32,11 +32,11 @@ items:
     resolution: "Student saves Lilly's IR copy of the 2026-01-12 release; compare"
 
   - id: VD03
-    claim: "T1 financial source: FY2024 10-K and Q3 2025 results as full PDFs; acquired IPR&D and capital expenditure figures"
+    claim: "Full-text financial PDFs (FY2024 10-K, Q3 2025 results) not saved locally; acquired IPR&D and capital expenditure figures unverified"
     refs: [C16, C22, A12, Q3]
-    status: unverified
-    blocks: "Kit minimum-viable gate (blocking). Any acquired-IPR&D or capex figure. Headline revenue, R&D and net income are already verified (T2)"
-    resolution: "Student saves the PDFs from investor.lilly.com or SEC EDGAR in a browser (Claude is refused: 403 / SEC contact-email requirement)"
+    status: flagged
+    blocks: "NOT a drafting blocker (decision D29; the assignment requires credible financial data, not a saved PDF). Headline FY2024 revenue, R&D and net income (C16) and Q3 2025 figures (C22) are traceable to the original SEC filings (XBRL and Ex. 99.1 tables) and may be used. Still blocked: any acquired-IPR&D or capex figure until read from a filing"
+    resolution: "Optional: student saves the PDFs in a browser to upgrade A12 and Q3 from T2 to T1. Claude's routes are refused (Lilly IR 403; SEC requires a contact email; annualreports.com 404)"
 
   - id: VD04
     claim: "The AI supercomputer was not yet operational on 2026-01-12"
@@ -61,10 +61,10 @@ items:
 
   - id: VD07
     claim: "Independent analyst assessment of Lilly's AI strategy or capital allocation, published by 2026-01-12"
-    refs: [G15]
-    status: unverified
-    blocks: "'Analysts said...' or any market-reaction claim. Recorded as a research limitation (evidence-boundaries section 4)"
-    resolution: "Student: Kogod databases (Capital IQ, Bloomberg) or the Q3 2025 earnings-call Q&A"
+    refs: [G15, A27, A30]
+    status: flagged
+    blocks: "'Analysts said...' about Lilly's AI. The assignment's analyst-perspective requirement is met at industry level (A27 Deloitte, A22 BCG authors), and the investor lens by A30 (no AI question in the transcribed Q3 2025 call). Lilly-specific analyst views remain a documented limitation"
+    resolution: "Optional: Kogod databases (Capital IQ, Bloomberg) for pre-cutoff notes"
 
   - id: VD08
     claim: "Thomas Fuchs's exact appointment dates (announced 2024-10-08, effective 2024-10-21)"
@@ -114,3 +114,31 @@ items:
     status: unverified
     blocks: "Calling F03 peer-reviewed; citing Part 1 or the Clinical Therapeutics paper"
     resolution: "Library search (student) or further lookup"
+
+  - id: VD15
+    claim: "McKinsey Global Institute estimate: generative AI worth $60-110 billion a year to pharma and medical products (A31)"
+    refs: [A31]
+    status: unverified
+    blocks: "Citing the figure at all"
+    resolution: "Student saves the McKinsey page in a browser (four automated attempts timed out)"
+
+  - id: VD16
+    claim: "CBO (2021): U.S. pharmaceutical industry R&D of $83 billion in 2019 (A32)"
+    refs: [A32]
+    status: unverified
+    blocks: "Citing the figure"
+    resolution: "Student saves the CBO report (cbo.gov refused the automated fetch)"
+
+  - id: VD17
+    claim: "A measured 2024 global pharmaceutical market total"
+    refs: [A29]
+    status: unverified
+    blocks: "Stating a 2024 global total. A29 gives only a 2029 forecast ($2.4Tn, list prices) and growth rates; do not back-calculate"
+    resolution: "Full IQVIA report or another dated pre-cutoff source; otherwise use the forecast, labelled as a forecast"
+
+  - id: VD18
+    claim: "Lilly is in Deloitte's top-20 cohort (A27)"
+    refs: [A27]
+    status: unverified
+    blocks: "Saying Deloitte's figures include Lilly"
+    resolution: "Find the cohort list in A27's appendix or methodology document"

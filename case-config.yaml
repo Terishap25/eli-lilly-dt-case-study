@@ -43,10 +43,11 @@ case:
   # discovery while balancing scientific reliability, capital investment, proprietary data
   # protection, competitive advantage, and technology partner dependency?"
 
-  # Additional technical stakeholder (D22), subject to verification. Title VERIFIED from A3
+  # Second supporting executive (D22, D34). Kit schema has one supporting_executive field,
+  # so this is an added field; the kit fields above are unchanged. Title VERIFIED from A3
   # (Lilly release, 2025-10-28); appointment Oct 2024 (A26); exact dates unverified (VD08).
-  technical_stakeholder_name: "Thomas Fuchs"   # middle initial "J." appears only in search-result titles; unverified
-  technical_stakeholder_title: "Senior Vice President and Chief AI Officer"
+  supporting_executive_2_name: "Thomas Fuchs"   # middle initial "J." appears only in search-result titles; unverified
+  supporting_executive_2_title: "Senior Vice President and Chief AI Officer"
 
   case_type: "business"
 
@@ -59,6 +60,8 @@ course:
   semester: "Fall 2026"
   # Assignment constraint: case company must differ from the group DT project company.
   group_project_company: "Dominion Energy"
+  # Tool path (D08, D34): Claude Code (in VS Code), GitHub, Perplexity (now at usage limit), ChatGPT.
+  tool_path: "Claude Code, VS Code, GitHub, Perplexity, ChatGPT"
 
 # -----------------------------------------------------------------------------
 # DOCUMENT SETTINGS

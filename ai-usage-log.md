@@ -8,6 +8,8 @@ This log records which AI tools were used, the key prompts, what each tool produ
 where the output helped, and where a human had to correct or verify it. It is an
 assignment deliverable and feeds the two-page report.
 
+**Session times.** Times come from the Claude Code transcript (the timestamp of the student's prompt, and of the last record before the next prompt), converted from UTC to EST. Git commit times are **not** used as session times. Where no transcript or tool record exists, the entry says "Exact session time not recorded". Corrected 2026-12-14: before then, only the first session's entry carried a time.
+
 **How to read the entries.** Each entry says how the information reached this log:
 - **Observed**: the tool writing the entry saw it happen in its own session.
 - **Reported**: the student described it; the tool writing the entry did not see it and
@@ -16,6 +18,8 @@ assignment deliverable and feeds the two-page report.
 ---
 
 ## Before this repository's first logged session (Reported)
+
+**Exact session time not recorded.** No transcript or tool record of these steps is available.
 
 These steps happened before Claude Code had access to the repository. They are recorded
 from the student's account at the start of the 2026-12-13 session. No transcript of the
@@ -78,7 +82,9 @@ student stated.
 
 ---
 
-## Session 2026-12-13 23:47 EST, Claude Code (Opus 5.5) (Observed)
+## Session 2026-12-13, 23:46–23:50 EST, Claude Code (Opus 5.5) (Observed)
+
+*Time source: Claude Code transcript timestamps (prompt and last record), converted from UTC.*
 
 **Where we left off**: The repository had been relocated out of iCloud and was clean,
 with no case configuration.
@@ -142,7 +148,9 @@ research or drafting.
 
 ---
 
-## Session 2026-12-13 (continued), Claude Code (Opus 5.5) (Observed)
+## Session 2026-12-13, 23:52–23:54 EST, Claude Code (Opus 5.5) (Observed)
+
+*Time source: Claude Code transcript timestamps, converted from UTC.*
 
 **Where we left off**: Setup was committed locally as `a0ee237` and was waiting for the
 student's approval to push.
@@ -206,7 +214,9 @@ prepare the source-collection research plan. No drafting.
 
 ---
 
-## Session 2026-12-14, Claude Code (Opus 5.5): research milestone
+## Session 2026-12-14, 00:03–00:21 EST, Claude Code (Opus 5.5): research milestone
+
+*Time source: Claude Code transcript timestamps, converted from UTC.*
 
 **Where we left off**: Setup and the research plan were pushed (`8aa26e0`); source collection was next.
 **Plan**: Document the student's Perplexity and ChatGPT research, map it to the plan, retrieve and verify priority sources, register and assess them, reframe the dilemma, commit and push, then stop for approval. **No drafting.**
@@ -258,7 +268,9 @@ prepare the source-collection research plan. No drafting.
 - **Not done**: no drafting (awaiting approval, D20); 7 targeted Perplexity searches and 5 manual retrievals listed in `research/research-plan-coverage.md`.
 - **Next**: student reviews the assessment and decides; student saves A19, A20, A7 and the financial PDFs.
 
-## Session 2026-12-14 (continued), Claude Code (Opus 5.5): follow-up source investigation
+## Session 2026-12-14, 00:23–00:31 EST, Claude Code (Opus 5.5): follow-up source investigation
+
+*Time source: Claude Code transcript timestamps, converted from UTC. The conversation was compacted at 00:30 EST.*
 
 **Key prompt (student, summarized)**: Find 8 to 12 more credible sources, published no later than 2026-01-12, on seven areas: analyst views of Lilly's AI capital allocation; NVIDIA dependency and lock-in; federated-learning privacy attacks; limits of AI drug discovery; R&D cost estimates after 2016; competitor AI strategies; organizational and cultural barriers. For each, give title, author, date, URL, findings, affiliations, limits and relevance, and separate general-industry from Lilly-specific evidence. No invented sources; report gaps honestly.
 
@@ -284,7 +296,9 @@ prepare the source-collection research plan. No drafting.
 - **Completed**: follow-up report; gap tracker (G10, G11, G12 now partly closed; G15 still open; counts recomputed: Open 7 · Partly closed 8 · Closed 5); research-plan coverage updated; E11 logged; milestone commit and push.
 - **Not done**: no drafting (still awaiting approval, D20); the sources are not registered; Part 1 of Bender & Cortés-Ciriano and the RAND underlying paper were not read.
 
-## Session 2026-12-14 (continued), Claude Code (Opus 5.5): registration and targeted verification
+## Session 2026-12-14, 00:31–00:45 EST, Claude Code (Opus 5.5): registration and targeted verification
+
+*Time source: Claude Code transcript timestamps, converted from UTC.*
 
 **Key prompt (student, summarized)**: Approved moving forward with the Additional Sources document. Perplexity has reached its usage limit, so research continues with Claude Code and ChatGPT. Approved decisions:
 - register the 11 sources;
@@ -354,3 +368,52 @@ Ten research requirements:
   - Both need the student's browser.
 - **Not done**: Additional Sources drafting has not started; this session stopped after the research records so the student can review them first.
 - **Verifier**: author and verifier were the same session for everything above.
+
+## Session 2026-12-14, 00:46–00:47 EST, Claude Code (Opus 5.5): assignment compliance question
+
+*Time source: Claude Code transcript timestamps, converted from UTC.*
+
+- **Prompt (student)**: "i want to ask you have you been following this pdf"
+- **Action**: Claude re-read the whole 12-page assignment PDF (text extracted locally) instead of answering from memory.
+- **Finding**: Setup and process followed the PDF. Three gaps against it were found:
+  - analyst perspectives for the Main Case;
+  - market size for the Supplement;
+  - session times missing from the log.
+
+  Claude also had been applying a starter-kit gate (a saved financial PDF) that the PDF does not require.
+- **Lesson**: the controlling document should be re-read at milestones, not recalled. This led to the compliance checklist (next session).
+
+## Session 2026-12-14, 00:49 EST (start), Claude Code (Opus 5.5): compliance milestone
+
+*Time source: Claude Code transcript timestamp of the student's prompt, converted from UTC. End time: see the commit for this milestone. The commit time records when the work was saved, not when the session started.*
+
+- **Where we left off**: follow-up sources registered; YELLOW retained; the student asked whether Claude had been following the PDF.
+- **Objectives (student)**:
+  - make the repository comply with the PDF;
+  - correct the log;
+  - targeted research on analyst perspectives and market size;
+  - reassess gaps against the PDF rather than the kit;
+  - commit and push;
+  - ask about READING_A_CASE.md before drafting.
+- **Tools**: Claude Code (Bash, file tools, web search, direct HTTP fetch); one web-fetch subagent (McKinsey; failed); GitHub REST API (public template trees, unauthenticated).
+- **Major actions**:
+  - **PDF copy and checklist**:
+    - Copied the PDF unchanged to `assignment/`; SHA-256 matches the Downloads original; git-ignored (D31).
+    - Wrote `assignment/assignment-compliance.md`: 84 requirements from §§1–3 and the §3.2 checklist, each with page, type, file, status, evidence, action and approval flag. Added §D (kit safeguards that are not blockers) and §E (genuine blockers).
+    - Added the milestone rule to `CLAUDE.md` and `PROJECT_CONTEXT.md` (D30).
+  - **Log times**: added from transcript timestamps for every Claude Code session. Pre-repository ChatGPT work: "Exact session time not recorded". Git commit times not used.
+  - **Template provenance**: compared the first commit's 93 files by content hash. All 93 are byte-identical to the course template; 46 differ from or are missing in the upstream kit. Recorded in `assignment/template-provenance.md`. **Not confirmed** until the student checks GitHub (D32).
+  - **Analyst perspectives**:
+    - Deloitte, March 2025 (A27, INTERESTED): R&D returns of 5.9%, but 3.8% without GLP-1s. Its 2026 edition was excluded as probably post-cutoff.
+    - Lilly's Q3 2025 call (A30): no AI-related term appears in the transcribed call, and none of the 14 analysts' questions was about AI. Reported as an absence, not as an analyst conclusion.
+  - **Market size**: IQVIA deck, August 2025 (A29). A forecast of $2.4Tn by 2029 at list prices, kept separate from measured items. IQVIA R&D release (A28): $102Bn is *funding*, not R&D spend. **No credible estimate of the AI-drug-discovery market** (vendor estimates diverge, methods paywalled). McKinsey (A31, four failed fetches) and CBO (A32, 403) are unverified and must not be cited.
+  - **Financial gate**: relaxed (D29). Filing-traced figures may be drafted; the missing PDF is a recorded retrieval limitation.
+  - **Config, registry and tracker**: Fuchs added as second supporting executive; tool path added. Registry now 45 entries (T1 15 / T2 17 / T3 13), computed by script. Debt tracker VD15–VD18 added; VD03 and VD07 reclassified. Decisions D29–D34.
+- **Verification activities**: 32 quoted phrases in the new evidence file matched against source texts by script (0 missing). Analyst question topics re-read from the transcript. Commit and entry counts computed by script.
+- **Corrections**: E16 (a commit count typed from memory: 9, actually 7); E17 (incomplete topic list for the analysts' questions). Both caught before commit.
+- **Not done**: no drafting. READING_A_CASE.md confirmation pending (R13).
+- **Next steps**:
+  - student confirms reading READING_A_CASE.md, then Additional Sources;
+  - student checks the template "generated from" line;
+  - student supplies the Canvas file names before export.
+- **Verifier**: author and verifier were the same session.
