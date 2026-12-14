@@ -12,7 +12,7 @@ A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
 **Last updated**: 2026-12-14 (source-level verification; C23 added after follow-up)
-**Summary** (computed): 37 claims · PARTIAL 6 · SUPPORTED 3 · VERIFIED 28
+**Summary** (computed): 40 claims · PARTIAL 6 · SUPPORTED 4 · VERIFIED 30
 
 ---
 
@@ -101,6 +101,9 @@ MECHANISM claims, record which of these was verified.
 | C35 | Fuchs described Lilly's AI approach: buy what accelerates, build what differentiates (data incl. failed molecules); an AI registry of hundreds of projects with risk review (compliance, legal, cyber security); chemists brought on board by consensus building | ATTRIBUTION | SOURCE | VERIFIED (as attributed) | A25 transcript (EDITED) | Claude Code 2026-12-14 | Paraphrased only (EDITED source). CORPORATE ASSERTIONS: no independent check of the registry or adoption |
 | C36 | Daniel Skovronsky is Lilly's chief scientific officer and president, Lilly Research Laboratories | ROLE | SOURCE | VERIFIED | A1 (2025-09-09) | Claude Code 2026-12-14 | A1 adds "and Lilly Immunology" |
 | C37 | Lilly's Q3 2025 results do not report AI spending separately from R&D | ABSENCE | SOURCE | VERIFIED (full release text) | Q3 full release: no AI spending line; AI appears only in the risk statement and an announcement headline | Claude Code 2026-12-14 | Applies to the Q3 release; the 10-K is held as notes only (T2) |
+| C38 | Zepbound contains tirzepatide, a GIP receptor and GLP-1 receptor agonist (the same molecule as Mounjaro) | MECHANISM | SOURCE (student-supplied URL) | VERIFIED | F12 FDA prescribing information, §1 and §11 | Claude Code 2026-12-14 | Closes VD22 |
+| C39 | TuneLab terms and architecture: data from "hundreds of thousands of unique molecules"; partners contribute training data in return for access; third-party hosting; federated learning; 16 launch models on Rhino FCP with NVIDIA FLARE; about a dozen start-ups | EXISTENCE; MECHANISM; QUANT | SOURCE | VERIFIED (as announced and attributed) | A1; A16; A2 | Claude Code 2026-12-14 | COMPANY and vendor claims; privacy protection untested (C07) |
+| C40 | The lab would use BioNeMo, "expands on" the supercomputer, adds NVIDIA Clara models to TuneLab, and would explore clinical, manufacturing and commercial uses; NVIDIA present in all three initiatives | EXISTENCE; FRAMING | SOURCE | SUPPORTED (facts verified in A5, A2, A3, Q3; the "every layer" reading is the author's) | A5; A2; A3; Q3 headline | Claude Code 2026-12-14 | Labelled "Author's interpretation" (VD26) |
 
 ---
 
@@ -128,3 +131,4 @@ so they are kept out of the matrix count.
 | 2026-12-14 | C18–C20 notes updated after the document-level review (benchmarks, FDA scope, MELLODDY interest) | Claude Code |
 | 2026-12-14 | C32–C33 added for Main Case Section 2 | Claude Code |
 | 2026-12-14 | C34–C37 added for Main Case Section 3 and the §2 revision; C33 wording set to 57.4% | Claude Code (same session as the draft) |
+| 2026-12-14 | C38–C40 added (Zepbound label; Main Case Section 4) | Claude Code (same session as the draft) |

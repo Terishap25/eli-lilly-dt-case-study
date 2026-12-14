@@ -14,8 +14,8 @@
 #
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
-last_updated: "2026-12-14"  # Main Case §§1-2 revision and §3
-document_debt_count: 6   # VD19-VD20 (Additional Sources), VD22-VD25 (Main Case §§1-3); VD21 resolved
+last_updated: "2026-12-14"  # Main Case §1 trim, VD22 resolved, §4
+document_debt_count: 6   # VD19-VD20 (Additional Sources), VD23-VD26 (Main Case §§1-4); VD21, VD22 resolved
 items:
   - id: VD01
     claim: "Size of the NVIDIA co-innovation lab commitment: 'up to $1 billion' (A5) vs. reported 'will spend $1 billion' (A19, Reuters) and 'more than $1 billion' (A20, Fierce)"
@@ -29,7 +29,7 @@ items:
     refs: [A5, E04]
     status: unverified
     blocks: "Quoting Ricks from A5 verbatim without noting the copy used"
-    resolution: "Student saves Lilly's IR copy of the 2026-01-12 release; compare. 2026-12-14 (Main Case §1 revision): attempted at the student's request. A web search located candidate Lilly copies (investor.lilly.com, node 53651); the automated fetch was refused by the Claude Code permission system, so nothing was read. An unverified search summary suggests Lilly's copy may give a different lab start date ('March 31' vs NVIDIA's 'early this year'); this is a lead only. The Main Case quotes NVIDIA's copy and cites it as A5. STILL OPEN"
+    resolution: "Student saves Lilly's IR copy of the 2026-01-12 release; compare. 2026-12-14 (Main Case §1 revision): attempted at the student's request. A web search located candidate Lilly copies (investor.lilly.com, node 53651); the automated fetch was refused by the Claude Code permission system, so nothing was read. An unverified search summary suggests Lilly's copy may give a different lab start date ('March 31' vs NVIDIA's 'early this year'); this is a lead only. The Main Case quotes NVIDIA's copy and cites it as A5. 2026-12-14 (second attempt): the student supplied https://investor.lilly.com/node/53651/pdf; Lilly's server returned an 'Access Denied' page to the automated request, and a retry through Lilly's HTML page and IR mirror was refused by the Claude Code permission system. STILL OPEN: closes when the student saves Lilly's PDF into sources/ and the quotation is compared"
 
   - id: VD03
     claim: "Full-text financial PDFs (FY2024 10-K, Q3 2025 results) not saved locally; acquired IPR&D and capital expenditure figures unverified"
@@ -165,11 +165,11 @@ items:
     resolution: "Comes from search summaries, not the reports. Either check two vendor figures or drop the ratio"
 
   - id: VD22
-    claim: "Lilly's incretin medicines (Mounjaro, Zepbound) belong to the 'GLP-1' drug class that Deloitte excludes in its 3.8% return scenario (Main Case §2 juxtaposition)"
-    refs: [Q3, A27, A11]
-    status: flagged  # partly resolved
-    blocks: "Treating Zepbound as GLP-1-class on a source basis"
-    resolution: "Q3 calls them the 'incretin portfolio'; Deloitte names 'GLP-1s for diabetes and weight-loss' but not the products. PARTLY RESOLVED: Q3 describes Mounjaro (tirzepatide) as 'a GIP/GLP-1 dual receptor agonist', now quoted in §2. A11 (Ricks) also calls tirzepatide GIP/GLP. No source in hand states Zepbound's molecule or mechanism. 2026-12-14 (§2 revision): the student asked for an FDA or Lilly primary source. Candidates were found by web search (FDA press release of 2023-11-08 on Zepbound's approval; Lilly's approval release), but the automated fetch was refused by the Claude Code permission system, and the search summaries are not used as evidence. The Main Case therefore states no mechanism for Zepbound: it quotes the release's description of Mounjaro only, and presents Deloitte's GLP-1 exclusion as an industry-level estimate without classifying Lilly's products. STILL OPEN; closes when the student saves the FDA or Lilly page"
+    claim: "Zepbound's active ingredient and mechanism (Main Case §2)"
+    refs: [Q3, A27, A11, F12]
+    status: verified  # 2026-12-14
+    blocks: "Nothing"
+    resolution: "RESOLVED 2026-12-14 with FDA-approved prescribing information (F12, NDA 217806, revised 03/2024), supplied by the student: 'ZEPBOUND (tirzepatide) ... contains tirzepatide, a GIP receptor and GLP-1 receptor agonist' (section 11); indications section: 'a glucose-dependent insulinotropic polypeptide (GIP) receptor and glucagon-like peptide-1 (GLP-1) receptor agonist'. Main Case §2 now identifies Zepbound as the same molecule as Mounjaro. Deloitte's exclusion is still described at industry level; Deloitte does not name products"
 
   - id: VD23
     claim: "Plain-language definitions of wet labs and dry labs (Main Case §1)"
@@ -183,11 +183,19 @@ items:
     refs: [A25, C35]
     status: unverified
     blocks: "Presenting the registry or adoption as independently confirmed; quoting A25 verbatim"
-    resolution: "EDITED transcript of a company executive at an interested venue; paraphrased and labelled as management's description in the case. No independent source in hand"
+    resolution: "EDITED transcript of a company executive at an interested venue; paraphrased and labelled as management's description in the case. No independent source in hand. 2026-12-14: student directed that it be retained as an attributed management perspective"
 
   - id: VD25
     claim: "Main Case §3 author's analysis: public evidence shows investment and new roles but not a redesigned discovery organization; open management questions (accountability, talent, incentives, integration)"
     refs: [A1, A5, A12, A25, A26]
     status: flagged
     blocks: "Presenting the analysis as fact"
-    resolution: "Interpretation, labelled 'Author's analysis' in the text. Based on absence of public evidence, which does not show that no change occurred. Student to judge whether the framing is fair"
+    resolution: "Interpretation, labelled 'Author's analysis' in the text. Based on absence of public evidence, which does not show that no change occurred. 2026-12-14: student directed that it be retained as qualified analysis"
+
+  - id: VD26
+    claim: "Main Case §4 author's interpretation: TuneLab, the supercomputer and the lab as complementary (data, compute, experimental loop); NVIDIA present at every layer"
+    refs: [A1, A2, A3, A5, A16, Q3]
+    status: flagged
+    blocks: "Presenting the complementarity as Lilly's stated strategy"
+    resolution: "Labelled 'Author's interpretation' as D37 requires. A5 links the lab to the supercomputer and TuneLab; no source describes data, model or cost flows among the three. The NVIDIA-layer reading rests on A2 (vendor), A3/Q3 and A5. Qualified analysis"
+

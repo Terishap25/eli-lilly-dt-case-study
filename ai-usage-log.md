@@ -630,3 +630,37 @@ Ten research requirements:
   - Then Section 4.
 - **Verifier**: author and verifier were the same session.
 
+## Session 2026-12-14, 09:22 EST (start), Claude Code (Opus 5.5): Main Case, Section 4
+
+*Time source: Claude Code transcript timestamp of the student's prompt (14:22:30 UTC), converted to EST.*
+
+- **Objectives**:
+  - cut Section 1 to 300 words;
+  - verify the Ricks quotation against Lilly's PDF;
+  - resolve VD22 from the FDA label;
+  - record the caught R&D error;
+  - draft Section 4.
+- **Tools**: Claude Code (Bash, file tools, Python); curl fetches of the two URLs the student supplied.
+- **Key prompts**: the student's pasted instruction list ("Resume from commit 4d51ddb…").
+- **Major actions**:
+  - **FDA label**: downloaded (39 pages) and saved as F12, a US government-hosted document. It confirms Zepbound contains tirzepatide, "a GIP receptor and GLP-1 receptor agonist". VD22 resolved. §2 now says Zepbound is the same molecule as Mounjaro (346 words). F12 is added to the registry and to the Additional Sources source list.
+  - **Lilly PDF**: the server returned an "Access Denied" page. A retry via Lilly's HTML page and mirror was refused by the Claude Code permission system and not attempted otherwise. VD02 stays open.
+  - **Section 1**: cut to 300 words.
+  - **Section 4 drafted** (451 words):
+    - TuneLab: terms, federated design, vendor and count claims, with attribution;
+    - the supercomputer: no cost or date given; Ricks's machine-transcript remark flagged as such;
+    - the lab: links to the supercomputer and TuneLab;
+    - a labelled author's interpretation of complementarity and of NVIDIA's presence at every layer (VD26).
+  - **Records**:
+    - E31 recorded (R&D classification).
+    - VD24 and VD25 retained as directed.
+    - VD19 open.
+    - Matrix C38–C40.
+    - D39.
+- **Verification activities** (same session):
+  - 11 quoted spans in §4 traced to source files.
+  - Word counts by script.
+  - YAML parsed: 26 items.
+- **Next steps**: student review of §4; student saves Lilly's 2026-01-12 PDF to close VD02; then Section 5.
+- **Verifier**: author and verifier were the same session.
+

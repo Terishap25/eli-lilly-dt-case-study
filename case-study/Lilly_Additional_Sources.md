@@ -328,6 +328,7 @@ Dates are publication dates. "Restricted" means the full text is held locally fo
 
 - **[F10]** Andrew Edgecliffe-Johnson, "How Paul Hudson runs Sanofi's AI 'Fight Club'," *Semafor*, Sept. 12, 2025. https://www.semafor.com/article/09/12/2025/how-paul-hudson-runs-sanofis-ai-fight-club. CEO-led AI governance at Sanofi. Independent outlet; a competitor's own claims. Restricted.
 - **[F11]** Alexa Mikhail, "CEO of pharma giant Sanofi says businesses should stop 'AI washing'," *Fortune*, Nov. 11, 2024. https://fortune.com/2024/11/11/sanofi-ceo-ai-washing-biopharma-companies-tech-implementation/. Hudson's caution about overclaiming AI. Independent outlet; a competitor's own claims. Restricted.
+- **[F12]** U.S. Food and Drug Administration, ZEPBOUND (tirzepatide) prescribing information, NDA 217806, revised March 2024. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217806s003lbl.pdf. Identifies Zepbound's active ingredient as tirzepatide, "a GIP receptor and GLP-1 receptor agonist." Labeling text is written by Lilly and approved by the FDA.
 
 ### Regulators
 

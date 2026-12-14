@@ -6,7 +6,7 @@ with how each was caught and what was done about it. This is primary evidence fo
 Per `AGENTS.md`, these are material worth naming, not mistakes to hide.
 
 **Last updated**: 2026-12-14
-**Entries**: 30 (E01–E30). E04 is unresolved
+**Entries**: 31 (E01–E31). E04 is unresolved
 
 ## Status as of 2026-12-14
 
@@ -76,3 +76,4 @@ STUDENT-KNOWLEDGE · VERIFY-SKILL (a `/verify-*` run) · INDEPENDENT-VERIFIER (a
 | E28 | 2026-12-14 | Claude Code (Opus 5.5) | Same draft, §8 A28 and A11 entries | MISATTRIBUTION (title) | A28 cited as "Global Trends in R&D 2025" press release; A11 title shortened without marking | A28 release headline: "Stabilization and improvement seen in multiple key biopharma R&D metrics, says IQVIA Institute Report"; A11 full title ends "…Dave Ricks, Chair and CEO of Eli Lilly" | STUDENT-KNOWLEDGE prompted the check (review item 12); found by SOURCE-CHECK script | Corrected; incomplete titles (A27, A3, Q3, F06, F08 date) completed as writing fixes | — |
 | E29 | 2026-12-14 | Claude Code (Opus 5.5) | Revision draft, §5.2 (before commit) | DISTORTION (unmarked alteration inside quotation marks) | Quoted the Phase I benchmark as "range from 40% to 55–65%" | A22 text: "range from 40%(p15) to 55– 65%.(p1),(p16),(p17)". The citation markers were silently dropped inside the quotation | SOURCE-CHECK (Claude re-read the revised row) | Quotation marks removed; the figure is now attributed in plain text | C18 |
 | E30 | 2026-12-14 | Claude Code (Opus 5.5) | Revision draft, §7.2 (before commit) | FABRICATION (own words in quotation marks; repeat of a pattern removed in the previous round) | Fuchs dates confirmed only to "announced by October 9, 2024" | That phrase is Claude's, not a source's | SOURCE-CHECK (Claude reviewing its own condensing edit) | Quotation marks removed | C23 |
+| E31 | 2026-12-14 | Claude Code (Opus 5.5) | Main Case §2 working draft (before commit) | MISSTATEMENT (financial classification) | Lilly's financial statements "report research and development as a single expense line" | The income statement shows acquired in-process R&D as a separate line from R&D (A12 XBRL; Q3 release) | SOURCE-CHECK (Claude, while recording the claim in the matrix) | Reworded before commit to rest on the Q3 release only: its results "do not break out" AI spending from R&D | C37 |

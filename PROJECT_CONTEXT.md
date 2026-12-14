@@ -23,11 +23,11 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Main Case being written section by section (D37). Sections 1–2 revised after conditional approval and Section 3 drafted (D38). **Pause for student review before Section 4.** No Technical Supplement or Teaching Note yet.
+**Phase**: Main Case being written section by section (D37). Sections 1–3 conditionally approved; Section 4 drafted (D39). **Pause for student review before Section 5.** No Technical Supplement or Teaching Note yet.
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
 - [~] Additional Sources: revised in `case-study/Lilly_Additional_Sources.md`, 4,685 words, 32 sources; document-level review by student + ChatGPT; independent source verification pending (VD19)
-- [~] Main Case: §§1–3 drafted in `case-study/Lilly_Main_Case.md` (301 / 337 / 335 words; 988 total); §§4–8 to come (target ~2,550; range 1,500–3,000). Open: VD02 (Lilly's copy of the Jan 12 release), VD22 (Zepbound mechanism), VD24–VD25
+- [~] Main Case: §§1–4 drafted in `case-study/Lilly_Main_Case.md` (300 / 346 / 335 / 451 words; 1,590 in the document); §§5–8 to come (target ~2,550; range 1,500–3,000). Open: VD02 (Lilly's copy of the Jan 12 release), VD19, VD23–VD26
 - [ ] Technical Supplement — not started (target 1,200; range 500–1,500)
 - [ ] Teaching Note — OPTIONAL, not graded, not planned without the student's approval
 
