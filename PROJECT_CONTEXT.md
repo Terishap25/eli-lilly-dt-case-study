@@ -19,7 +19,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Setup Complete — Ready for Source Collection
+**Phase**: Source Collection: plan ready (`research/research-plan.md`); no sources gathered yet. Drafting is gated on `/assess-sources` plus the student's approval (D14)
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
 - [ ] Additional Sources — not started (target 4,000; range 3,000–5,000)
@@ -49,6 +49,7 @@ See `verification-debt.yaml` and `research/verification-matrix.md`.
 | `research/gap-tracker.md` | Evidence gaps and research priorities |
 | `research/decision-log.md` | Decisions, who made them, and why |
 | `research/rubric-self-assessment.md` | Running self-assessment against assignment §3.2 |
+| `research/research-plan.md` | Prioritized source-collection plan and Perplexity prompts |
 
 ## Key Decisions Made
 
@@ -67,6 +68,6 @@ See `research/decision-log.md`. Headlines:
 ## Next Steps
 
 1. Student reads `READING_A_CASE.md` (required before drafting)
-2. Gather primary sources (see `research/gap-tracker.md` priorities) into `sources/`
+2. Run Phase 1 of `research/research-plan.md` (Perplexity prompts 1A–1D); save the originals into `sources/`
 3. Run `/add-sources`, then `/assess-sources`
 4. Verify matrix claims C01–C08 before any drafting

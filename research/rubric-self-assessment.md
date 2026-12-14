@@ -62,5 +62,5 @@ Status: **Met** · **In progress** · **Not started** · **N/A** (optional, not 
 | Item | Status | Evidence / what is missing |
 |------|--------|----------------------------|
 | AI usage log maintained throughout | In progress | Started 2026-12-13 |
-| Multiple commits showing iterative progress | In progress | Setup commit is the second commit. Commit after each stage (§2.5) |
+| Multiple commits showing iterative progress | In progress | 3 commits as of 2026-12-13, pushed to the private remote. Standing rule: commit and push at each milestone (D15) |
 | All required documents complete (Main Case, Supplement, Additional Sources) | Not started | |

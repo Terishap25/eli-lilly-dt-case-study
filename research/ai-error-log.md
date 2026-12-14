@@ -6,9 +6,9 @@ with how each was caught and what was done about it. This is primary evidence fo
 Per `AGENTS.md`, these are material worth naming, not mistakes to hide.
 
 **Last updated**: 2026-12-13
-**Entries**: 0
+**Entries**: 1
 
-## Status as of setup
+## Status as of setup (still true for company claims)
 
 **No AI errors have been caught yet, because no AI output has been checked yet.** Zero
 entries here means nothing has been examined. It does not mean the AI output is clean.
@@ -44,4 +44,4 @@ STUDENT-KNOWLEDGE · VERIFY-SKILL (a `/verify-*` run) · INDEPENDENT-VERIFIER (a
 
 | ID | Date found | Tool that erred | Where (file or prompt) | Error type | What the AI said | What the source says (ID + locator) | How caught | Correction made | Matrix ID |
 |----|-----------|-----------------|------------------------|-----------|------------------|-------------------------------------|-----------|-----------------|-----------|
-| — | — | — | — | — | — | — | — | — | — |
+| E01 | 2026-12-13 | Claude Code (Opus 5.5) | `ai-usage-log.md`, milestone 2 entry | FABRICATION (a count stated from memory) | "22 Perplexity prompts" | `research/research-plan.md` contains 25 prompts (`grep -c '^> **Prompt '`) | SOURCE-CHECK (Claude recounted before committing) | Corrected to 25 before commit | — |

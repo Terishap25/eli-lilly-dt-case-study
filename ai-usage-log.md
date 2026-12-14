@@ -139,3 +139,67 @@ research or drafting.
 - **Next session**: the student reads `READING_A_CASE.md`; gather the primary sources
   listed in `research/gap-tracker.md`; run `/add-sources` and `/assess-sources`;
   verify matrix claims C01–C08 before drafting begins.
+
+---
+
+## Session 2026-12-13 (continued), Claude Code (Opus 5.5) (Observed)
+
+**Where we left off**: Setup was committed locally as `a0ee237` and was waiting for the
+student's approval to push.
+**Plan**: Push the setup milestone, confirm the local and remote branches match, and
+prepare the source-collection research plan. No drafting.
+
+### Key prompt
+
+> Yes, please push commit a0ee237 to origin/main. Keep the repository private until
+> final submission. Confirm that the push succeeded and that the local and remote
+> branches are synchronized. Going forward, commit and push after each completed major
+> milestone […] After pushing, prepare a prioritized research plan and specific
+> Perplexity search prompts for our source collection phase. Do not begin drafting the
+> case documents until we have assessed the source quality and I have approved
+> proceeding.
+
+### Milestone 1: setup pushed
+
+- `git push origin main` succeeded: `b1093f2..a0ee237  main -> main`.
+- **Sync checked against the server, not just the local tracking ref.**
+  `git ls-remote origin refs/heads/main` returned `a0ee2375efd8…`, matching local
+  `main`. `git status` showed `main...origin/main` with no divergence.
+- **Visibility**: an anonymous request to GitHub's API for the repository returned
+  HTTP 404, which is what GitHub returns for a private repository. This is indirect
+  evidence. Claude cannot change or directly read visibility settings, and visibility
+  was not changed.
+
+### Milestone 2: source-collection plan prepared
+
+- Created `research/research-plan.md`: five phases mapped to gaps G01–G16 and claims
+  C01–C14, with 25 Perplexity prompts, rules for saving sources, a stopping rule for
+  calling `/assess-sources`, and commit points.
+- **Design choice, a process lesson**: the prompts are worded as open questions
+  ("Did Lilly and NVIDIA announce…? If not, say so") rather than ones that assume the
+  brief's claims ("When did Lilly launch TuneLab?"). A prompt that assumes the claim
+  invites the search tool to confirm whatever the brief already believes.
+- The plan treats every Perplexity answer as a lead only. The original document is what
+  gets saved and registered, and any citation that does not say what Perplexity claimed
+  is to be logged in `research/ai-error-log.md`.
+- Added decisions D14 (drafting waits for `/assess-sources` plus the student's approval)
+  and D15 (commit and push at each milestone; repository private until submission) to
+  `research/decision-log.md`. Updated `PROJECT_CONTEXT.md` and
+  `research/rubric-self-assessment.md`.
+
+### Where AI output was helpful
+
+- Mapping each search prompt to the specific claim and gap it is meant to settle, so
+  every result has a place in the verification matrix.
+
+### Where verification or correction was needed
+
+- None in this segment. No research was run, so there was no AI output to check.
+
+### Closing summary
+
+- **Completed**: setup pushed and confirmed in sync; research plan written; this entry;
+  milestone commit and push (see below).
+- **Next**: the student runs Phase 1 prompts (1A–1D) in Perplexity and saves the original
+  sources into `sources/`, then Claude runs `/add-sources`. The student reads
+  `READING_A_CASE.md`.
