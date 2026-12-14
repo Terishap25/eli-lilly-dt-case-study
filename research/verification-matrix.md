@@ -12,7 +12,7 @@ A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
 **Last updated**: 2026-12-14 (source-level verification; C23 added after follow-up)
-**Summary** (computed): 40 claims · PARTIAL 6 · SUPPORTED 4 · VERIFIED 30
+**Summary** (computed): 41 claims · PARTIAL 6 · SUPPORTED 5 · VERIFIED 30
 
 ---
 
@@ -104,6 +104,7 @@ MECHANISM claims, record which of these was verified.
 | C38 | Zepbound contains tirzepatide, a GIP receptor and GLP-1 receptor agonist (the same molecule as Mounjaro) | MECHANISM | SOURCE (student-supplied URL) | VERIFIED | F12 FDA prescribing information, §1 and §11 | Claude Code 2026-12-14 | Closes VD22 |
 | C39 | TuneLab terms and architecture: data from "hundreds of thousands of unique molecules"; partners contribute training data in return for access; third-party hosting; federated learning; 16 launch models on Rhino FCP with NVIDIA FLARE; about a dozen start-ups | EXISTENCE; MECHANISM; QUANT | SOURCE | VERIFIED (as announced and attributed) | A1; A16; A2 | Claude Code 2026-12-14 | COMPANY and vendor claims; privacy protection untested (C07) |
 | C40 | The lab would use BioNeMo, "expands on" the supercomputer, adds NVIDIA Clara models to TuneLab, and would explore clinical, manufacturing and commercial uses; NVIDIA present in all three initiatives | EXISTENCE; FRAMING | SOURCE | SUPPORTED (facts verified in A5, A2, A3, Q3; the "every layer" reading is the author's) | A5; A2; A3; Q3 headline | Claude Code 2026-12-14 | Labelled "Author's interpretation" (VD26) |
+| C41 | Section 5 tensions: BCG early clinical figures and "preliminary" caveat; FDA guidance scope; TuneLab data terms; leakage research on other systems; 10-K "data leakage"; NVIDIA's same-day BioNeMo announcements ("an open development platform"); MELLODDY saturating gains; CUDA concern; portability | FRAMING (built on verified QUANT, ATTRIBUTION, MECHANISM) | SOURCE | SUPPORTED | A22 (C18); A13 (C19); A16; F03, F04 (C27); A12; B1; A23 (C20); F01 (C31); F02 | Claude Code 2026-12-14 | Absence statements tracked as VD27 |
 
 ---
 
@@ -132,3 +133,4 @@ so they are kept out of the matrix count.
 | 2026-12-14 | C32–C33 added for Main Case Section 2 | Claude Code |
 | 2026-12-14 | C34–C37 added for Main Case Section 3 and the §2 revision; C33 wording set to 57.4% | Claude Code (same session as the draft) |
 | 2026-12-14 | C38–C40 added (Zepbound label; Main Case Section 4) | Claude Code (same session as the draft) |
+| 2026-12-14 | C41 added (Main Case Section 5) | Claude Code (same session as the draft) |

@@ -14,8 +14,8 @@
 #
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
-last_updated: "2026-12-14"  # Main Case §1 trim, VD22 resolved, §4
-document_debt_count: 6   # VD19-VD20 (Additional Sources), VD23-VD26 (Main Case §§1-4); VD21, VD22 resolved
+last_updated: "2026-12-14"  # Main Case §5
+document_debt_count: 7   # VD19-VD20 (Additional Sources), VD23-VD27 (Main Case §§1-5); VD21, VD22 resolved
 items:
   - id: VD01
     claim: "Size of the NVIDIA co-innovation lab commitment: 'up to $1 billion' (A5) vs. reported 'will spend $1 billion' (A19, Reuters) and 'more than $1 billion' (A20, Fierce)"
@@ -29,7 +29,7 @@ items:
     refs: [A5, E04]
     status: unverified
     blocks: "Quoting Ricks from A5 verbatim without noting the copy used"
-    resolution: "Student saves Lilly's IR copy of the 2026-01-12 release; compare. 2026-12-14 (Main Case §1 revision): attempted at the student's request. A web search located candidate Lilly copies (investor.lilly.com, node 53651); the automated fetch was refused by the Claude Code permission system, so nothing was read. An unverified search summary suggests Lilly's copy may give a different lab start date ('March 31' vs NVIDIA's 'early this year'); this is a lead only. The Main Case quotes NVIDIA's copy and cites it as A5. 2026-12-14 (second attempt): the student supplied https://investor.lilly.com/node/53651/pdf; Lilly's server returned an 'Access Denied' page to the automated request, and a retry through Lilly's HTML page and IR mirror was refused by the Claude Code permission system. STILL OPEN: closes when the student saves Lilly's PDF into sources/ and the quotation is compared"
+    resolution: "Student saves Lilly's IR copy of the 2026-01-12 release; compare. 2026-12-14 (Main Case §1 revision): attempted at the student's request. A web search located candidate Lilly copies (investor.lilly.com, node 53651); the automated fetch was refused by the Claude Code permission system, so nothing was read. An unverified search summary suggests Lilly's copy may give a different lab start date ('March 31' vs NVIDIA's 'early this year'); this is a lead only. The Main Case quotes NVIDIA's copy and cites it as A5. 2026-12-14 (second attempt): the student supplied https://investor.lilly.com/node/53651/pdf; Lilly's server returned an 'Access Denied' page to the automated request, and a retry through Lilly's HTML page and IR mirror was refused by the Claude Code permission system. 2026-12-14 (third note): the student reports that ChatGPT accessed Lilly's official announcement and its indexed PDF and found the wording 'our volume of data' (singular), where NVIDIA's copy (A5, quoted in the Main Case) reads 'our volumes of data'. Not checked by Claude, and ChatGPT's reading is not verification. The case quotes and cites NVIDIA's copy, which is accurate to that copy. Student directed: no further download attempts. OPEN for source archival only; if Lilly's wording is confirmed, the case may note that the two copies differ"
 
   - id: VD03
     claim: "Full-text financial PDFs (FY2024 10-K, Q3 2025 results) not saved locally; acquired IPR&D and capital expenditure figures unverified"
@@ -197,5 +197,12 @@ items:
     refs: [A1, A2, A3, A5, A16, Q3]
     status: flagged
     blocks: "Presenting the complementarity as Lilly's stated strategy"
-    resolution: "Labelled 'Author's interpretation' as D37 requires. A5 links the lab to the supercomputer and TuneLab; no source describes data, model or cost flows among the three. The NVIDIA-layer reading rests on A2 (vendor), A3/Q3 and A5. Qualified analysis"
+    resolution: "Labelled 'Author's interpretation' as D37 requires; 2026-12-14 student directed it be retained as such. A5 links the lab to the supercomputer and TuneLab; no source describes data, model or cost flows among the three. The NVIDIA-layer reading rests on A2 (vendor), A3/Q3 and A5. Qualified analysis"
+
+  - id: VD27
+    claim: "Main Case §5 statements of absence: no independent test of TuneLab's privacy protection; no public metric of adoption, spending use or milestones; lab IP ownership undisclosed"
+    refs: [A5, A16, A2, C07, C25]
+    status: flagged
+    blocks: "Presenting absence of public evidence as evidence that controls or metrics do not exist"
+    resolution: "Scoped to public evidence in the text. Leakage research (F03, F04) concerns other systems, and the text says so. Lock-in is not asserted (F01 is a sector concern; F02 portability)"
 

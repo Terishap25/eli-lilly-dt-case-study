@@ -664,3 +664,30 @@ Ten research requirements:
 - **Next steps**: student review of §4; student saves Lilly's 2026-01-12 PDF to close VD02; then Section 5.
 - **Verifier**: author and verifier were the same session.
 
+
+## Session 2026-12-14, 09:26 EST (start), Claude Code (Opus 5.5): Main Case, Section 5
+
+*Time source: Claude Code transcript timestamp of the student's prompt (14:26:00 UTC), converted to EST.*
+
+- **Objectives**: draft Section 5 (scientific, technological and governance tensions) after Section 4's conditional approval.
+- **Tools**: Claude Code (Bash, file tools, Python). No web access.
+- **Key prompts**: the student's pasted instructions ("Section 4 is conditionally approved…").
+- **Major actions**:
+  - Section 5 drafted (431 words) from sources already registered:
+    - A22, A10, A13 (validation);
+    - A16, F03, F04, A12, A5 (data and IP);
+    - A25 (adoption);
+    - B1, A23, F01, F02 (differentiation and dependence).
+  - Undocumented risks are framed as questions. Lock-in is not asserted.
+  - VD02 annotated with the student's report of ChatGPT's reading of Lilly's copy ("our volume of data"). Not verified here.
+- **Useful outputs**: Section 5; matrix C41; VD27; decision D40.
+- **Corrections** (during drafting, before commit):
+  - A quotation's capital letter had been changed to lower case; restored.
+  - NVIDIA's collaborators were described as "AI drug-discovery companies"; reworded to what B1 states.
+  - An inference about Lilly setting its own validation standard was reworded as an open question.
+- **Verification activities** (same session):
+  - Four quoted spans in §5 traced. The BCG quotation was checked by reading the passage, because the PDF text extraction drops the "fi" ligature.
+  - Word counts by script.
+- **Word-count reconciliation**: the earlier "1,590" was the whole-document count, including title, header and disclaimer. The sections then summed to 1,432. Now: sections 1,863; document 2,027.
+- **Next steps**: student review of Section 5, then Section 6.
+- **Verifier**: author and verifier were the same session.
