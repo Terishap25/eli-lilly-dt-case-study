@@ -2,7 +2,13 @@
 
 **Request:** Find 8 to 12 more credible sources, published on or before 2026-01-12, covering seven areas the existing bibliography does not.
 **Performed by:** Claude Code (Opus 5.5), in the same session that assembled the existing research records. No independent agent has checked this list.
-**Status of these sources:** candidates only. They are **not yet in `sources/Source_Registry.md`**. Registering them is the student's decision.
+> **Superseded in part (2026-12-14, later the same day).** The student approved registering these sources. They are now in `sources/Source_Registry.md`, with affiliations, funding and disclosures **read from the sources themselves**. Corrections to this report:
+> - **F06 is INTERESTED, not INDEPENDENT** (Bender: AstraZeneca R&D affiliation; shareholder in Healx and PharmEnable). See E12.
+> - **Area 5:** do **not** report the cost estimates "as a range". They are not comparable as published. See `research/rd-cost-comparison.md` and E13.
+> - **F02** is peer-reviewed (ICS '25), and its conclusion also reports *improved* portability, especially for SYCL. **F04** has a peer-reviewed version (*J. Cheminform.* 17:38, 2025-03-26). **F09**'s underlying paper has now been read.
+> - Full texts were obtained for F02, F03, F04 and F09. See `research/evidence-boundaries.md` §1 for exactly what was read.
+
+**Status of these sources (as first written):** candidates only. They are **not yet in `sources/Source_Registry.md`**. Registering them is the student's decision.
 
 ## How each item was checked
 
@@ -20,7 +26,7 @@
 | F03 | 3 FL privacy | Pejo et al., collaborative drug discovery privacy (arXiv 2022) | Mixed; see affiliations | No |
 | F04 | 3 FL privacy | Krüger et al., membership inference on drug-discovery models (arXiv 2024) | INTERESTED (AstraZeneca authors, a competitor) | No |
 | F05 | 3 Gradient leakage | Zhu, Liu & Han, "Deep Leakage from Gradients" (NeurIPS 2019) | INDEPENDENT (academic) | No |
-| F06 | 4 AI limits | Bender & Cortés-Ciriano, Part 2 (Drug Discovery Today 2021) | INDEPENDENT (academic) | No |
+| F06 | 4 AI limits | Bender & Cortés-Ciriano, Part 2 (Drug Discovery Today 2021) | ~~INDEPENDENT (academic)~~ **INTERESTED** (corrected, E12) | No |
 | F07 | 5 R&D cost | Sertkaya et al., JAMA Netw Open (2024) | INDEPENDENT (HHS-funded) | No |
 | F08 | 5 R&D cost | Wouters, McKee & Luyten, JAMA (2020; corrected 2022) | INDEPENDENT (academic) | No |
 | F09 | 5 R&D cost | RAND release on Mulcahy et al. (2025) | INDEPENDENT (RAND; funder has a policy stance) | No |
@@ -178,7 +184,7 @@ Context from the existing corpus: A2 and A16 describe TuneLab as federated, and 
 
 ## Area 5: Pharma R&D cost estimates after 2016
 
-Three independent estimates published from 2020 onward. They differ by method and sample. **Report them as a range, not as a single number.** None of them includes Lilly-specific cost data.
+Three independent estimates published from 2020 onward. They differ by method and sample. ~~Report them as a range, not as a single number.~~ **Corrected (E13): do not combine them; see `research/rd-cost-comparison.md`.** None of them includes Lilly-specific cost data.
 
 ### F07. Sertkaya et al.: drug development costs, 2000–2018 (HHS/ASPE)
 - **Title:** "Costs of Drug Development and Research and Development Intensity in the US, 2000-2018."

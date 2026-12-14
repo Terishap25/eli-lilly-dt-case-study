@@ -11,8 +11,8 @@ Every company-specific claim the case may rely on, with **what kind of claim it 
 A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
-**Last updated**: 2026-12-14 (source-level verification)
-**Summary** (computed): 22 claims · PARTIAL 5 · SUPPORTED 2 · VERIFIED 15
+**Last updated**: 2026-12-14 (source-level verification; C23 added after follow-up)
+**Summary** (computed): 23 claims · PARTIAL 6 · SUPPORTED 2 · VERIFIED 15
 
 ---
 
@@ -86,6 +86,7 @@ MECHANISM claims, record which of these was verified.
 | C20 | Federated learning across 10 pharma partners produced modest gains on an audited platform (MELLODDY) | MECHANISM | SOURCE | VERIFIED | A23 | Claude Code 2026-12-14 | Evidence of feasibility elsewhere. Says nothing about TuneLab's security |
 | C21 | Ricks publicly said AI science is at an early stage ("early innings… We don't have big breakthroughs") | ATTRIBUTION | SOURCE | VERIFIED (publisher transcript) | A11 | Claude Code 2026-12-14 | Not checked against audio. Quote exactly, disfluencies included, or paraphrase |
 | C22 | Q3 2025: revenue $17,600.8M (+54%); R&D $3,465.7M; FY25 guidance $63.0–63.5B | QUANT | SOURCE | VERIFIED | Q3 8-K Ex. 99.1 tables | Claude Code 2026-12-14 | — |
+| C23 | Thomas Fuchs is Lilly's SVP and chief AI officer, appointed in October 2024, and spoke publicly about Lilly's AI programme before 2026-01-12 | ROLE | SOURCE (student, D22) | PARTIAL | A3 (Lilly, 2025-10-28): "senior vice president and chief AI officer at Lilly"; A26 (pharmaphorum, 2024-10-09): first chief AI officer, role starting "later this month"; A25 (ICE, 2025-09-04) interview | Claude Code 2026-12-14 | Title and month VERIFIED. Exact announcement and effective dates unverified (VD08). Middle initial unverified. A25 is EDITED: indirect speech only |
 
 ---
 

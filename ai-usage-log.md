@@ -283,3 +283,74 @@ prepare the source-collection research plan. No drafting.
 ### Closing summary
 - **Completed**: follow-up report; gap tracker (G10, G11, G12 now partly closed; G15 still open; counts recomputed: Open 7 · Partly closed 8 · Closed 5); research-plan coverage updated; E11 logged; milestone commit and push.
 - **Not done**: no drafting (still awaiting approval, D20); the sources are not registered; Part 1 of Bender & Cortés-Ciriano and the RAND underlying paper were not read.
+
+## Session 2026-12-14 (continued), Claude Code (Opus 5.5): registration and targeted verification
+
+**Key prompt (student, summarized)**: Approved moving forward with the Additional Sources document. Perplexity has reached its usage limit, so research continues with Claude Code and ChatGPT. Approved decisions:
+- register the 11 sources;
+- retain YELLOW provisionally;
+- keep 2026-01-12 as the decision date;
+- exclude the Jan 13 fireside chat from the Main Case;
+- Ricks as protagonist, Rau as supporting executive, Fuchs as technical stakeholder (subject to verification);
+- stop broad discovery;
+- a new central question (D21).
+
+Ten research requirements:
+- verify affiliations from the sources;
+- separate abstract-only from full-text evidence;
+- do not present general federated-learning attacks as TuneLab vulnerabilities;
+- compare R&D cost estimates by method without merging them;
+- separate NVIDIA ecosystem dependency from Lilly-specific switching costs;
+- document the missing analyst commentary;
+- keep unresolved claims in the debt tracker;
+- preserve AI errors;
+- resolve the financial-filing and executive-interview requirements before recommending (the last sentence of the instructions arrived truncated).
+
+### Observed / verified by Claude
+- **Affiliations and disclosures read from the sources** for F02–F09 (arXiv PDFs, PMC pages, Europe PMC metadata).
+  - **F06 had been mislabelled INDEPENDENT.** Bender lists AstraZeneca R&D and declares shares in two AI drug-discovery firms (E12).
+  - Other recollections were incomplete but not wrong (E15).
+- **New full texts:**
+  - F02 (and found it is peer-reviewed, ICS '25).
+  - F03.
+  - F04 (peer-reviewed version, *J. Cheminform.* 2025-03-26, CC BY).
+  - F09 (the RAND paper itself: 2019 dollars, 8.1% cost of capital).
+  - A14 (DiMasi 2016) now has a checked abstract.
+- **Copyright (D18):**
+  - CC-licensed papers and press releases were committed in full: F01, F02, F03, F04, F06, F07, F09.
+  - F05, F08, the journalism and the Fuchs transcript are notes, with full copies in `_restricted/`.
+  - 37 planned excerpts were matched against the full texts by script before the notes were written.
+- **Executive interviews:**
+  - Found **A25**, a 24-minute interview with Thomas Fuchs dated 2025-09-04 (EDITED publisher transcript). It covers governance (an "AI registry" with risk review), build-vs-buy and chemist buy-in. All company claims.
+  - Found **A26** (pharmaphorum, appointment, 2024-10-09).
+  - Fuchs's title was already verified in A3.
+  - **Rau's own voice was not found**: McKinsey (A7) timed out on two URLs. A Brazilian interview returned 403.
+- **Financial filing:** still no T1 PDF. annualreports.com returned 404; Lilly IR 403; SEC needs a contact email that Claude will not send.
+- **New records:**
+  - `research/rd-cost-comparison.md`
+  - `research/evidence-boundaries.md`
+  - Registry section F01–F11, A25, A26: 39 core entries, T1 14 / T2 14 / T3 11, computed by script.
+  - Assessment update: overall independent share 0.43, Lilly-specific 0.18; YELLOW retained.
+  - `verification-debt.yaml` VD01–VD14.
+  - Matrix C23 (23 claims, computed).
+  - Decisions D21–D28.
+
+### Where AI output was wrong
+| Entry | Tool | What |
+|------|------|------|
+| E12 | **Claude** | Labelled F06 INDEPENDENT from recollection; its author has AstraZeneca and AI-startup interests |
+| E13 | **Claude** | Advised reporting incomparable R&D cost estimates "as a range"; the student's requirement 5 caught it |
+| E14 | **Claude** | Typed a page range for DiMasi from memory; caught on re-reading before commit |
+| E15 | **Claude** | Incomplete affiliation recollections for F03 and F04 |
+| (not logged) | Claude | Took Fuchs's middle initial "J." from search-result titles into `case-config.yaml`; removed before commit because no fetched source shows it |
+
+**Lesson for the report**: every affiliation that came from memory was either incomplete or, in one case, wrong in a way that changed the independence label. Reading the author block and the conflict-of-interest statement took minutes and changed a classification. Recollected metadata is a lead, not a record.
+
+### Closing summary
+- **Completed**: requirements 1–9; the executive-interview part of requirement 10 for Fuchs.
+- **Not resolved (requirement 10)**:
+  - The T1 financial filing (VD03, blocking under the kit's gate).
+  - Rau's own interview (VD11).
+  - Both need the student's browser.
+- **Not done**: Additional Sources drafting has not started; this session stopped after the research records so the student can review them first.
+- **Verifier**: author and verifier were the same session for everything above.

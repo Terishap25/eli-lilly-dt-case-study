@@ -19,27 +19,28 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Source assessment complete: **YELLOW, awaiting the student's approval** (D20). No drafting. Drafting is gated on the student's approval (D14)
+**Phase**: Follow-up sources registered; **YELLOW retained as provisional** (D24). **Additional Sources approved to proceed (D27); drafting not started.** The Main Case stays gated until the financial-filing and executive-interview requirements are resolved (VD03, VD11)
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
-- [ ] Additional Sources — not started (target 4,000; range 3,000–5,000)
-- [ ] Main Case — not started (target 2,500; range 1,500–3,000)
+- [ ] Additional Sources — approved, not started (target 4,000; range 3,000–5,000)
+- [ ] Main Case — not started; gated (target 2,500; range 1,500–3,000)
 - [ ] Technical Supplement — not started (target 1,200; range 500–1,500)
 - [ ] Teaching Note — OPTIONAL, not graded, not started (target 1,300 if attempted)
 
-**Follow-up (2026-12-14)**: 11 candidate sources found and checked (`research/followup-sources-2026-12-14.md`), all general-industry, none Lilly-specific; not yet registered. No pre-cutoff analyst view of Lilly found.
+**Central question** (approved, D21): How should David Ricks allocate resources, govern strategic technology partnerships, and redesign Lilly's drug discovery operating model to capture the value of artificial intelligence while protecting scientific integrity, proprietary data, and long-term competitive advantage?
+
+**People**: Ricks (protagonist); Rau (supporting executive); Fuchs (technical stakeholder, D22, partly verified: C23). Broad source discovery has stopped (D25); Perplexity is at its usage limit.
 
 ## Source Quality
 
-**Source Registry**: 26 core entries: T1 7 · T2 7 · T3 12 (14 retrieved and checked). Parts B and C referenced; Part C quarantined
-**Last Assessment**: 2026-12-14: **YELLOW** (independence cap 0.21 on checked sources; dimensions 3/3/3/3)
+**Source Registry**: 39 core entries: T1 14 · T2 14 · T3 11 (28 retrieved and checked; computed by script). Parts B and C referenced; Part C quarantined
+**Last Assessment**: 2026-12-14 (follow-up): **YELLOW** retained. Overall independent share 0.43 (no cap) but **0.18 for Lilly-specific sources**; dimensions 3/3/3/3. Minimum-viable gate still fails on the T1 financial source
 
 ## Verification Debt
 
-**Open Items**: 0 document-level items (no documents drafted)
-**Pre-drafting claims**: 22 in `research/verification-matrix.md`: VERIFIED 15 · PARTIAL 5 · SUPPORTED 2
-**AI errors logged**: E01–E10 (`research/ai-error-log.md`)
-See `verification-debt.yaml` and `research/verification-matrix.md`.
+**Open Items**: 14 in `verification-debt.yaml` (VD01–VD14: 10 unverified, 4 flagged); scope widened to pre-drafting claims (D26). 0 document-level items
+**Pre-drafting claims**: 23 in `research/verification-matrix.md`: VERIFIED 15 · PARTIAL 6 · SUPPORTED 2
+**AI errors logged**: E01–E15 (`research/ai-error-log.md`)
 
 ## Research Records
 
@@ -55,6 +56,9 @@ See `verification-debt.yaml` and `research/verification-matrix.md`.
 | `research/research-plan.md` | Prioritized source-collection plan and Perplexity prompts |
 | `research/research-plan-coverage.md` | Which plan prompts the bibliography answered; 7 targeted searches + 5 manual retrievals still needed |
 | `research/source-verification.md` | Source-by-source check of the Perplexity bibliography |
+| `research/followup-sources-2026-12-14.md` | Follow-up search report (F01–F11), with corrections banner |
+| `research/rd-cost-comparison.md` | R&D cost estimates compared by method; no merged range (D28) |
+| `research/evidence-boundaries.md` | Reading depth per source; general vs. Lilly-specific evidence; analyst-commentary limitation |
 | `research/perplexity-annotated-bibliography.pdf` | The student's Perplexity bibliography (AI-generated; leads, not evidence) |
 
 ## Key Decisions Made
@@ -67,14 +71,12 @@ See `research/decision-log.md`. Headlines:
 
 ## Open Questions
 
-- Is Ricks the right protagonist, or does the AI story sit more with Rau or a research leader? (decide after sources)
-- What happened on or near January 12, 2026 that makes it a decision moment?
 - Was this repository created from the course fork (RSilverAU …-Fall2026) or the upstream kit? (decision-log D11)
+- Whether the independent-verifier rule (D13) will be met by a fresh session or another person
 
 ## Next Steps
 
-1. **Student**: review `research/source-assessment.md` and decide (D20): approve drafting, approve the Additional Sources document only, or collect more first
-2. **Student**: browser-save A19 (Reuters), A20 (Fierce), A7 (McKinsey), the 10-K/Q3 PDFs, and the Lilly IR copies of A1/A3/A5 (G17–G19)
-3. Run the 7 targeted Perplexity searches in `research/research-plan-coverage.md`
-4. Student approves or edits the reframed central question (D17) and decides D19
-5. Read `READING_A_CASE.md` before drafting (assignment §2.1)
+1. **Student**: browser-save the FY2024 10-K and Q3 2025 results PDFs (VD03; blocking under the kit's gate) and A7 or another pre-cutoff Rau interview (VD11). These close requirement 10
+2. **Student**: browser-save A19, A20 and the Lilly IR copies of A1, A3, A5 (VD01, VD02, VD08)
+3. Begin the **Additional Sources** document (approved, D27), with gaps marked inside it
+4. Read `READING_A_CASE.md` before drafting (assignment §2.1)

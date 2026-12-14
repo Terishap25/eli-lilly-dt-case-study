@@ -4,7 +4,7 @@ Quality assessment of the source corpus, with the go/no-go gate that decides whe
 drafting may begin. Produced with the `/assess-sources` procedure. **The verdict is a
 recommendation; whether drafting begins is the student's decision (decision-log D14).**
 
-**Last updated**: 2026-12-14
+**Last updated**: 2026-12-14 (follow-up registration)
 **Assessor**: Claude Code (Opus 5.5). It did not write the bibliography, but it did
 retrieve, register, and score the sources below. Treat this as one reader's assessment.
 
@@ -32,6 +32,46 @@ can close all three in about an hour in a browser:
 
 What may proceed **now**, if the student approves: the Additional Sources document.
 It is an evidence file, and the gaps can be marked inside it.
+
+---
+
+## Update 2026-12-14 (follow-up sources registered): **YELLOW retained (provisional, student decision)**
+
+The student registered F01–F11 and approved retaining YELLOW until the remaining evidence
+is reviewed. Claude also added A25 (Fuchs interview) and A26 (Fuchs appointment) while
+resolving the executive-interview requirement, and A14 moved to T2 (abstract).
+
+**Independence, recomputed by script** (labels as recorded in the registry):
+
+```
+Retrieved and checked (T1+T2): 28   INDEPENDENT 12 → independent_share = 0.43 → no cap
+Lilly-specific subset:          11   INDEPENDENT  2 → independent_share = 0.18 → would cap at RED
+  (A16 BioPharma Dive and A26 pharmaphorum: both independent outlets relaying Lilly's own facts)
+```
+
+**Why YELLOW still fits, although the overall share now clears the cap:**
+- Every new independent source is about the **field** (regulation, GPU portability, privacy attacks, R&D cost, a competitor). None evaluates Lilly.
+- For claims **about Lilly**, the effective independent share is 0.18, and even those two relay Lilly's statements.
+- The kit applies the cap to the corpus, so it does not bind formally. But the substance of the rule holds: **outcome, effectiveness, security and market-position claims about Lilly remain blocked.** The reasoning narrative (what Lilly said, announced and weighed) may proceed.
+- Lilly and its partners now supply 10 of 28 checked sources (36%), down from 64%. The bias flag is eased for the field-level evidence, not for Lilly-level evidence.
+
+**Dimension scores after the update:**
+
+| Dimension | Before | Now | Change |
+|---|---|---|---|
+| Depth | 3 | 3 | + Fuchs pre-decision interview (A25, EDITED). Rau still press-release quotes only (A7 unretrieved) |
+| Breadth | 3 | 3 | + regulator, academic, a competitor. Still missing: analysts (documented limitation), TuneLab customers, a critic of Lilly |
+| Reliability | 3 | 3 | Affiliations now read from sources (one correction, E12). A19/A20 conflict and E04 still open |
+| Completeness | 3 | 3 | Supplement 2 → 3: cost comparison, privacy and NVIDIA evidence. Main Case unchanged |
+| **Overall** | **3 YELLOW** | **3 YELLOW** | Retained by the student as provisional |
+
+**Minimum viable source gate, re-checked:**
+
+| Requirement | Met? | Change |
+|---|---|---|
+| T1 protagonist-voice source | NO in git; YES locally | Unchanged (A11 local) |
+| **T1 financial source** | **NO** | Unchanged. investor.lilly.com refuses automated fetches (403) and SEC requires a declared contact email, which Claude will not send. **Blocking under the kit rule until the student saves the PDF in a browser** |
+| 2+ news/industry sources | YES | Strengthened |
 
 ---
 
@@ -135,4 +175,5 @@ fast to fix, and the figures are already verified.
 | Date | Run by | Sources examined | Verdict | Author decision | Notes |
 |------|--------|------------------|---------|-----------------|-------|
 | 2026-12-13 | Claude Code (setup) | 0 | NOT RUN | — | No sources yet |
-| 2026-12-14 | Claude Code | 14 retrieved and checked (26 registered) | **YELLOW** (independence cap 0.21; dimensions 3/3/3/3) | **Pending: student to decide** | Three fixes recommended before the Main Case |
+| 2026-12-14 | Claude Code | 14 retrieved and checked (26 registered) | **YELLOW** (independence cap 0.21; dimensions 3/3/3/3) | Retained as provisional (student, 2026-12-14) | Three fixes recommended before the Main Case |
+| 2026-12-14 (follow-up) | Claude Code | 28 retrieved and checked (39 registered) | **YELLOW** (overall share 0.43, no cap; Lilly-specific share 0.18; dimensions 3/3/3/3) | **Student: retain YELLOW provisionally; Additional Sources approved** | T1 financial source and A19/A20 still open |

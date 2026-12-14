@@ -31,18 +31,22 @@ case:
 
   # Reframed 2026-12-14 (decision-log D16/D17). The partnership was already announced on
   # the decision date (A5, verified); the case is about implementation, governance and
-  # scaling. WORKING DRAFT. The student approves the final wording.
+  # scaling. APPROVED by the student 2026-12-14 (decision-log D21; supersedes the D17 draft).
   central_question: >-
-    With the NVIDIA co-innovation lab announced on January 12, 2026, how should David Ricks
-    implement, govern and scale Lilly's AI transformation: pacing capital across an owned
-    supercomputer still under construction, an "up to $1 billion" joint lab and the TuneLab
-    platform; setting Lilly's own scientific-validation bar for discovery AI that FDA's draft
-    guidance does not cover; governing partner data and model rights in a federated system
-    whose security has not been independently demonstrated; and managing dependence on
-    NVIDIA across hardware, software and the federated stack?
-  # Previous version (2026-12-13): "How should Eli Lilly scale AI-enabled drug discovery while
-  # balancing scientific reliability, capital investment, proprietary data protection,
-  # competitive advantage, and technology partner dependency?"
+    How should David Ricks allocate resources, govern strategic technology partnerships,
+    and redesign Lilly's drug discovery operating model to capture the value of artificial
+    intelligence while protecting scientific integrity, proprietary data, and long-term
+    competitive advantage?
+  # Superseded draft (D17, 2026-12-14): "With the NVIDIA co-innovation lab announced on
+  # January 12, 2026, how should David Ricks implement, govern and scale Lilly's AI
+  # transformation: ...". Original (2026-12-13): "How should Eli Lilly scale AI-enabled drug
+  # discovery while balancing scientific reliability, capital investment, proprietary data
+  # protection, competitive advantage, and technology partner dependency?"
+
+  # Additional technical stakeholder (D22), subject to verification. Title VERIFIED from A3
+  # (Lilly release, 2025-10-28); appointment Oct 2024 (A26); exact dates unverified (VD08).
+  technical_stakeholder_name: "Thomas Fuchs"   # middle initial "J." appears only in search-result titles; unverified
+  technical_stakeholder_title: "Senior Vice President and Chief AI Officer"
 
   case_type: "business"
 
