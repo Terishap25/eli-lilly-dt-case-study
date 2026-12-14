@@ -14,8 +14,8 @@
 #
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
-last_updated: "2026-12-14"  # Additional Sources draft
-document_debt_count: 3   # VD19-VD21 arise from the Additional Sources draft; 21 items in total
+last_updated: "2026-12-14"  # Additional Sources revision
+document_debt_count: 2   # VD19-VD20 open from the Additional Sources draft; VD21 resolved by removal
 items:
   - id: VD01
     claim: "Size of the NVIDIA co-innovation lab commitment: 'up to $1 billion' (A5) vs. reported 'will spend $1 billion' (A19, Reuters) and 'more than $1 billion' (A20, Fierce)"
@@ -148,7 +148,7 @@ items:
     refs: [case-study/Lilly_Additional_Sources.md]
     status: flagged
     blocks: "Treating the document as verified for submission"
-    resolution: "Independent verification pass (fresh session or another person) via /verify-all. The same session drafted and checked it: 58 quoted spans and 144 numeric tokens traced by script"
+    resolution: "Independent verification pass (fresh session or another person) via /verify-all. Same-session checks after revision: 48 quoted spans and 135 numeric tokens traced by script. The student+ChatGPT document-level review (research/document-review-2026-12-14.md) read the draft, not the sources"
 
   - id: VD20
     claim: "Jacobson's 90% vs. <65% safety and tolerability comparison (A24)"
@@ -160,7 +160,7 @@ items:
   - id: VD21
     claim: "Commercial AI-drug-discovery market estimates differ by more than three to one"
     refs: [research/market-and-analyst-evidence.md]
-    status: unverified
+    status: resolved  # 2026-12-14: claim removed from the document; not to be cited
     blocks: "Stating the spread as fact"
     resolution: "Comes from search summaries, not the reports. Either check two vendor figures or drop the ratio"
 

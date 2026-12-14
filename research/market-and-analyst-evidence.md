@@ -122,7 +122,7 @@ Findings:
 ### AI-enabled drug discovery market size: **no credible estimate found**
 
 - Every estimate found came from commercial market-research vendors (MarketsandMarkets, Precedence Research, Global Market Insights, Research and Markets, Technavio).
-- Per search summaries (**not verified by Claude**), their 2024 figures differ by more than three to one, and their methods are paywalled.
+- Per search summaries (**not verified by Claude**), their 2024 figures differ by more than three to one, and their methods are paywalled. *[2026-12-14: this spread is **not to be cited**; it was removed from the Additional Sources document at the student's request (VD21 closed by removal).]*
 - Scope definitions differ (software only vs. services vs. "AI in pharma").
 - **Recommendation:** do not put a market-size figure for AI drug discovery in the Supplement.
   - Say instead that published estimates come from commercial market-research firms, diverge widely, and rest on undisclosed methods.

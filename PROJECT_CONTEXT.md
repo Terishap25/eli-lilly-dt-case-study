@@ -23,10 +23,10 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Additional Sources **drafted** (2026-12-14), awaiting the student's review. READING_A_CASE.md confirmed by the student (R13). **Do not start the Main Case until the student approves the Additional Sources document.** The missing financial PDF is **not** a blocker (D29).
+**Phase**: Additional Sources **approved conditionally and revised** (D35, 2026-12-14). Main Case opening options, outline and word counts presented (D36). **Do not draft the Main Case until the student chooses an opening and approves the outline.** No Technical Supplement or Teaching Note yet.
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
-- [~] Additional Sources — DRAFT in `case-study/Lilly_Additional_Sources.md`: 4,963 words (above the 4,500 target, within the 5,000 maximum); 32 sources; same-session self-check only (VD19)
+- [~] Additional Sources: revised in `case-study/Lilly_Additional_Sources.md`, 4,685 words, 32 sources; document-level review by student + ChatGPT; independent source verification pending (VD19)
 - [ ] Main Case — not started; 2–3 opening options first (target 2,500; range 1,500–3,000)
 - [ ] Technical Supplement — not started (target 1,200; range 500–1,500)
 - [ ] Teaching Note — OPTIONAL, not graded, not planned without the student's approval
@@ -44,9 +44,9 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Verification Debt
 
-**Open Items**: 21 in `verification-debt.yaml` (14 unverified, 7 flagged); 3 arising from the Additional Sources draft (VD19–VD21)
+**Open Items**: 20 open in `verification-debt.yaml` (13 unverified, 7 flagged); VD21 resolved by removal
 **Claims**: 31 in `research/verification-matrix.md`: VERIFIED 22 · PARTIAL 6 · SUPPORTED 3
-**AI errors logged**: E01–E25 (`research/ai-error-log.md`)
+**AI errors logged**: E01–E30 (`research/ai-error-log.md`)
 
 ## Research Records
 

@@ -472,3 +472,60 @@ Ten research requirements:
   - decide whether 4,963 words is acceptable against the 4,000–4,500 target (it is within the PDF's 3,000–5,000);
   - then the Main Case opening options (R25).
 - **Verifier**: author and verifier were the same session.
+
+## Session 2026-12-14, 01:12 EST (start), Claude Code (Opus 5.5): Additional Sources revision and Main Case plan
+
+*Time source: Claude Code transcript timestamp of the student's prompt (06:12:52 UTC), converted to EST. End time: see the commit for this milestone. Commit times are not session times.*
+
+- **Where we left off**: Additional Sources draft committed (98f3c78, 51abc6f) and presented for review.
+- **Objectives (student)**:
+  - Make 13 revisions after a document-level review that the student carried out with ChatGPT.
+  - Record that review accurately, separating factual errors from interpretive and writing items.
+  - Update the records; commit and push.
+  - Present three Main Case openings, an outline and word counts, built around three classroom alternatives. No drafting; no Supplement or Teaching Note.
+- **Tools**:
+  - Student: ChatGPT for the document-level review. Its output is not in the repository; the items were relayed by the student.
+  - Claude Code: Bash, file tools and Python scripts. No web access this session.
+- **Key prompt** (student): "I approve it conditionally, subject to the following revisions … Do not log every editorial recommendation as a factual AI error."
+- **Major actions**:
+  - Revised `case-study/Lilly_Additional_Sources.md`:
+    - absence claims scoped to the sources reviewed;
+    - FDA scope corrected;
+    - every interview quotation attributed to its named transcript, with one A10 quotation turned into a paraphrase;
+    - §5.1 independence column added;
+    - Phase I/II benchmarks and the authors' caveats added;
+    - 9% comparison removed;
+    - "differing emphases" framing for the executives' remarks;
+    - threefold market claim removed;
+    - MELLODDY relabelled, checked in A23: partner-company authors plus two Owkin employees;
+    - cost table reconciled;
+    - bibliography re-checked;
+    - "Author's analysis" labels added.
+  - Length went from 4,967 to 4,685 words, by script.
+  - Wrote `research/document-review-2026-12-14.md`, which classifies all 13 items:
+    - factual errors: items 2, 3, 5 and part of 12, logged as E26–E28;
+    - interpretive or evidence-scope: items 4, 6–10;
+    - writing: items 1, 11, 13 and the rest of 12.
+  - Wrote `research/main-case-plan.md`: three opening options, outline, word counts, draft discussion questions and neutrality checks.
+- **Verification activities** (same session):
+  - 48 quoted spans in §§1–7 traced by script; 1 unmatched at first, a thin-space encoding difference.
+  - 135 numeric tokens checked; 1 not found at first, "1,756.2", which the source prints without a comma.
+  - All 32 bibliography entries matched to in-text citations.
+  - Bibliography titles checked against the source files.
+  - Quoted phrases in the Main Case plan traced: all found; the one flagged differs only in capitalisation.
+- **Corrections**: E26–E28 from the review. E29 (citation markers silently dropped inside a quotation) and E30 (my own phrase put in quotation marks) were introduced by the revision and caught before commit.
+- **Records updated**:
+  - matrix notes C18–C20;
+  - VD20 still open; VD21 resolved by removal;
+  - decisions D35 and D36;
+  - checklist rows R23, R25, R37–R40, R43, R45 and R48;
+  - annotations in `source-verification.md` and `market-and-analyst-evidence.md`.
+- **Not done**:
+  - Audio checks; no audio access this session.
+  - Independent verification.
+  - Main Case drafting.
+- **Next steps**:
+  - The student confirms the revised Additional Sources document.
+  - The student chooses an opening and approves the outline.
+  - Then Main Case drafting, section by section.
+- **Verifier**: author and verifier were the same session. The document-level review by the student and ChatGPT read the draft, not the sources.

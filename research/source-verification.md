@@ -99,7 +99,7 @@
 
 ## 3. Other material findings
 
-- **The FDA guidance explicitly excludes drug discovery**, which the bibliography only suggested. A13: "This guidance does not address the use of AI models (1) in drug discovery or (2) when used for operational efficiencies…". As of the decision date, Lilly's discovery AI therefore sat **outside** FDA's draft credibility framework. Lilly must set its own validation bar, and that bears directly on the case dilemma.
+- **The FDA guidance explicitly excludes drug discovery**, which the bibliography only suggested. A13: "This guidance does not address the use of AI models (1) in drug discovery or (2) when used for operational efficiencies…". As of the decision date, Lilly's discovery AI therefore sat **outside** FDA's draft credibility framework. Lilly must set its own validation bar, and that bears directly on the case dilemma. *[Corrected 2026-12-14 (E26): the guidance excludes discovery from its own scope only. That does not establish the absence of other regulatory, scientific or internal validation obligations; those were not examined.]*
 - **A13's "800 comments / 300 submissions" figures** are attributed in the bibliography to the Federal Register notice, which was not retrieved. They do not appear in the guidance PDF. **UNVERIFIED.**
 - **A24 author's affiliation** is Powerhouse Biology (San Carlos, CA), a company whose work is the functional human data the author recommends. The bibliography said the affiliation "was not captured" and labeled the piece INDEPENDENT. It is **INTERESTED** (E06).
 - **TuneLab model count at launch**: 16 (A2, vendor). The bibliography's 18 (B5) was not retrieved. The conflict stands.
