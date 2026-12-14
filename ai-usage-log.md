@@ -722,3 +722,39 @@ Ten research requirements:
 - **Useful outputs**: complete Main Case draft; matrix C42; VD28; decision D41; compliance R26–R32 and R63–R68 set to DRAFTED.
 - **Next steps**: student review of the complete Main Case; then the Technical Supplement (after the student's go-ahead).
 - **Verifier**: author and verifier were the same session.
+
+## Session 2026-12-14, 09:44 EST (start), Claude Code (Opus 5.5): Technical Supplement
+
+*Time source: Claude Code transcript timestamp of the student's prompt (14:44:00 UTC), converted to EST.*
+
+- **Objectives**:
+  - Record the student's Main Case final-edit list.
+  - Draft the Technical Supplement (~1,200 words) for MBA readers.
+- **Tools**: Claude Code (Bash, file tools, Python). One web search (Gefion). One curl fetch of the Novo Nordisk Foundation release.
+- **Key prompts**: the student's pasted instructions ("The complete Main Case is conditionally approved…").
+- **Major actions**:
+  - The Main Case revisions were recorded, not applied, as D42; they will be applied at the final editing pass.
+  - Technical Supplement drafted: 1,227 words in sections, 1,375 in the document. It has eight sections:
+    - R&D economics and market;
+    - the drug development lifecycle;
+    - AI and foundation models;
+    - federated learning and privacy;
+    - accelerated computing;
+    - the competitive landscape;
+    - validation;
+    - glossary.
+  - New source F13 (Gefion), a press release committed in full (D18); added to the registry and to the Additional Sources list.
+- **Corrections** (before commit):
+  - "NVIDIA dominates this market" was unsourced; reworded to what F01 states.
+  - The incretin glossary entry wrongly cited F12; now marked as general background, with the Q3 "incretin portfolio" phrase.
+  - A term was shown in quotation marks as if quoted; it is now italics.
+- **Verification activities** (same session):
+  - 9 quoted spans traced. The IQVIA "$2.4Tn by 2029" was confirmed on page 4 of the restricted deck.
+  - All citation IDs are present in the Additional Sources list.
+  - Word counts by script.
+- **Records**: matrix C43–C44; VD29 (general-background passages); VD30 (Supplement independent verification); D42–D43; compliance R33–R36 and R69 set to DRAFTED.
+- **Next steps**:
+  - Student review of the Supplement.
+  - Final editing pass (D42).
+  - Independent verification (VD19, VD28, VD30).
+- **Verifier**: author and verifier were the same session.

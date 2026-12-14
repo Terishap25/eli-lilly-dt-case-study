@@ -12,7 +12,7 @@ A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
 **Last updated**: 2026-12-14 (source-level verification; C23 added after follow-up)
-**Summary** (computed): 42 claims · PARTIAL 6 · SUPPORTED 6 · VERIFIED 30
+**Summary** (computed): 44 claims · PARTIAL 6 · SUPPORTED 7 · VERIFIED 31
 
 ---
 
@@ -106,6 +106,8 @@ MECHANISM claims, record which of these was verified.
 | C40 | The lab would use BioNeMo, "expands on" the supercomputer, adds NVIDIA Clara models to TuneLab, and would explore clinical, manufacturing and commercial uses; NVIDIA present in all three initiatives | EXISTENCE; FRAMING | SOURCE | SUPPORTED (facts verified in A5, A2, A3, Q3; the "every layer" reading is the author's) | A5; A2; A3; Q3 headline | Claude Code 2026-12-14 | Labelled "Author's interpretation" (VD26) |
 | C41 | Section 5 tensions: BCG early clinical figures and "preliminary" caveat; FDA guidance scope; TuneLab data terms; leakage research on other systems; 10-K "data leakage"; NVIDIA's same-day BioNeMo announcements ("an open development platform"); MELLODDY saturating gains; CUDA concern; portability | FRAMING (built on verified QUANT, ATTRIBUTION, MECHANISM) | SOURCE | SUPPORTED | A22 (C18); A13 (C19); A16; F03, F04 (C27); A12; B1; A23 (C20); F01 (C31); F02 | Claude Code 2026-12-14 | Absence statements tracked as VD27 |
 | C42 | Sections 6–7: three classroom alternatives (not Lilly proposals); status on 2026-01-12 (lab not begun; supercomputer not reported operational; no machine-discovered drug in the clinic, per Ricks); Hudson's "You don't delegate the revolution" | FRAMING | SOURCE | SUPPORTED | A5, B1, F01, A3, A25, A23 (alternatives); A5 "expected to begin… early this year", C17, A10 (status); F10 | Claude Code 2026-12-14 | Alternatives labelled as constructs (D36) |
+| C43 | Gefion: NVIDIA DGX SuperPOD with 1,528 H100 GPUs, owned and operated by DCAI (funded by the Novo Nordisk Foundation and EIFO), offered to customers | EXISTENCE; QUANT | SOURCE | VERIFIED (as announced) | F13 | Claude Code 2026-12-14 | Not evidence that Novo Nordisk (the company) uses it |
+| C44 | Technical Supplement synthesis: cost-per-drug estimates kept separate; ~95% Phase 1→BLA failure (interested author); IQVIA $2.4Tn forecast; no credible AI-discovery market size; leakage research; portability; FDA scope | FRAMING (built on verified sources) | SOURCE | SUPPORTED | F08, F09, A14, A24, A29, A28, F03–F05, F01, F02, A13, A22, A23 | Claude Code 2026-12-14 | General-background passages tracked as VD29 |
 
 ---
 
@@ -136,3 +138,4 @@ so they are kept out of the matrix count.
 | 2026-12-14 | C38–C40 added (Zepbound label; Main Case Section 4) | Claude Code (same session as the draft) |
 | 2026-12-14 | C41 added (Main Case Section 5) | Claude Code (same session as the draft) |
 | 2026-12-14 | C42 added (Main Case Sections 6–7) | Claude Code (same session as the draft) |
+| 2026-12-14 | C43–C44 added (Technical Supplement) | Claude Code (same session as the draft) |

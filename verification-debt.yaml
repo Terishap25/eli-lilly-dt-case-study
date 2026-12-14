@@ -14,8 +14,8 @@
 #
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
-last_updated: "2026-12-14"  # Main Case complete (§§6-8)
-document_debt_count: 8   # VD19-VD20 (Additional Sources), VD23-VD28 (Main Case); VD21, VD22 resolved
+last_updated: "2026-12-14"  # Technical Supplement draft
+document_debt_count: 10   # VD19-VD20 (Additional Sources), VD23-VD28 (Main Case), VD29-VD30 (Supplement); VD21, VD22 resolved
 items:
   - id: VD01
     claim: "Size of the NVIDIA co-innovation lab commitment: 'up to $1 billion' (A5) vs. reported 'will spend $1 billion' (A19, Reuters) and 'more than $1 billion' (A20, Fierce)"
@@ -29,7 +29,7 @@ items:
     refs: [A5, E04]
     status: unverified
     blocks: "Quoting Ricks from A5 verbatim without noting the copy used"
-    resolution: "Student saves Lilly's IR copy of the 2026-01-12 release; compare. 2026-12-14 (Main Case §1 revision): attempted at the student's request. A web search located candidate Lilly copies (investor.lilly.com, node 53651); the automated fetch was refused by the Claude Code permission system, so nothing was read. An unverified search summary suggests Lilly's copy may give a different lab start date ('March 31' vs NVIDIA's 'early this year'); this is a lead only. The Main Case quotes NVIDIA's copy and cites it as A5. 2026-12-14 (second attempt): the student supplied https://investor.lilly.com/node/53651/pdf; Lilly's server returned an 'Access Denied' page to the automated request, and a retry through Lilly's HTML page and IR mirror was refused by the Claude Code permission system. 2026-12-14 (third note): the student reports that ChatGPT accessed Lilly's official announcement and its indexed PDF and found the wording 'our volume of data' (singular), where NVIDIA's copy (A5, quoted in the Main Case) reads 'our volumes of data'. Not checked by Claude, and ChatGPT's reading is not verification. The case quotes and cites NVIDIA's copy, which is accurate to that copy. Student directed: no further download attempts. OPEN for source archival only; if Lilly's wording is confirmed, the case may note that the two copies differ"
+    resolution: "Student saves Lilly's IR copy of the 2026-01-12 release; compare. 2026-12-14 (Main Case §1 revision): attempted at the student's request. A web search located candidate Lilly copies (investor.lilly.com, node 53651); the automated fetch was refused by the Claude Code permission system, so nothing was read. An unverified search summary suggests Lilly's copy may give a different lab start date ('March 31' vs NVIDIA's 'early this year'); this is a lead only. The Main Case quotes NVIDIA's copy and cites it as A5. 2026-12-14 (second attempt): the student supplied https://investor.lilly.com/node/53651/pdf; Lilly's server returned an 'Access Denied' page to the automated request, and a retry through Lilly's HTML page and IR mirror was refused by the Claude Code permission system. 2026-12-14 (third note): the student reports that ChatGPT accessed Lilly's official announcement and its indexed PDF and found the wording 'our volume of data' (singular), where NVIDIA's copy (A5, quoted in the Main Case) reads 'our volumes of data'. Not checked by Claude, and ChatGPT's reading is not verification. The case quotes and cites NVIDIA's copy, which is accurate to that copy. Student directed: no further download attempts. OPEN for source archival only; if Lilly's wording is confirmed, the case may note that the two copies differ. 2026-12-14 (student, D42): if archival remains blocked at the final editing pass, resolve by paraphrasing the quotation"
 
   - id: VD03
     claim: "Full-text financial PDFs (FY2024 10-K, Q3 2025 results) not saved locally; acquired IPR&D and capital expenditure figures unverified"
@@ -212,4 +212,18 @@ items:
     status: flagged
     blocks: "Treating the Main Case as verified for submission"
     resolution: "Independent verification pass (fresh session or another person), as for VD19. Same-session audit at completion: 33 quoted spans (32 matched by script; the BCG quotation matched by reading, PDF ligature); 23 citation IDs all present in the Additional Sources list; 57.4% and 24.4% each appear once and recompute. The §6 alternatives are classroom constructs, labelled as such"
+
+  - id: VD29
+    claim: "Technical Supplement passages marked '(general background)': drug development stages (§2), machine learning, generative and foundation models (§3), discovery still subject to preclinical and clinical requirements (§7), and glossary definitions without a citation"
+    refs: [case-study/Lilly_Technical_Supplement.md]
+    status: unverified
+    blocks: "Presenting them as sourced"
+    resolution: "Written from general knowledge and marked in the text. Can be closed by citing an introductory FDA or textbook source, or accepted as background by the student"
+
+  - id: VD30
+    claim: "Lilly_Technical_Supplement.md as a whole: quotations, figures, attributions"
+    refs: [case-study/Lilly_Technical_Supplement.md]
+    status: flagged
+    blocks: "Treating the Supplement as verified for submission"
+    resolution: "Independent verification pass, as for VD19 and VD28. Same-session check: 9 quoted spans traced (IQVIA figure on deck page 4); 24 citation IDs present in the Additional Sources list"
 

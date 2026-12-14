@@ -65,10 +65,10 @@
 | R30 | Main Case: multiple perspectives: protagonist, leadership rationale, **industry analyst** | §2.3.1(5), p. 7 | Required | Main Case | DRAFTED (complete) | Protagonist voice (§1); industry analyst (Deloitte, §2, labelled industry-level); leadership rationale (§3: Rau, Fuchs, Skovronsky; Fuchs paraphrased from an edited transcript). §4: partners and vendors (NVIDIA, Rhino) as named, interested parties | — | No |
 | R31 | Main Case: open ending | §2.3.1(6), p. 7 | Required | Main Case | DRAFTED (§7) | — | — | No |
 | R32 | Main Case: 4–6 discussion questions that generate debate | §2.3.1(7), p. 7 | Required | Main Case | DRAFTED (§8: five questions) | — | — | No |
-| R33 | Supplement: industry economics, **market size**, key trends | §2.3.2(1), p. 8 | Required | Technical Supplement | NOT STARTED (evidence ready) | `research/market-and-analyst-evidence.md`; `research/rd-cost-comparison.md`. No credible AI-discovery market-size estimate exists: state this | — | No |
-| R34 | Supplement: competitive landscape | §2.3.2(2), p. 8 | Required | Technical Supplement | NOT STARTED (thin) | F10, F11 (Sanofi); B1 (NVIDIA's other partners). Other competitors absent | Use competitors' company releases as labelled COMPANY claims if needed | No |
-| R35 | Supplement: technology concepts or frameworks | §2.3.2(3), p. 8 | Required | Technical Supplement | NOT STARTED (evidence ready) | F02–F05, A13, A23 | — | No |
-| R36 | Supplement: glossary | §2.3.2(4), p. 8 | Required | Technical Supplement | NOT STARTED | — | — | No |
+| R33 | Supplement: industry economics, **market size**, key trends | §2.3.2(1), p. 8 | Required | Technical Supplement | DRAFTED (§1: R&D economics, IQVIA market forecast, AI-discovery market size stated as not credibly measured) | `research/market-and-analyst-evidence.md`; `research/rd-cost-comparison.md`. No credible AI-discovery market-size estimate exists: state this | — | No |
+| R34 | Supplement: competitive landscape | §2.3.2(2), p. 8 | Required | Technical Supplement | DRAFTED (§6; F13 added; evidence still thin) | F10, F11 (Sanofi); B1 (NVIDIA's other partners). Other competitors absent | Use competitors' company releases as labelled COMPANY claims if needed | No |
+| R35 | Supplement: technology concepts or frameworks | §2.3.2(3), p. 8 | Required | Technical Supplement | DRAFTED (§§3–5, 7) | F02–F05, A13, A23 | — | No |
+| R36 | Supplement: glossary | §2.3.2(4), p. 8 | Required | Technical Supplement | DRAFTED (§8, 12 terms) | — | — | No |
 | R37 | Additional Sources: all sources used, with URLs, dates and brief descriptions | §2.3.3(1), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DONE (revision; student to confirm) | §8: 32 sources; titles, dates, authors and URLs re-checked against the source files (E28 fixed) | — | No |
 | R38 | Additional Sources: key quotes by theme, with speaker attribution | §2.3.3(2), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DONE (revision; student to confirm) | §4: themes; 48 quoted spans traced by script; interview quotations name their transcript; A25 paraphrased | Audio not checked (VD19) | No |
 | R39 | Additional Sources: data-points table with source references | §2.3.3(3), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DONE (revision; student to confirm) | §5: five tables, each row with source ID, claim type and independence | — | No |
@@ -106,7 +106,7 @@
 | R66 | §3.2.2: specific numbers, dates and investment figures, **all verified** | p. 11 | Checklist | Main Case | DRAFTED; independent verification pending (VD28) | Matrix VERIFIED rows | Use only verified figures | No |
 | R67 | §3.2.2: genuine strategic tensions | p. 11 | Checklist | Main Case | DRAFTED (see R29) | — | — | No |
 | R68 | §3.2.2: discussion questions that invite debate | p. 11 | Checklist | Main Case | DRAFTED (see R32) | — | — | No |
-| R69 | §3.2.2: the Supplement provides useful context | p. 11 | Checklist | Supplement | NOT STARTED | — | — | No |
+| R69 | §3.2.2: the Supplement provides useful context | p. 11 | Checklist | Supplement | DRAFTED | — | — | No |
 | R70 | §3.2.2: (optional) Teaching Note elements | p. 11 | Optional | — | Not planned | — | — | **Yes** |
 | R71 | §3.2.3: every key factual claim traced to a named source | p. 11 | Checklist | Verification | NOT STARTED | — | `/verify-all` | No |
 | R72 | §3.2.3: checked for fabricated quotes, names or statistics | p. 11 | Checklist | Verification | NOT STARTED | — | `/verify-quotes` within `/verify-all` | No |

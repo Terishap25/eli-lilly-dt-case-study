@@ -23,12 +23,12 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Main Case **complete as a draft** (D41), awaiting student review. **Pause before the Technical Supplement.** No Teaching Note.
+**Phase**: Main Case approved conditionally (D42; final-edit list recorded). Technical Supplement drafted (D43), awaiting student review. Then: final editing pass, independent verification, exports, report. No Teaching Note.
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
 - [~] Additional Sources: revised in `case-study/Lilly_Additional_Sources.md`, 4,685 words, 32 sources; document-level review by student + ChatGPT; independent source verification pending (VD19)
 - [~] Main Case: complete draft in `case-study/Lilly_Main_Case.md`: sections 300 / 346 / 335 / 451 / 431 / 406 / 91 / 134 = 2,494 words; 2,668 including title, header and disclaimer (range 1,500–3,000). Open: VD02 (archival), VD23–VD28; independent verification pending (VD28)
-- [ ] Technical Supplement — not started (target 1,200; range 500–1,500)
+- [~] Technical Supplement: draft in `case-study/Lilly_Technical_Supplement.md` (1,227 words in sections; 1,375 in the document; range 500–1,500). Open: VD29, VD30
 - [ ] Teaching Note — OPTIONAL, not graded, not planned without the student's approval
 
 **Central question** (approved, D21): How should David Ricks allocate resources, govern strategic technology partnerships, and redesign Lilly's drug discovery operating model to capture the value of artificial intelligence while protecting scientific integrity, proprietary data, and long-term competitive advantage?
