@@ -16,9 +16,9 @@
 | 1 | Financial figures and calculations | 11 of 13 human-verified (R1-01 to R1-06, R1-08 to R1-12); R1-07 prior range and R1-13 pending at the student's request |
 | 2 | AI investments, NVIDIA partnership, TuneLab, supercomputer | 19 of 32 confirmed by the student (R2-19 and R2-20 in Round 3); 10 pending; 3 optional audio checks not done |
 | 3 | Leadership, organizational transformation, executive quotations | 21 of 23 confirmed by the student at group level (no screenshots), plus R2-19 and R2-20; R3-14 and R3-23 pending |
-| 4 | Scientific evidence, drug-discovery economics, regulatory claims | Prepared (27 checks in 10 source groups); awaiting student |
-| 5 | Source independence, bias, missing evidence, strategic interpretations | Not started |
-| 6 | Previously identified AI errors and their corrections | Not started |
+| 4 | Scientific evidence, drug-discovery economics, regulatory claims | AI-checked (26 source checks traced; R4-12 resolved); no per-check human result recorded |
+| 5 | Source independence, bias, missing evidence, strategic interpretations | Not run as a human round; AI status in `final-verification-status.md` |
+| 6 | Previously identified AI errors and their corrections | Not run as a human round; AI status in `final-verification-status.md` |
 
 ---
 
@@ -277,7 +277,7 @@ Also confirm that no sentence says any of these had produced a scientific or fin
 - **Confirmed by the student, at source-group level, in the student's words:** R2-01 to R2-06, R2-09 to R2-12, R2-14, R2-16 to R2-18, R2-23, R2-24, R2-27. That is 17 checks.
 - **Screenshot evidence:** 4 screenshots of NVIDIA's copy of the joint release (Group A). There are no screenshots for Groups B to F.
 - **Excluded from the evidence:** one image the student supplied, a diagram titled "Understand what Lilly is trying to build". It is not part of any cited source.
-- **Pending:** R2-07 (the student has not confirmed the quotation; **VD02 is unresolved**, Lilly's copy not checked), R2-08, R2-13, R2-15, R2-21, R2-22, R2-25, R2-26, R2-28, R2-32.
+- **Pending:** R2-07 (the student has not confirmed the quotation; Lilly's own copy never retrieved. VD02 was closed by paraphrasing in the Main Case; the AS quotation matches NVIDIA's copy word for word and appears in the student's screenshot), R2-08, R2-13, R2-15, R2-21, R2-22, R2-25, R2-26, R2-28, R2-32.
 - **Update from Round 3:** R2-19 and R2-20 were confirmed by the student in Group J, without screenshots.
 - **Optional audio checks, not verified:** R2-29 to R2-31.
 
@@ -443,7 +443,7 @@ Label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217806s003lbl.p
 |---|---|---|---|---|
 | R4-10 | Phase 1 "20 to 100 volunteers"; Phase 2 "up to several hundred patients"; Phase 3 "300 to 3,000 patients over one to four years" (Supplement §4, p. 1) | `20 to 100`; `several hundred`; `300 to 3,000` | Lines 130, 139, 147 (Step 3 page). Also check "1 to 4 years" for Phase 3 | ☐ |
 | R4-11 | NDA must "demonstrate that a drug is safe and effective for its intended use" (Supplement glossary, p. 3) | `safe and effective` | Line 220 (Step 4 page): "…for its intended use in the population studied" | ☐ |
-| R4-12 | "The FDA describes five steps" (Supplement §4, p. 1). The repository copy holds Steps 1–4 only | the Drug Development Process landing page | **Check that the FDA page lists five steps.** If it does not, report it: this would be a factual discrepancy | ☐ |
+| R4-12 | "The FDA describes five steps" (Supplement §4, p. 1). The repository copy holds Steps 1–4 only | the Drug Development Process landing page | **Check that the FDA page lists five steps.** If it does not, report it: this would be a factual discrepancy | **Resolved (AI check, 2026-12-14):** the FDA's live page (https://www.fda.gov/patients/learn-about-drug-and-device-approvals/drug-development-process) lists five steps: Discovery and Development; Preclinical Research; Clinical Research; FDA Review; FDA Post-Market Safety Monitoring. The Supplement is correct. The repository copy holds Steps 1–4 only. Not a human check |
 | R4-13 | Zepbound is tirzepatide "approved for chronic weight management" (MC §2, p. 2) | `chronic weight management` in the label's Indications | Label p. 1 | ☐ |
 
 ### Group S: Cost per approved drug: Wouters [F08], RAND [F09], DiMasi [A14]
@@ -515,4 +515,4 @@ R4-27 is a reading check of Main Case §5 and Supplement §§2–5. Confirm that
 
 ☐ Confirmed ☐ Found a mislabel (quote it).
 
-**Round 4 summary.** To be completed after the student records results.
+**Round 4 summary (2026-12-14).** The student stopped the round-by-round workflow after Round 3 and reported a completed personal source review without per-check results. No Round 4 check is therefore recorded as human-verified. All 26 source checks were traced by Claude, and R4-12 was resolved by an AI fetch of the live FDA page. Rounds 5 and 6 were not prepared; their status is consolidated in `research/final-verification-status.md`.

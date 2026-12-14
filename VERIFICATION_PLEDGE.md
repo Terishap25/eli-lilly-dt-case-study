@@ -2,9 +2,9 @@
 
 *Attach this signed checklist when sharing a case study built with this kit. It tells a colleague, department chair, or editor what checking was actually done and who is accountable for it — so they can weigh it themselves rather than take a tool's word for it.*
 
-**Case**: ______________________________________
-**Author(s)**: ______________________________________
-**Date of last clean `/verify-all` run**: ______________
+**Case**: The Algorithm and the Molecule: Eli Lilly's Strategic Bet on Artificial Intelligence
+**Author(s)**: Terisha Poudel
+**Date of last clean `/verify-all` run**: 2026-12-14, by an independent AI session, not a human (`research/verification-report-2026-12-14.md`; corrections re-checked in `research/reverification-*-report-2026-12-14.md`)
 **That run was against a frozen package** (no edits during the check): ☐ yes
 **Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
 **Template version**: 4.5.0
@@ -63,9 +63,17 @@ the result.
 
 ## Open items disclosed (if any)
 
+*Prepared by Claude from the project records (`research/final-verification-status.md`, Section B). Edit or delete rows before signing: what you disclose is your decision.*
+
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| Whole-document checks (VD19, VD28, VD30) | AI-verified by independent AI sessions; human-checked in part | My personal checks covered the financial figures (11 of 13 checks, with screenshots) and the AI-investment and leadership sources (40 checks, confirmed by source group). The science, economics and regulatory sources were checked by AI only |
+| Ricks podcast audio, [A10] (R2-29 to R2-31) | Not verified | Quoted from an uncorrected machine transcript, as the case states; I did not listen to the audio |
+| Lilly's own copy of the January 12, 2026 release (A5) | Not retrieved | The quotation matches NVIDIA's copy; Lilly's site blocked retrieval |
+| VD01: size of the NVIDIA commitment | Unverified | Reuters and Fierce wording ("will spend", "more than") not retrieved; the case uses the release's "up to $1 billion" |
+| Reading checks of the case (R2-32, R3-14, R3-23, R4-27) | [complete or keep] | [your note] |
+| Remaining Round 1–2 items (R1-07 prior range, R1-13, R2-08, R2-13, R2-15, R2-21, R2-22, R2-25, R2-26, R2-28) | AI-checked; not human-confirmed | [confirm or keep] |
+| Evidence gaps stated in the case (e.g. no independent test of TuneLab's privacy, no lab IP terms) | Disclosed in the case | No public source exists as of January 12, 2026 |
 
 ## Attachments
 

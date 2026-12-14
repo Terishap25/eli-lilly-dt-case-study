@@ -6,7 +6,7 @@ Order matters: steps 7–9 cannot be undone easily, and step 8 must come last be
 |---|---|---|---|---|
 | 1 | Read `READING_A_CASE.md`, then read the three case PDFs in `exports/` yourself, checking a sample of quotations and figures against `sources/` | Student | R42–R44 (your own judgment) | ☐ |
 | 2 | Write report §3 (Reflection & Learning: AI lessons, strategic insights about Lilly, ITEC-617 themes) and the "What I would do differently" bullet in §4; replace the bracketed [Student] notes in §2 with what you checked personally; add the submission date | Student | R50–R54, R78–R81 | ☐ |
-| 3 | Fit the report to **two pages** and export it as a PDF | Student (Claude can export once the text is final) | R50, R81 | ☐ |
+| 3 | Fit the report to **two pages** and export it as a PDF | Student (Claude can export once the text is final) | R50, R81 | Exported 2026-12-14 (2 pages, 11.0 pt), pending approval of the §2 statement |
 | 4 | Complete and sign `VERIFICATION_PLEDGE.md`. Fill in only what you can affirm yourself. Statements 1, 2 and 8 describe checks *you* made; so far the source-level checks were done by AI sessions, so either do your own spot checks (step 1) or annotate those statements. Use the open-items table for VD01, VD19, VD28, VD30 and any others you choose to disclose | Student | R46, R75 | ☐ |
 | 5 | Give Claude the **Canvas file names** so the PDFs in `exports/` can be renamed (provisional names: `Poudel_ITEC617_Lilly_1_Main_Case.pdf`, `…_2_Technical_Supplement.pdf`, `…_3_Additional_Sources.pdf`) | Student (names); Claude (renaming) | R49 | ☐ |
 | 6 | Decide on the commit email: run `research/git-email-rewrite-procedure.md` (with Claude, after a backup) **or** leave the university address in history. Must be decided **before** step 8 | Student | R61 | ☐ |
@@ -31,6 +31,6 @@ These returned HTTP 403 to the automated link check, which is inconclusive rathe
 
 ## Verification position to preserve (do not overstate)
 
-- All source-level verification so far is **AI verification**: one same-session check, three independent AI passes and one targeted AI recheck of the trimmed Additional Sources. **No human verification has been recorded.**
+- Source-level verification: **AI verification** (one same-session check, independent AI passes, targeted rechecks), plus **human verification recorded on 2026-12-14**: Round 1 (11 of 13, with screenshots), Round 2 (19 of 32) and Round 3 (21 of 23), confirmed by source group. Consolidated in `research/final-verification-status.md`.
 - VD19, VD28 and VD30 stay open as human-verification limitations. VD01 (A19/A20 wording) remains unverified.
 - Nothing has been published or submitted. The repository is private.

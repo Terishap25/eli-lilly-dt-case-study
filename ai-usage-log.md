@@ -1001,3 +1001,24 @@ Ten research requirements:
   - R4-12: the Supplement says the FDA "describes five steps", but the repository copy holds Steps 1–4 only; the student is asked to check the live FDA page.
   - DiMasi [A14] was read only as an abstract.
 - **Case documents**: unchanged.
+
+### Continuation, same session (2026-12-14): finalization
+
+- **Student instruction (summary)**: stop the round-by-round workflow, as the personal source review is complete. Consolidate all outstanding items in one table, keeping human, AI and unresolved status separate. Investigate R4-12 on the FDA website. Complete the consistency checks. Finalize the report and prepare the Pledge. Generate the four PDFs. Run the compliance check and the sensitive-information audit. Do not invent human evidence; keep the repository private.
+- **R4-12**: an AI web fetch of the FDA's live page (the old URL returns 404; current page under /learn-about-drug-and-device-approvals/) found five steps, Step 5 being "FDA Post-Market Safety Monitoring". The Supplement is correct; no change was made.
+- **Consistency checks** (author and verifier were the same session):
+  - 39 key figures and dates compared across the three documents and the report; no conflicting variants.
+  - Every cited ID resolves in the Additional Sources bibliography.
+  - The AI disclaimer is present in all three documents.
+  - Checksums of the documents were taken before and after the checks: unchanged.
+- **Record correction**: the workbook said "VD02 is unresolved", but `verification-debt.yaml` records VD02 as resolved by paraphrase. The workbook now says what is actually open: R2-07 awaits the student's confirmation, the quotation matches NVIDIA's copy, and the student's screenshot shows it.
+- **Round 4**: no check is recorded as human-verified, because no per-check results were reported. Rounds 5 and 6 were not run as human rounds.
+- **New file**: `research/final-verification-status.md`, with the consolidated status, 17 outstanding items, and a statement-by-statement Pledge guide.
+- **Report**: a 76-word §2 statement was drafted from recorded checks only, **pending the student's approval**. Exported to `exports/Poudel_ITEC617_Lilly_0_Two-Page_Report.pdf`: 2 pages, measured 11.0 pt.
+- **Pledge**: header and open-items table pre-filled from the records. It is **not signed**, and the checkboxes are left to the student.
+- **Sensitive-information audit**:
+  - No keys, tokens or passwords in tracked files.
+  - The personal email and the assignment PDF are not tracked; restricted texts were never committed.
+  - The 12 screenshots show source content only: 3 viewed, all 12 scanned for metadata.
+  - Still public on publication: the commit author email `[university email]` in history, and one local path in this log (line 75).
+- **Case documents**: unchanged.
