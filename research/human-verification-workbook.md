@@ -13,7 +13,7 @@
 
 | Round | Scope | Status |
 |---|---|---|
-| 1 | Financial figures and calculations | In progress: R1-01 to R1-04 human-verified; R1-05 to R1-13 pending |
+| 1 | Financial figures and calculations | In progress: R1-01 to R1-06 human-verified; R1-07 partly; R1-08 to R1-13 awaiting the student's results (screenshots saved) |
 | 2 | AI investments, NVIDIA partnership, TuneLab, supercomputer | Not started |
 | 3 | Leadership, organizational transformation, executive quotations | Not started |
 | 4 | Scientific evidence, drug-discovery economics, regulatory claims | Not started |
@@ -68,19 +68,19 @@ If either figure were wrong, the strategic question "what sustains growth beyond
 - **Document wording**: "In the third quarter of 2025, revenue rose 54% to $17.60 billion" (Main Case §2, p. 1). Also "$17,600.8 million, +54% year on year" (Additional Sources §5.1, p. 4).
 - **Source**: Q3 release, line 7: "Revenue in Q3 2025 increased 54% to $17.60 billion driven by volume growth from Mounjaro and Zepbound." The table at lines 30–41 shows Revenue $17,600.8 (2025), $11,439.1 (2024), 54%.
 - **Calculation**: 17,600.8 ÷ 11,439.1 − 1 = 53.9%, which Lilly reports as 54%.
-- **Result**: ☐ Matches ☐ Does not match ☐ Could not check. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches. Quarterly revenue of $17.60 billion, up 54%, confirmed in Lilly's original release on investor.lilly.com (the student's check, not the repository copy). Evidence: `research/human-verification-evidence/R1_Q3-2025_selected-revenue-highlights-table.png` (Total Revenue 17,600.8 vs 11,439.1, 54%).
 
 ### R1-06 · Q3 2025 R&D expense
 - **Document wording**: "R&D expense rose 27% to $3.47 billion" (Main Case §2, p. 1). Also "$3,465.7 million, +27%; 19.7% of revenue" (Additional Sources §5.1, p. 4).
 - **Source**: Q3 release, line 124: "In Q3 2025, research and development expenses increased 27% to $3.47 billion, or 19.7% of revenue". The table at lines 748–751 shows Research and development 3,465.7 vs 2,734.1, 27%.
 - **Calculation**: 3,465.7 ÷ 17,600.8 = 19.69%, or 19.7%. 3,465.7 ÷ 2,734.1 − 1 = 26.8%, which Lilly reports as 27%.
-- **Result**: ☐ Matches ☐ Does not match ☐ Could not check. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches. R&D of $3.47 billion, up 27%, 19.7% of revenue, confirmed in Lilly's original release on investor.lilly.com (the student's check, not the repository copy). Evidence: `research/human-verification-evidence/R1_Q3-2025_RD-expense-19.7pct.png`.
 
 ### R1-07 · Full-year 2025 revenue guidance
 - **Document wording**: "Lilly raised its full-year revenue guidance to $63.0–63.5 billion" (Main Case §2, p. 1). Also "$63.0–63.5 billion, raised from $60.0–62.0 billion" (Additional Sources §5.1, p. 5).
 - **Source**: Q3 release, line 9: "Increased our 2025 full-year revenue guidance to be in the range of $63.0 billion to $63.5 billion". Line 477 gives the prior guidance, "$60.0 to $62.0 billion", and line 478 the new range.
 - **Qualification**: guidance is a FORECAST, not a result. The Additional Sources table labels it that way.
-- **Result**: ☐ Matches ☐ Does not match ☐ Could not check. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14, partial)**: ☑ The increased guidance of $63.0 billion to $63.5 billion is confirmed. Evidence: `research/human-verification-evidence/R1_Q3-2025_full-year-guidance.png` and `research/human-verification-evidence/R1_Q3-2025_highlights-guidance-and-Ricks-quote.png`. The student's message was cut off at this item. **The prior range of $60.0–62.0 billion, which appears only in Additional Sources §5.1, is not yet confirmed by the student.**
 
 ### R1-08 · Ricks quotation on growth
 - **Document wording**: Ricks attributed the growth to "continued demand for our incretin portfolio." (Main Case §2, p. 1).
