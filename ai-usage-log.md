@@ -1060,7 +1060,7 @@ Ten research requirements:
 - **After the push**: GitHub and local both at 36e10c7. The student's `git status` and `git pull` (run by Claude, after the push) showed clean and up to date. The repository is still private.
 - **Records**: D47 (with the old → new hash table), E40, checklist step 6, compliance R61.
 
-### Continuation, same session (2026-12-14, 16:13 EST onward): final pre-submission audit
+### Continuation, same session (2026-12-14, 16:15 EST onward, from the transcript timestamp): final pre-submission audit
 
 - **Objectives**: a final audit, acting on ChatGPT's review of the four PDFs. Reconcile the error count; qualify the cost-of-failure claim; check the personal statements; improve page numbering and breaks where safe; README for the professor; consistency and compliance; privacy; export validation. Keep the repository private; no history rewrite.
 - **Tools**: Claude Code (Opus 5.5); scratchpad export tools (new variants add page numbers, PDF titles and the report link); PDFKit checks for links and metadata.
