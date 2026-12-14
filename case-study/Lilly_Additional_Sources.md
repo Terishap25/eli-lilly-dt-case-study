@@ -6,13 +6,13 @@
 
 > **AI-Assisted Case Study** for classroom discussion, prepared with Claude Code (Opus 5.5) and the Agentic AI Case Study Starter Kit v4.5.0 from sources registered in `sources/Source_Registry.md`. Quotations and figures were traced to source files and checked by independent AI verification sessions, not by human review. Open items are in `verification-debt.yaml` and Section 7.
 
-**Information cutoff: January 12, 2026.** Nothing published after that date is used, so readers face the decision as it stood that day.
+**Information cutoff: January 12, 2026.** Nothing published after that date is used.
 
 ---
 
 ## 1. How to read this document
 
-This file is the evidence base for the Main Case and the Technical Supplement. Each source carries two labels:
+Each source carries two labels:
 - **Independence from Lilly.** COMPANY (Lilly, alone or with a partner); INTERESTED (a commercial stake in Lilly or the subject, such as a vendor, consultancy or competitor); INDEPENDENT (no identified stake).
 - **Kind of claim.** MEASURED; FORECAST; CORPORATE ASSERTION (a company's untested description of itself); OPINION.
 
@@ -22,7 +22,7 @@ Text marked ***Author's analysis*** is the compiler's inference, not a finding o
 
 ## 2. Summary of the evidence base
 
-**Sources used: 35.** Twelve concern Lilly: nine Lilly documents, one from TuneLab's vendor and two trade-press reports relaying Lilly information. Twenty-three concern the industry: regulators (4), research (12), analysts and data firms (3), peers (3) and NVIDIA's same-day release (1). Thirteen registered sources were not retrieved or could not be verified and are not cited.
+**Sources used: 35.** Twelve concern Lilly: nine Lilly releases, filings, transcripts and interviews, one from TuneLab's vendor and two trade-press reports relaying Lilly information. Twenty-three concern the industry: regulators (4), research (12), analysts and data firms (3), peers (3) and NVIDIA's same-day release (1). Thirteen registered sources were not retrieved or could not be verified and are not cited.
 
 **Not found in the sources reviewed:** a clinical result, productivity measure or return figure for Lilly's AI program; a disclosed AI spending figure; a published audit or test of TuneLab's security; an independent analyst assessment of Lilly's AI strategy. Because the Lilly-specific evidence is mostly COMPANY-sourced, these absences may reflect what Lilly chose to publish.
 
@@ -46,7 +46,6 @@ Text marked ***Author's analysis*** is the compiler's inference, not a finding o
 | Sep 12, 2025 | Semafor profile of Sanofi's CEO-led AI governance | [F10] |
 | Oct 28, 2025 | Lilly announces it "is building" an NVIDIA supercomputer | [A3] |
 | Oct 30, 2025 | Q3 2025 results: revenue +54%, full-year guidance raised | [Q3] |
-| Nov 11, 2025 | Ricks podcast interview published (Cheeky Pint) | [A10] |
 | Nov 19, 2025 | Ricks interview with T. Rowe Price: AI is at "early innings" | [A11] |
 | **Jan 12, 2026** | **NVIDIA and Lilly announce an AI co-innovation lab, up to $1 billion over five years. Decision point** | [A5], [B1] |
 
@@ -139,7 +138,7 @@ In his September 2025 interview [A25], Fuchs described three practices (paraphra
 > "There is a lot of AI washing and CEOs talking about AI projects,"
 > — Paul Hudson, Fortune Global Forum, as reported by Fortune, November 11, 2024 [F11]
 
-***Author's analysis:*** these are a competitor's claims, not evidence about Lilly. Lilly has both a chief information and digital officer and a chief AI officer. The contrast is a discussion question, not evidence that either model works better.
+***Author's analysis:*** these are a competitor's claims, not evidence about Lilly. Hudson rejects delegating AI strategy to a chief digital officer; Lilly has both a chief information and digital officer and a chief AI officer. The contrast is a discussion question, not evidence that either model works better.
 
 ### 4.7 Industry analyst and regulator perspectives
 
@@ -189,11 +188,11 @@ Units, dates and definitions differ, so figures in different rows should not be 
 | Failure from Phase 1 to approval, all drugs | "nearly 95%" | Cited figure | INTERESTED (author's firm) | [A24] |
 | Safety and tolerability, AI-first vs. traditional molecules | "90% vs. < 65%", which Jacobson cites as a trend | Cited figure (secondary; VD20) | INTERESTED | [A24] |
 
-**Limits stated by [A22]'s authors:** small samples, with rates "likely to change substantially"; only AI-native biotechs' molecules, excluding those discovered wholly inside large pharma; non-exclusive technique categories.
+**Limits stated by [A22]'s authors:** small samples, with rates "likely to change substantially"; only AI-native biotechs' molecules, excluding those discovered wholly inside large pharma; non-exclusive technique categories. The benchmarks come from studies with different periods and methods.
 
 ### 5.3 Industry: the cost of developing a drug (Exhibit 4)
 
-Four academic estimates of cost per approved drug and one consultancy measure of a different quantity, on different bases. **They are not a range and must not be averaged.** See `research/rd-cost-comparison.md`.
+Four academic estimates of cost per approved drug and one consultancy measure of a different quantity, on different bases. **They are not a range and must not be averaged.**
 
 | Study | Estimate | Basis | Independence | Source |
 |---|---|---|---|---|
@@ -233,7 +232,7 @@ None tested TuneLab; they show that the class of risk exists, not that TuneLab i
 
 ## 6. Interpretation notes
 
-- **Two "$1 billion" figures.** One is Lilly's estimate of what TuneLab's data cost to create [A1]; the other is a five-year ceiling on joint investment with NVIDIA [A5]. ***Author's analysis:*** neither measures Lilly's AI spending, and they should not be added together.
+- **Two "$1 billion" figures.** One is Lilly's estimate of what TuneLab's data cost to create [A1]; the other is a five-year ceiling on joint investment with NVIDIA [A5]. Press reports using other wording (Reuters and Fierce Biotech) were not retrieved. ***Author's analysis:*** neither measures Lilly's AI spending, and they should not be added together.
 - **Investor attention.** AI did not come up in the October 30 call transcript [A30]. ***Author's analysis:*** the questions centered on GLP-1 drugs; this is not evidence of investors' views on AI.
 - **NVIDIA's other partners.** NVIDIA announced the lab alongside other partners' adoption of its platform [B1]. That release's unsourced "$300 billion a year" R&D estimate is not used. ***Author's analysis:*** Lilly is a showcase partner, not an exclusive one.
 
@@ -247,29 +246,26 @@ None tested TuneLab; they show that the class of risk exists, not that TuneLab i
 
 1. **Differing emphases among Lilly executives.** Ricks: "early innings… We don't have big breakthroughs" [A11]. Fuchs: the industry at a tipping point [A25, edited transcript, paraphrased]. Both place results in the future; this is not a documented disagreement.
 2. **Early clinical success versus selection.** Phase I results for AI-discovered molecules exceed the cited benchmarks [A22]. Phase II results do not exceed them, and the samples are small. Most such molecules act on established targets [A24]. ***Author's analysis:*** that could favor early-phase results.
-3. **Data as an asset versus data sharing.** Lilly calls its data a core asset [A3] and shares models trained on it through TuneLab [A1], which it describes as privacy-preserving. Research on other systems shows that shared or published models can leak information about their training data [F03], [F04]. No test of TuneLab was found.
+3. **Data as an asset versus data sharing.** Lilly calls its data a core asset [A3] and shares models trained on it through TuneLab [A1], which it describes as privacy-preserving. Research on other systems shows that shared or published models can leak information about their training data [F03], [F04].
 4. **Federated gains versus saturation.** MELLODDY found real but saturating gains from pooling data across firms [A23]. How much partner data will add to Lilly's models is not reported.
 5. **Dependence versus portability.** One competition authority reported concern about dependence on CUDA [F01]. Davis et al. find portability across GPU vendors improving, especially through SYCL, though performance is not guaranteed. Their tests used high-performance-computing benchmarks, not AI workloads [F02]. No source measures Lilly's switching costs.
 6. **What a drug costs.** Estimates on different bases include a $708 million median [F09] and a $2,558 million mean [A14] (Section 5.3). ***Author's analysis:*** any claimed AI saving depends on which baseline is used.
 
 ### 7.2 Limitations of this evidence base
 
-- No Rau interview was retrieved (a December 2024 McKinsey interview could not be accessed).
-- [A12] and [Q3] were read through SEC structured data and a web tool, not full PDFs; acquired in-process R&D and capital expenditure are unverified.
-- [A14] was read in abstract only; [F03] and [F04] results tables in part; Bender Part 1 (companion to [F06]) not checked.
-- Fuchs's exact appointment dates are unconfirmed; only an announcement by October 9, 2024, is confirmed [A26].
+No Rau interview was retrieved (a December 2024 McKinsey interview could not be accessed). [A12] and [Q3] were read through SEC structured data and a web tool, not full PDFs; acquired in-process R&D and capital expenditure are unverified. [A14] was read in abstract only; [F03] and [F04] results tables in part; Bender Part 1 (companion to [F06]) not checked. Fuchs's exact appointment dates are unconfirmed; only an announcement by October 9, 2024, is confirmed [A26].
 
 ### 7.3 Unresolved questions for the case
 
 *Author-generated questions.*
 
-1. **Supercomputer.** Was it operating on January 12, 2026? Ricks expected it "done by the end of the year" [A10]; NVIDIA, an interested party, referred to "the buildout" and an "existing footprint" [B1]. No source gives a date it entered service.
+1. **Supercomputer.** Was it operating on January 12, 2026? Ricks expected it "done by the end of the year" [A10]; NVIDIA, an interested party, described the lab as following "the buildout" of Lilly's supercomputer and building beyond this "existing footprint" [B1]. No source gives a date it entered service.
 2. **The lab.** How is the up to $1 billion commitment split between Lilly and NVIDIA, and what would count as success?
 3. **TuneLab ownership.** Who owns models improved with partners' data, and how is contributed data governed?
 4. **TuneLab security.** Has its federated setup been tested against attacks like those in [F03] and [F04]?
 5. **The AI registry.** Is it documented [A25], and who can stop a project?
 6. **Validation.** With discovery outside the FDA draft guidance [A13], which validation standards govern Lilly's discovery-stage AI?
-7. **Leadership.** Who leads AI at Lilly: the CEO, the chief information and digital officer, or the chief AI officer? A peer has chosen CEO leadership [F10].
+7. **Leadership.** Who leads AI at Lilly: the CEO, the chief information and digital officer, or the chief AI officer?
 
 ---
 
@@ -300,7 +296,7 @@ Dates are publication dates. "Restricted" means the full text is held locally fo
 
 - **[F10]** Andrew Edgecliffe-Johnson, "How Paul Hudson runs Sanofi's AI 'Fight Club'," *Semafor*, Sept. 12, 2025. https://www.semafor.com/article/09/12/2025/how-paul-hudson-runs-sanofis-ai-fight-club. CEO-led AI governance at Sanofi. Independent outlet; a competitor's own claims. Restricted.
 - **[F11]** Alexa Mikhail, "CEO of pharma giant Sanofi says businesses should stop 'AI washing'," *Fortune*, Nov. 11, 2024. https://fortune.com/2024/11/11/sanofi-ceo-ai-washing-biopharma-companies-tech-implementation/. Hudson's caution about overclaiming AI. Independent outlet; a competitor's own claims. Restricted.
-- **[F13]** Novo Nordisk Foundation, "Denmark's first AI supercomputer is now operational," Oct. 23, 2024. https://novonordiskfonden.dk/en/news/denmarks-first-ai-supercomputer-is-now-operational/. The Gefion supercomputer: 1,528 NVIDIA H100 GPUs, owned and operated by a company funded by the Foundation and Denmark's state investment fund, offered to outside customers. INTERESTED.
+- **[F13]** Novo Nordisk Foundation, "Denmark's first AI supercomputer is now operational," Oct. 23, 2024. https://novonordiskfonden.dk/en/news/denmarks-first-ai-supercomputer-is-now-operational/. The Gefion supercomputer (1,528 NVIDIA H100 GPUs), offered to outside customers. INTERESTED.
 
 ### Regulators
 
@@ -338,4 +334,4 @@ Dates are publication dates. "Restricted" means the full text is held locally fo
 
 ---
 
-*AI methodology: the student gathered leads with Perplexity and ChatGPT. Claude Code (Opus 5.5) retrieved, registered and read the sources, compiled this document and checked quotations and figures by script. The student and ChatGPT reviewed a draft without re-reading the sources. Independent AI verification sessions, not human review, then checked the documents against the sources and re-checked the corrections (reports in `research/`).*
+*AI methodology: the student gathered leads with Perplexity and ChatGPT. Claude Code (Opus 5.5) retrieved, registered and read the sources, compiled this document and, in the same session, checked quotations and figures by script. The student and ChatGPT reviewed a draft without re-reading the sources. Independent AI verification sessions, not human review, then checked the documents against the sources and re-checked the corrections (reports in `research/`).*
