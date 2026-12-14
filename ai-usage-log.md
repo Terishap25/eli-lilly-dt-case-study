@@ -465,6 +465,7 @@ Ten research requirements:
   - matrix rows C24–C31;
   - debt items VD19–VD21;
   - updated compliance statuses (R13 DONE; R37–R40 DRAFTED).
+- **Follow-up fix** (second commit): a final read-through found three bibliography titles typed from recollection (E25) and lower-case description openings; both corrected.
 - **Not done**: no Main Case work. No independent verification.
 - **Next steps**: three decisions for the student:
   - review and approve the Additional Sources document, or ask for changes;

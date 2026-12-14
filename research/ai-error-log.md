@@ -6,7 +6,7 @@ with how each was caught and what was done about it. This is primary evidence fo
 Per `AGENTS.md`, these are material worth naming, not mistakes to hide.
 
 **Last updated**: 2026-12-14
-**Entries**: 24 (E01–E24). E04 is unresolved
+**Entries**: 25 (E01–E25). E04 is unresolved
 
 ## Status as of 2026-12-14
 
@@ -70,3 +70,4 @@ STUDENT-KNOWLEDGE · VERIFY-SKILL (a `/verify-*` run) · INDEPENDENT-VERIFIER (a
 | E22 | Claude Code (Opus 5.5) | Same file, cutoff note (draft) | PROCESS (hindsight leak) | The cutoff note named a post-cutoff development (the supercomputer coming into service, Feb 2026) while saying such material was excluded | Decision-log hindsight rule: post-2026-01-12 material is quarantined | SOURCE-CHECK (self-review of the draft) | Sentence removed; the note now states only the cutoff | — |
 | E23 | Claude Code (Opus 5.5) | Same file, §7.1 item 1 and §2 (draft) | DISTORTION (overstatement) | "Both men also give timelines of several years" (Ricks gives none); "regulators' concern" (one regulator) | A11: Ricks says only "maybe someday"; F01 is a single authority | SOURCE-CHECK (claim-by-claim read of the draft) | Reworded to what each source says | — |
 | E24 | Claude Code (Opus 5.5) | Quote-tracing script for the draft | PROCESS (a broken check) | First run reported 79 of 85 quoted spans "unmatched" | The script joined all lines before pairing quotation marks, so it paired marks across lines and tested fragments of prose, not quotations | SOURCE-CHECK (the result was implausible and the extracted spans were inspected) | Rerun per line: 58 spans, 5 unmatched, each resolved by hand (PDF ligature loss ×2, thin space, a heading, one non-quotation in quotation marks, now removed). Had the broken check failed the other way (0 spans), it would have printed a clean result | — |
+| E25 | 2026-12-14 | Claude Code (Opus 5.5) | `case-study/Lilly_Additional_Sources.md` §8 (after the first commit of the draft) | DISTORTION (titles typed from recollection) | F11 headline "Sanofi CEO says businesses should stop 'AI washing'"; A5 title without "AI" ("Co-Innovation Lab"); A23 title re-cased | Fortune page: "CEO of pharma giant Sanofi says businesses should stop 'AI washing'"; A5 file: "Co-Innovation AI Lab"; A23 text: title case | SOURCE-CHECK (final read-through before presenting the draft) | Corrected in a follow-up commit; only bibliography titles affected | — |

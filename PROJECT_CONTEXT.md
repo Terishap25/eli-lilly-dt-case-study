@@ -46,7 +46,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 **Open Items**: 21 in `verification-debt.yaml` (14 unverified, 7 flagged); 3 arising from the Additional Sources draft (VD19–VD21)
 **Claims**: 31 in `research/verification-matrix.md`: VERIFIED 22 · PARTIAL 6 · SUPPORTED 3
-**AI errors logged**: E01–E24 (`research/ai-error-log.md`)
+**AI errors logged**: E01–E25 (`research/ai-error-log.md`)
 
 ## Research Records
 
