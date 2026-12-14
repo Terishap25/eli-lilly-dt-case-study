@@ -1,0 +1,141 @@
+# AI Usage Log
+
+**Case**: *The Algorithm and the Molecule: Eli Lilly's Strategic Bet on Artificial Intelligence*
+**Course**: ITEC-617, American University, Kogod School of Business, Fall 2026
+**Repository**: https://github.com/Terishap25/eli-lilly-dt-case-study
+
+This log records which AI tools were used, the key prompts, what each tool produced,
+where the output helped, and where a human had to correct or verify it. It is an
+assignment deliverable and feeds the two-page report.
+
+**How to read the entries.** Each entry says how the information reached this log:
+- **Observed**: the tool writing the entry saw it happen in its own session.
+- **Reported**: the student described it; the tool writing the entry did not see it and
+  has no transcript. Reported entries keep the student's account and add no detail.
+
+---
+
+## Before this repository's first logged session (Reported)
+
+These steps happened before Claude Code had access to the repository. They are recorded
+from the student's account at the start of the 2026-12-13 session. No transcript of the
+ChatGPT conversation is in the repository, so the details below are limited to what the
+student stated.
+
+### 1. Assignment planning with ChatGPT (Reported)
+
+- **Tool**: ChatGPT
+- **What it did**: Helped plan the assignment, including (per the student's later
+  configuration) the company choice, working title, initiative scope, provisional
+  protagonist and supporting executive, provisional decision point, central strategic
+  question, and word-count targets.
+- **Status of its output**: Every company-specific claim from this planning (names,
+  titles, dates, initiative components, partnership details) is treated as
+  **provisional and unverified**. Each is entered in `research/verification-matrix.md`
+  with its origin recorded. Nothing from this step has yet been checked against an
+  original source.
+- **To add (student)**: the key prompts used and anything ChatGPT got wrong that you
+  noticed. If you can export or paste the conversation, saving it as
+  `research/chatgpt-planning-transcript.md` would make this entry evidence instead of
+  recollection.
+
+### 2. Template verification (Reported)
+
+- **What happened**: The student verified the starter-kit template the repository was
+  created from.
+- **Observed on 2026-12-13 (Claude Code)**: The repository is at kit version 4.5.0 and
+  its `case-config.yaml` points to the upstream kit
+  (`leifulstrup/Agentic-AI-Case-Study-Development-Starter-Kit`). The assignment names
+  the course fork `RSilverAU/Agentic-AI-Case-Study-Development-Starter-Kit-Fall2026`.
+  No file in this repository mentions that fork. This does **not** prove the wrong
+  template was used, because a course fork can carry the upstream metadata unchanged.
+  It is an open question for the student (`research/decision-log.md` D11). It matters
+  less than it might, because the assignment says its own instructions govern where
+  the kit differs, and setup followed the assignment.
+
+### 3. iCloud synchronization risk identified (Reported)
+
+- **What happened**: The original clone was in a location synced by iCloud. The
+  assignment (§1.1–1.2 and the "Already cloned your repository?" note) warns that
+  OneDrive, iCloud, and Dropbox folders, which often include Desktop and Documents,
+  interfere with how the AI tools access files.
+- **To add (student)**: who spotted the risk first (you, ChatGPT, or the assignment
+  text) and the original folder path.
+
+### 4. Manual relocation of the repository (Reported; end state Observed)
+
+- **What happened (Reported)**: The student moved the repository by hand to
+  `~/CaseStudy/eli-lilly-dt-case-study`, confirmed a clean working tree with `main`
+  synchronized to `origin/main`, and confirmed the GitHub remote was preserved.
+- **Observed on 2026-12-13 (Claude Code)**:
+  - Physical path resolves to `/Users/terisha/CaseStudy/eli-lilly-dt-case-study`
+    (`pwd -P`), which is not a symlink into iCloud Drive.
+  - `git status`: clean, `main...origin/main`, no divergence.
+  - Remote `origin` = `https://github.com/Terishap25/eli-lilly-dt-case-study.git`.
+  - No copy of the project was found in `~/Desktop`, `~/Documents`, or the iCloud
+    Drive root. Only those three locations were checked.
+  - History is a single commit, `b1093f2 Initial commit` (2026-12-13 23:31 -0500).
+
+---
+
+## Session 2026-12-13 23:47 EST, Claude Code (Opus 5.5) (Observed)
+
+**Where we left off**: The repository had been relocated out of iCloud and was clean,
+with no case configuration.
+**Plan for today**: Read the starter kit and the 2026-12-12 assignment PDF, run setup,
+initialize this log and the research records, commit, and stop before any substantive
+research or drafting.
+
+### Key prompt
+
+> Continue our Eli Lilly digital transformation case study setup. […] Please read the
+> starter kit instructions and follow the professor's December 12, 2026 assignment PDF.
+> […] Separate claim classification from verification status. Treat all preliminary
+> company-specific claims as provisional until verified against original sources. […]
+> Stop before substantive research or drafting.
+
+### Actions taken
+
+1. Read `AGENTS.md`, `CLAUDE.md`, `PROJECT_CONTEXT.md`, `.claude/skills/setup-case.md`,
+   `case-config.yaml`, `learning-context.yaml`, `verification-debt.yaml`, and
+   `sources/Source_Registry.md`.
+2. Found the assignment PDF in `~/Downloads/` (*Individual Assignment Instructions - Use
+   Agentic AI to Research, Create, Review, and Share a DT Case Study20261212.pdf*) and
+   read all 12 pages. The PDF is not copied into the repository.
+3. Checked the setup against the assignment. Where they conflict, the assignment governs:
+   - **Teaching Note**: the kit treats it as required; the assignment makes it optional
+     and ungraded. `documents.required` is now the three required documents only.
+   - **Word counts**: the kit's setup question offers fixed tiers (2,500 / 1,500 / 1,500
+     / 2,000). The student's targets (2,500 / 1,200 / 4,000, with 1,300 for the optional
+     Teaching Note) were used instead. Each falls inside the assignment range, and the
+     ranges are also recorded in the config.
+   - **Setup format**: the skill asks questions one at a time. The student supplied
+     every answer up front, so no questions were asked.
+4. Ran the setup workflow: wrote `case-config.yaml`, `PROJECT_CONTEXT.md`, and
+   `verification-debt.yaml`. Left `sources/Source_Registry.md` as it was, since it
+   already existed and was empty.
+5. Created this log and six research records under `research/`.
+6. Logged 14 provisional claims in `research/verification-matrix.md`. Classification
+   and verification status are separate columns. **0 of 14 are verified.**
+
+### Where AI output was helpful
+
+- Locating the assignment PDF on disk and finding the three kit-versus-assignment
+  conflicts before they shaped any files.
+
+### Where verification or correction was needed
+
+- **Claude's own general knowledge was kept out of the record as fact.** Claude has
+  training-data impressions about TuneLab, Lilly's NVIDIA-based computing
+  infrastructure, and the co-innovation lab. Those impressions are logged in the
+  verification matrix with origin "Claude general knowledge" and status UNVERIFIED.
+  No investment figures or dates from memory were written down.
+- The template-lineage question (step 2 above) was raised for the student to decide.
+
+### Closing summary
+
+- **Completed**: setup, research scaffolding, this log, and a local Git commit.
+- **Not done (by design)**: no source research, no source files, no drafting, no push.
+- **Next session**: the student reads `READING_A_CASE.md`; gather the primary sources
+  listed in `research/gap-tracker.md`; run `/add-sources` and `/assess-sources`;
+  verify matrix claims C01–C08 before drafting begins.

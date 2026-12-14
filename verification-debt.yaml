@@ -7,11 +7,10 @@
 #
 # Statuses: unverified | verified | removed | flagged
 #
-# Example item:
-#   - claim: "Revenue grew 35% year-over-year"
-#     document: "Main Case"
-#     source_needed: "Q4 earnings report or 10-K filing"
-#     status: unverified
-#     date_added: "2026-02-23"
-last_updated: "2026-02-23"
+# Scope note (2026-12-13): no case documents have been drafted yet, so there is no
+# document-level debt. Pre-drafting claims (protagonist, titles, decision date,
+# initiative components) are tracked in research/verification-matrix.md. When a
+# drafted document uses one of those claims before it is VERIFIED, log it here too,
+# citing the matrix ID.
+last_updated: "2026-12-13"
 items: []
