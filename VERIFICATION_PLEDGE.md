@@ -5,8 +5,8 @@
 **Case**: The Algorithm and the Molecule: Eli Lilly's Strategic Bet on Artificial Intelligence
 **Author(s)**: Terisha Poudel
 **Date of last clean `/verify-all` run**: 2026-12-14, by an independent AI session, not a human (`research/verification-report-2026-12-14.md`; corrections re-checked in `research/reverification-*-report-2026-12-14.md`)
-**That run was against a frozen package** (no edits during the check): ☐ yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
+**That run was against a frozen package** (no edits during the check): ☑ yes
+**Corrections since that run were re-verified by someone who did not make them**:  ☑yes ☐ none made
 **Template version**: 4.5.0
 
 ## The pledge
@@ -80,4 +80,4 @@ the result.
 - [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
 - [ ] Source Registry (`sources/Source_Registry.md`)
 
-**Signature**: ______________________________________
+**Signature**: _________Terisha Poudel_____________________________
