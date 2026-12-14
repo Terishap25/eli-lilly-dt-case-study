@@ -914,3 +914,27 @@ Ten research requirements:
   - Two independent AI rechecks.
   - All of this is AI verification, not human verification.
 - **Next steps (student)**: see `research/final-submission-checklist.md`.
+
+### Continuation, same session (2026-12-14): student reflection and export fix
+
+- **Student input**: the student supplied the report's §3 Reflection & Learning and the §4 "What I would do differently" text. Both were inserted verbatim, unedited.
+- **Report layout**:
+  - Nested lists folded into sentences, with no wording changed.
+  - Header line breaks fixed.
+  - Error count updated from 37 to 39.
+  - A test render fits two pages at 11 pt. Still to come from the student: the date and the student's own note in §2.
+- **Export defect found (E39)**:
+  - The converter's point sizes were scaled by 4/3, so PDFs recorded as 11 pt were actually 14.7 pt.
+  - Narrow table columns split IDs and labels, which inflated the PDF word counts.
+  - Fixed the size and set column widths from content; the rendered font is confirmed at 11.0 pt.
+  - All three PDFs re-exported; the text is unchanged.
+- **Results**:
+
+  | Document | Pages | PDF words (whitespace) | PDF words (word tokens) |
+  |---|---|---|---|
+  | Main Case | 5 | 2,955 | 2,955 |
+  | Technical Supplement | 3 | 1,479 | 1,462 |
+  | Additional Sources | 11 | 4,949 | 4,870 |
+
+- **Trim omission logged (E38)**: some caveats the trim had cut were caught by the AI recheck and restored.
+- **Flag for the student**: the reflection does not name ITEC-617 course themes explicitly (R79). Whether to add them is the student's decision.
