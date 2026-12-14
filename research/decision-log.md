@@ -102,3 +102,8 @@ revisited. Do not rewrite an old entry; add a new one that supersedes it.
 | 5bc7c18 | 2da3757 | Add source-collection research plan; log setup push milestone |
 | a0ee237 | 9e6902f | Configure Eli Lilly AI case and initialize research records |
 | b1093f2 | 2d1b93c | Initial commit |
+
+| ID | Date | Decision | By |
+|---|---|---|---|
+| D48 | 2026-12-14 | **Final pre-submission audit**, at the student's request (acting on ChatGPT's review of the PDFs). (1) Technical Supplement §2: "Most of the cost comes from failure" replaced with "Failure is common, and the estimates above include spending on failed projects [F08, F09]"; the cited failure rate [A24] does not establish a cost share, while F08 ("counting expenditures on failed trials") and F09 (discontinuation adjustments) support the new wording. This is the only case-content change. (2) Report §2: error count reconciled (40, with E40 identified as a privacy error); two sentences Claude drafted were tightened to keep two pages, and the E24 description was corrected to "spans" (they were not all quotations); the student's reflection, statement and other text are unchanged. (3) PDFs re-exported: case documents with centred page numbers; the report without them (2 pages); titles and author added to PDF metadata; a clickable repository link added to the report. (4) README case section rewritten for first-time readers. (5) One absolute home path in `ai-usage-log.md` replaced with `~`; history retains it (no rewrite) | Student (instruction); Claude (changes) |
+

@@ -46,7 +46,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 **Open Items**: 20 open in `verification-debt.yaml` (13 unverified, 7 flagged); VD21 resolved by removal
 **Claims**: 31 in `research/verification-matrix.md`: VERIFIED 22 · PARTIAL 6 · SUPPORTED 3
-**AI errors logged**: E01–E30 (`research/ai-error-log.md`)
+**AI errors logged**: E01–E40 (`research/ai-error-log.md`); E40 is a repository privacy error
 
 ## Research Records
 

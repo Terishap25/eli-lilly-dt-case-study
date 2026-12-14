@@ -72,7 +72,7 @@ student stated.
   `~/CaseStudy/eli-lilly-dt-case-study`, confirmed a clean working tree with `main`
   synchronized to `origin/main`, and confirmed the GitHub remote was preserved.
 - **Observed on 2026-12-13 (Claude Code)**:
-  - Physical path resolves to `/Users/terisha/CaseStudy/eli-lilly-dt-case-study`
+  - Physical path resolves to `~/CaseStudy/eli-lilly-dt-case-study`
     (`pwd -P`), which is not a symlink into iCloud Drive.
   - `git status`: clean, `main...origin/main`, no divergence.
   - Remote `origin` = `https://github.com/Terishap25/eli-lilly-dt-case-study.git`.
@@ -1059,3 +1059,24 @@ Ten research requirements:
   - The address absent from all metadata, messages and file contents.
 - **After the push**: GitHub and local both at 36e10c7. The student's `git status` and `git pull` (run by Claude, after the push) showed clean and up to date. The repository is still private.
 - **Records**: D47 (with the old → new hash table), E40, checklist step 6, compliance R61.
+
+### Continuation, same session (2026-12-14, 16:13 EST onward): final pre-submission audit
+
+- **Objectives**: a final audit, acting on ChatGPT's review of the four PDFs. Reconcile the error count; qualify the cost-of-failure claim; check the personal statements; improve page numbering and breaks where safe; README for the professor; consistency and compliance; privacy; export validation. Keep the repository private; no history rewrite.
+- **Tools**: Claude Code (Opus 5.5); scratchpad export tools (new variants add page numbers, PDF titles and the report link); PDFKit checks for links and metadata.
+- **Changes**: see D48.
+  - Technical Supplement: one sentence qualified (sources F08 and F09 checked).
+  - Report §2: error count 40, with E40 identified as a privacy error. To keep two pages, Claude tightened two sentences it had drafted.
+  - All four PDFs regenerated.
+  - README rewritten at the top.
+  - One home path removed from this log.
+- **Corrections during the session**:
+  - The longer error-count sentence pushed the report to three pages, the third blank.
+  - Claude's first shortening described E24 as "79 of 85 correct quotes". The error log shows the spans were mostly prose fragments, so this was changed to "spans" before committing.
+- **Verification**:
+  - The exported PDFs' text was diffed against the previous exports: the only differences are page numbers and the intended edits.
+  - Page counts are unchanged (5, 3, 11, 2). The report measures 11.0 pt, with no blank pages.
+  - All README links resolve.
+  - Privacy scan: no university or personal email in files, history or PDF metadata; no secrets.
+  - Author and verifier were the same session.
+- **Not done**: the Pledge was not modified (signature date flagged to the student); no visibility change; nothing submitted.

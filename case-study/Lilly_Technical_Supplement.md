@@ -10,7 +10,7 @@
 
 Developing a new medicine is expensive, slow and mostly unsuccessful. Estimates of the cost per approved drug depend heavily on method, so they should be compared only with their definitions attached. Counting failed projects and the cost of capital, Wouters, McKee and Luyten put the median at $985 million in 2018 dollars, using public filings that over-represent smaller firms [F08]. A RAND team, allocating company R&D spending to clinical-trial activity, put the median at $708 million and the mean at $1.31 billion in 2019 dollars [F09]. An older and widely cited estimate of $2.56 billion, in 2013 dollars, came from confidential data supplied by ten companies [A14]. Each answers a slightly different question; they are not a range.
 
-Most of the cost comes from failure: one author, whose firm advocates a particular AI approach, cites a "nearly 95% failure rate between Phase 1 and BLA" (the application for approval) [A24].
+Failure is common, and the estimates above include spending on failed projects [F08, F09]. One author, whose firm advocates a particular AI approach, cites a "nearly 95% failure rate between Phase 1 and BLA" (the application for approval) [A24].
 
 The market is large. IQVIA, a data and services company, forecasts global medicine spending of "$2.4Tn by 2029" at list prices [A29], and reported that, excluding the pandemic peaks of 2020 and 2021, biopharma funding "reached a 10-year high of $102 billion in 2024" [A28]. No sufficiently reliable market-size estimate for AI-enabled drug discovery was identified in the sources reviewed; published figures depend on how *AI drug discovery* is defined.
 

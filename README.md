@@ -2,36 +2,51 @@
 
 An AI-assisted MBA case study package for **ITEC-617 Information and Technology** (American University, Kogod School of Business, Fall 2026), prepared by **Terisha Poudel**.
 
-**The case.** On January 12, 2026, Eli Lilly and Company and NVIDIA announced an AI co-innovation lab backed by up to $1 billion over five years. The case puts the reader in the position of Lilly's chair and CEO, David A. Ricks. Lilly had already committed to AI. The question is how to allocate resources, govern technology partnerships and redesign drug discovery to capture AI's value while protecting scientific integrity, proprietary data and competitive advantage. Sources are limited to material dated on or before January 12, 2026.
+## The case at a glance
 
-## Case documents
+- **Decision moment:** January 12, 2026. Eli Lilly and Company and NVIDIA announce an AI co-innovation lab backed by up to $1 billion over five years.
+- **Protagonist:** David A. Ricks, Lilly's chair and CEO. Thomas Fuchs (Lilly's first chief AI officer) and Diogo Rau (chief information and digital officer) also feature.
+- **Strategic dilemma:** Lilly has already committed to AI, through TuneLab, an AI supercomputer it said it was building, and the NVIDIA lab. The question is *how*: how to allocate resources, govern a partner that supplies chips, software and platform, and redesign drug discovery to capture AI's value. It must do so while protecting scientific integrity, proprietary data and competitive advantage. The case presents three classroom alternatives without recommending one.
+- **Information cutoff:** only sources dated on or before January 12, 2026 are used.
+- **Sources:** 35 cited sources (bibliography in Additional Sources §8), each labelled company, interested or independent. 48 sources were registered in total.
 
-| Document | File | Length (word tokens) |
-|---|---|---|
-| Main Case | [case-study/Lilly_Main_Case.md](case-study/Lilly_Main_Case.md) | ~2,900 (limit 1,500–3,000) |
-| Technical Supplement | [case-study/Lilly_Technical_Supplement.md](case-study/Lilly_Technical_Supplement.md) | ~1,480 (limit 500–1,500) |
-| Additional Sources and Evidence | [case-study/Lilly_Additional_Sources.md](case-study/Lilly_Additional_Sources.md) | ~4,850 (limit 3,000–5,000) |
-| PDF exports | [exports/](exports/) | — |
+## Deliverables
 
-No Teaching Note was prepared (optional).
+| Document | Markdown | PDF (submitted) | Length |
+|---|---|---|---|
+| Main Case Narrative | [Lilly_Main_Case.md](case-study/Lilly_Main_Case.md) | [1_Narrative.pdf](exports/Poudel_Terisha_CaseStudy_1_Narrative.pdf) | 2,955 words, 5 pages (limit 1,500–3,000) |
+| Technical Supplement | [Lilly_Technical_Supplement.md](case-study/Lilly_Technical_Supplement.md) | [2_TechSupplement.pdf](exports/Poudel_Terisha_CaseStudy_2_TechSupplement.pdf) | about 1,470 words, 3 pages (limit 500–1,500) |
+| Additional Sources and Evidence | [Lilly_Additional_Sources.md](case-study/Lilly_Additional_Sources.md) | [3_AdditionalSources.pdf](exports/Poudel_Terisha_CaseStudy_3_AdditionalSources.pdf) | about 4,870 words, 11 pages (limit 3,000–5,000) |
+| Two-page Summary Report | [two-page-report.md](research/two-page-report.md) | [SummaryReport.pdf](exports/Poudel_Terisha_CaseStudy_SummaryReport.pdf) | 2 pages, 11 pt |
 
-## How the case was built and checked
+Word counts are of the exported PDFs' text, excluding page numbers. No Teaching Note was prepared (optional).
+
+## AI methodology
+
+The case was researched, drafted and checked with **Claude Code (Opus 5.5)** in VS Code, using the Agentic AI Case Study Starter Kit v4.5.0. **Perplexity** was used for early source discovery, **ChatGPT** for a document-level review, and **GitHub** for version control. Every session's prompts, actions and corrections are in the AI usage log. Each document carries an AI methodology disclaimer.
+
+**What was verified, and by whom:**
+- **AI verification:** independent AI sessions that did not draft the documents checked quotations, citations and figures against the saved sources, and then re-checked the corrections.
+- **Human verification:** the author personally checked the financial figures (with screenshots) and the AI-investment, leadership and quotation sources.
+- **Open items:** everything still unresolved is disclosed, not closed.
+
+## Verification and process records
 
 | Record | What it shows |
 |---|---|
+| [VERIFICATION_PLEDGE.md](VERIFICATION_PLEDGE.md) | The author's signed verification pledge and disclosed open items |
 | [ai-usage-log.md](ai-usage-log.md) | Every AI session: date and time, objectives, tools, prompts, actions, corrections, verification |
-| [sources/Source_Registry.md](sources/Source_Registry.md) | All sources, with tier, date and independence (company, interested, independent) |
+| [research/ai-error-log.md](research/ai-error-log.md) | 40 AI errors, how each was caught and corrected |
+| [research/final-verification-status.md](research/final-verification-status.md) | **Start here for verification:** human, AI and unresolved status in one table, plus outstanding evidence limitations |
+| [research/human-verification-workbook.md](research/human-verification-workbook.md) | The author's source-by-source checks, with [screenshot evidence](research/human-verification-evidence/) |
+| [research/verification-report-2026-12-14.md](research/verification-report-2026-12-14.md) | Independent AI verification (17 findings); re-checks of the corrections in [re-verification 1](research/reverification-report-2026-12-14.md), [2](research/reverification-2-report-2026-12-14.md), [3](research/reverification-3-report-2026-12-14.md) and [4](research/reverification-4-report-2026-12-14.md) |
 | [research/verification-matrix.md](research/verification-matrix.md) | Claim-by-claim verification status |
 | [verification-debt.yaml](verification-debt.yaml) | Claims still open or flagged |
-| [research/ai-error-log.md](research/ai-error-log.md) | Errors the AI made and how they were caught |
+| [sources/Source_Registry.md](sources/Source_Registry.md) | All sources, with tier, date and independence |
 | [research/decision-log.md](research/decision-log.md) | Author decisions and approvals |
-| [research/verification-report-2026-12-14.md](research/verification-report-2026-12-14.md) | Independent AI verification (a separate session that did not draft the documents; not human verification) |
 | [assignment/assignment-compliance.md](assignment/assignment-compliance.md) | Assignment requirements and their status |
-| [VERIFICATION_PLEDGE.md](VERIFICATION_PLEDGE.md) | The author's verification pledge |
 
-**Tools**: Claude Code (Opus 5.5) in VS Code, using the Agentic AI Case Study Starter Kit v4.5.0; Perplexity for early source discovery; ChatGPT for a document-level review; GitHub.
-
-**Copyright**: Press releases, U.S. government works and openly licensed papers are committed in full. Journalism, vendor blogs and podcast transcripts appear only as notes with short excerpts. Their full texts were kept locally for quote checking and are not in this repository.
+**Copyright**: press releases, U.S. government works and openly licensed papers are committed in full. Journalism, vendor blogs and podcast transcripts appear only as notes with short excerpts; their full texts were kept locally for quote checking and are not in this repository.
 
 ---
 
