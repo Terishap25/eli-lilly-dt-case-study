@@ -529,3 +529,27 @@ Ten research requirements:
   - The student chooses an opening and approves the outline.
   - Then Main Case drafting, section by section.
 - **Verifier**: author and verifier were the same session. The document-level review by the student and ChatGPT read the draft, not the sources.
+
+## Session 2026-12-14, 01:22 EST (start), Claude Code (Opus 5.5): Main Case, Section 1
+
+*Time source: Claude Code transcript timestamp of the student's prompt (06:22:39 UTC), converted to EST.*
+
+- **Where we left off**: Additional Sources revised (485751e); three opening options presented.
+- **Student decisions** (D37):
+  - Additional Sources approved for progression to the Main Case, subject to final verification.
+  - **Opening A** chosen: the January 12, 2026 announcement. Openings B and C are to be used later in the narrative: the October results for business position, and Ricks's November remarks for scientific uncertainty.
+  - Approved structure: eight sections, about 2,550 words.
+  - No invented scene, setting, conversation or thoughts.
+  - The link between TuneLab, the supercomputer and the lab is to be labelled as analytical interpretation.
+  - The student's message was pasted and ended mid-sentence ("Clearly label this relationship as analytical interpretation"); any later text was not received.
+- **Tools**: Claude Code (Bash, file tools, Python). No web access.
+- **Major actions**: wrote `case-study/Lilly_Main_Case.md` with a header, a precise integrity note and **Section 1 only** (265 words; target 250). The PDF's Main Case prompt requires section-by-section drafting with a pause after each section, so drafting stopped there.
+- **Verification** (same session):
+  - Six quoted spans traced to the A5, A3 and A11 source files.
+  - The release was searched for any statement on cost split, IP ownership or success measures: none found, which supports "left … unanswered".
+  - Interval counts checked: October 9, 2024 to January 12, 2026 is fifteen months; November 19 to January 12 is about eight weeks.
+- **Corrections before commit** (not logged as AI errors; caught in drafting):
+  - "physicians" was a loose paraphrase of the source's "medicine"; changed to the source's wording.
+  - An ellipsis was placed where nothing was omitted; the exact wording was restored.
+- **Next step**: student feedback on Section 1, then Section 2.
+- **Verifier**: author and verifier were the same session.
