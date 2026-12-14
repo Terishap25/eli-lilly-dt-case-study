@@ -55,38 +55,38 @@
 | R20 | Use Perplexity for research queries and source discovery | Prerequisites, p. 3; §2.2, p. 6 | Required on all paths | `ai-usage-log.md`; `research/perplexity-annotated-bibliography.pdf` | DONE | Perplexity bibliography (2026-12-14). Now at its usage limit (D25) | — | No |
 | R21 | Session log content (Cowork prompt): current date **and time**; a one-sentence summary of where the last session left off; plan; major actions, prompts, helpful output, corrections; closing entry | §2.2, p. 7 | Required for Cowork; adopted here as the standard | `ai-usage-log.md` | PARTIAL → corrected | Times added from transcript timestamps for every Claude Code session (2026-12-14). The pre-repository ChatGPT work is marked "Exact session time not recorded". **Past entries lack a one-line "where we left off" summary**: not reconstructed | All future entries follow R22 | No |
 | R22 | Future session entries: date, time, timezone, objectives, tools, prompts, major actions, useful outputs, corrections, verification activities, next steps | Student instruction implementing §2.2, p. 7 | Required (student standard) | `ai-usage-log.md` | ONGOING | First applied in the 2026-12-14 00:49 EST entry | — | No |
-| R23 | Write in order: Additional Sources → Main Case → Technical Supplement | §2.3, p. 7 | Required | `case-study/` | IN PROGRESS | Additional Sources approved conditionally (D35) and revised; Main Case opening options presented, not drafted | Student approves the revised document and a Main Case opening | **Yes** (R13) |
+| R23 | Write in order: Additional Sources → Main Case → Technical Supplement | §2.3, p. 7 | Required | `case-study/` | DONE (Additional Sources → Main Case → Supplement) | Additional Sources approved conditionally (D35) and revised; Main Case opening options presented, not drafted | Student approves the revised document and a Main Case opening | **Yes** (R13) |
 | R24 | If a gap appears while writing, pause, find the source, add it to `sources/`, continue | §2.3, p. 7 | Required | Workflow | ONGOING | Gaps found while drafting were recorded, not searched (Perplexity at its limit; D25): VD19–VD21 | — | No |
-| R25 | **Main Case:** offer 2–3 opening-scene options first; write section by section, pausing for feedback | §2.3 prompt, p. 7 | Required (prompt given) | `case-study/` | IN PROGRESS | Section 1 approved with revisions; Section 2 drafted; paused for review | Continue section by section | **Yes** |
-| R26 | Main Case: named protagonist with background | §2.3.1(1), p. 7 | Required | Main Case | DRAFTED (complete) | Ricks named in §1; background in §3 (28 years at Lilly, Lilly Bio-Medicines, CEO since 2017; A12). Title verified (C02); background partly verified (C03) | Education unverified: use only verified background | No |
-| R27 | Main Case: compelling opening at a decision or tension | §2.3.1(2), p. 7 | Required | Main Case | DRAFTED (complete) | Opens on the 2026-01-12 announcement and the unanswered questions | — | **Yes** (R25) |
-| R28 | Main Case: concrete numbers, dates, investment figures, measurable outcomes | §2.3.1(3), p. 7 | Required | Main Case | DRAFTED (complete) | FY2024 and Q3 2025 figures, product revenue, guidance; all traced to A12/Q3; calculations labelled | Outcomes of Lilly's AI programme are not independently measured: present as unresolved | No |
-| R29 | Main Case: genuine strategic tensions | §2.3.1(4), p. 7 | Required | Main Case | DRAFTED (complete: §§1, 3–7) | C13; `research/evidence-boundaries.md` | — | No |
-| R30 | Main Case: multiple perspectives: protagonist, leadership rationale, **industry analyst** | §2.3.1(5), p. 7 | Required | Main Case | DRAFTED (complete) | Protagonist voice (§1); industry analyst (Deloitte, §2, labelled industry-level); leadership rationale (§3: Rau, Fuchs, Skovronsky; Fuchs paraphrased from an edited transcript). §4: partners and vendors (NVIDIA, Rhino) as named, interested parties | — | No |
-| R31 | Main Case: open ending | §2.3.1(6), p. 7 | Required | Main Case | DRAFTED (§7) | — | — | No |
-| R32 | Main Case: 4–6 discussion questions that generate debate | §2.3.1(7), p. 7 | Required | Main Case | DRAFTED (§8: five questions) | — | — | No |
-| R33 | Supplement: industry economics, **market size**, key trends | §2.3.2(1), p. 8 | Required | Technical Supplement | DRAFTED (§1: R&D economics, IQVIA market forecast; no sufficiently reliable AI-discovery market-size estimate identified in the sources reviewed) | `research/market-and-analyst-evidence.md`; `research/rd-cost-comparison.md`. No credible AI-discovery market-size estimate exists: state this | — | No |
-| R34 | Supplement: competitive landscape | §2.3.2(2), p. 8 | Required | Technical Supplement | DRAFTED (§6; F13 added; evidence still thin) | F10, F11 (Sanofi); B1 (NVIDIA's other partners). Other competitors absent | Use competitors' company releases as labelled COMPANY claims if needed | No |
-| R35 | Supplement: technology concepts or frameworks | §2.3.2(3), p. 8 | Required | Technical Supplement | DRAFTED (§§3–5, 7) | F02–F05, A13, A23 | — | No |
-| R36 | Supplement: glossary | §2.3.2(4), p. 8 | Required | Technical Supplement | DRAFTED (§8, 12 terms) | — | — | No |
+| R25 | **Main Case:** offer 2–3 opening-scene options first; write section by section, pausing for feedback | §2.3 prompt, p. 7 | Required (prompt given) | `case-study/` | DONE | Section 1 approved with revisions; Section 2 drafted; paused for review | Continue section by section | **Yes** |
+| R26 | Main Case: named protagonist with background | §2.3.1(1), p. 7 | Required | Main Case | DONE (verified, AI) | Ricks named in §1; background in §3 (28 years at Lilly, Lilly Bio-Medicines, CEO since 2017; A12). Title verified (C02); background partly verified (C03) | Education unverified: use only verified background | No |
+| R27 | Main Case: compelling opening at a decision or tension | §2.3.1(2), p. 7 | Required | Main Case | DONE | Opens on the 2026-01-12 announcement and the unanswered questions | — | **Yes** (R25) |
+| R28 | Main Case: concrete numbers, dates, investment figures, measurable outcomes | §2.3.1(3), p. 7 | Required | Main Case | DONE (verified, AI) | FY2024 and Q3 2025 figures, product revenue, guidance; all traced to A12/Q3; calculations labelled | Outcomes of Lilly's AI programme are not independently measured: present as unresolved | No |
+| R29 | Main Case: genuine strategic tensions | §2.3.1(4), p. 7 | Required | Main Case | DONE | C13; `research/evidence-boundaries.md` | — | No |
+| R30 | Main Case: multiple perspectives: protagonist, leadership rationale, **industry analyst** | §2.3.1(5), p. 7 | Required | Main Case | DONE | Protagonist voice (§1); industry analyst (Deloitte, §2, labelled industry-level); leadership rationale (§3: Rau, Fuchs, Skovronsky; Fuchs paraphrased from an edited transcript). §4: partners and vendors (NVIDIA, Rhino) as named, interested parties | — | No |
+| R31 | Main Case: open ending | §2.3.1(6), p. 7 | Required | Main Case | DONE | — | — | No |
+| R32 | Main Case: 4–6 discussion questions that generate debate | §2.3.1(7), p. 7 | Required | Main Case | DONE | — | — | No |
+| R33 | Supplement: industry economics, **market size**, key trends | §2.3.2(1), p. 8 | Required | Technical Supplement | DONE | `research/market-and-analyst-evidence.md`; `research/rd-cost-comparison.md`. No credible AI-discovery market-size estimate exists: state this | — | No |
+| R34 | Supplement: competitive landscape | §2.3.2(2), p. 8 | Required | Technical Supplement | DONE (scope accepted by student) | F10, F11 (Sanofi); B1 (NVIDIA's other partners). Other competitors absent | Use competitors' company releases as labelled COMPANY claims if needed | No |
+| R35 | Supplement: technology concepts or frameworks | §2.3.2(3), p. 8 | Required | Technical Supplement | DONE | F02–F05, A13, A23 | — | No |
+| R36 | Supplement: glossary | §2.3.2(4), p. 8 | Required | Technical Supplement | DONE | — | — | No |
 | R37 | Additional Sources: all sources used, with URLs, dates and brief descriptions | §2.3.3(1), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DONE (revision; student to confirm) | §8: 32 sources; titles, dates, authors and URLs re-checked against the source files (E28 fixed) | — | No |
 | R38 | Additional Sources: key quotes by theme, with speaker attribution | §2.3.3(2), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DONE (revision; student to confirm) | §4: themes; 48 quoted spans traced by script; interview quotations name their transcript; A25 paraphrased | Audio not checked (VD19) | No |
 | R39 | Additional Sources: data-points table with source references | §2.3.3(3), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DONE (revision; student to confirm) | §5: five tables, each row with source ID, claim type and independence | — | No |
 | R40 | Additional Sources: timeline of significant events | §2.3.3(4), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DONE (revision; student to confirm) | §3: 21 dated events, 2023 to 2026-01-12 | — | No |
 | R41 | Teaching Note | §2.3.4, p. 8 | **Optional, ungraded** | — | NOT STARTED (not planned) | — | Only if the student approves | **Yes** |
-| R42 | Verify: check every factual claim against sources; trace or remove | §2.4(1), p. 8 | Required | `/verify-all` report | NOT STARTED | Pre-drafting matrix (23 claims) | After drafting | No |
-| R43 | Verify: look for fabricated details | §2.4(2), p. 8 | Required | Verification report | ONGOING | Error log E01–E30. Student + ChatGPT document-level review recorded (`research/document-review-2026-12-14.md`); not source-level verification | Independent `/verify-all` after drafting | No |
-| R44 | Verify: narrative matches reality (no reshaping into a neater story) | §2.4(3), p. 8 | Required | Verification report | NOT STARTED | — | After drafting | No |
-| R45 | Verify: document errors found, corrections and how key claims were verified | §2.4(4), p. 8 | Required | `research/ai-error-log.md`; `ai-usage-log.md` | ONGOING | 30 errors logged; review items classified as factual, interpretive or writing | — | No |
+| R42 | Verify: check every factual claim against sources; trace or remove | §2.4(1), p. 8 | Required | `/verify-all` report | DONE (independent AI verification, 3 passes; not human) | Pre-drafting matrix (23 claims) | After drafting | No |
+| R43 | Verify: look for fabricated details | §2.4(2), p. 8 | Required | Verification report | DONE (AI) | Error log E01–E30. Student + ChatGPT document-level review recorded (`research/document-review-2026-12-14.md`); not source-level verification | Independent `/verify-all` after drafting | No |
+| R44 | Verify: narrative matches reality (no reshaping into a neater story) | §2.4(3), p. 8 | Required | Verification report | DONE (AI) | — | After drafting | No |
+| R45 | Verify: document errors found, corrections and how key claims were verified | §2.4(4), p. 8 | Required | `research/ai-error-log.md`; `ai-usage-log.md` | DONE (error log E01–E37; verification reports) | 30 errors logged; review items classified as factual, interpretive or writing | — | No |
 | R46 | Complete VERIFICATION_PLEDGE.md (required self-assessment) | §2.4(5), p. 8; §3, p. 10; §3.1(3) | Required | `VERIFICATION_PLEDGE.md` | **STUDENT** | Not started | Claude prepares the evidence; **the student completes and signs it. Claude never signs** | **Yes** |
-| R47 | Claude Code users: run `/verify-all` | §2.4, p. 9 | Required | Verification report | NOT STARTED | — | After drafting. Disclose same-session verification | No |
+| R47 | Claude Code users: run `/verify-all` | §2.4, p. 9 | Required | Verification report | DONE (/verify-all workflow by independent AI session) | — | After drafting. Disclose same-session verification | No |
 | R48 | Commit and push after each major stage; multiple commits showing iterative progress | §2.5, p. 9; §3.2.6 | Required | Git history | ONGOING | 10 commits pushed before this milestone (`git rev-list --count HEAD`); this milestone adds one | Continue | No |
-| R49 | Export PDFs with the AI methodology disclaimer; save in `exports/`; **name files as shown on the Canvas page** | §2.6, p. 9 | Required | `exports/` | NOT STARTED | — | **Student supplies the Canvas file names** | **Yes** (names) |
-| R50 | Two-page report (max) with header: name, date, company, DT initiative title, public repository link | §2.7, p. 9; §3.2.5 | Required | Two-page report PDF (Canvas) | NOT STARTED | — | Drafted from the logs; **the student's personal learning is the student's to write or confirm** | **Yes** |
-| R51 | Report §1 Case Study Quality: protagonist, initiative, tensions | §2.7(1), p. 9 | Required | Two-page report | NOT STARTED | — | — | **Yes** |
-| R52 | Report §2 Quality Verification: what was checked, AI errors caught, how accuracy was established | §2.7(2), p. 9 | Required | Two-page report | NOT STARTED (material ready) | `research/ai-error-log.md` | — | **Yes** |
-| R53 | Report §3 Reflection & Learning: specific lessons on AI and on the DT initiative | §2.7(3), p. 9 | Required | Two-page report | NOT STARTED | — | **Student's own reflection** | **Yes** |
-| R54 | Report §4 AI Tool Usage & Process: tools, prompts that worked, what to do differently | §2.7(4), p. 9 | Required | Two-page report | NOT STARTED (material ready) | `ai-usage-log.md` | — | **Yes** |
+| R49 | Export PDFs with the AI methodology disclaimer; save in `exports/`; **name files as shown on the Canvas page** | §2.6, p. 9 | Required | `exports/` | DONE with provisional file names: student to rename per Canvas | — | **Student supplies the Canvas file names** | **Yes** (names) |
+| R50 | Two-page report (max) with header: name, date, company, DT initiative title, public repository link | §2.7, p. 9; §3.2.5 | Required | Two-page report PDF (Canvas) | DRAFTED (`research/two-page-report.md`); student sections, date and final PDF pending | — | Drafted from the logs; **the student's personal learning is the student's to write or confirm** | **Yes** |
+| R51 | Report §1 Case Study Quality: protagonist, initiative, tensions | §2.7(1), p. 9 | Required | Two-page report | DRAFTED | — | — | **Yes** |
+| R52 | Report §2 Quality Verification: what was checked, AI errors caught, how accuracy was established | §2.7(2), p. 9 | Required | Two-page report | DRAFTED (student to add own checks) | `research/ai-error-log.md` | — | **Yes** |
+| R53 | Report §3 Reflection & Learning: specific lessons on AI and on the DT initiative | §2.7(3), p. 9 | Required | Two-page report | STUDENT | — | **Student's own reflection** | **Yes** |
+| R54 | Report §4 AI Tool Usage & Process: tools, prompts that worked, what to do differently | §2.7(4), p. 9 | Required | Two-page report | DRAFTED (student to add "what I would do differently") | `ai-usage-log.md` | — | **Yes** |
 
 ## C. Submission and self-assessment (PDF pp. 10–11)
 
@@ -95,33 +95,33 @@
 | R55 | Commit and push final work, including the completed Verification Pledge | §3, p. 10 | Required | Git | NOT STARTED | — | At the end | No |
 | R56 | Make the repository public (Settings → Danger Zone → Change visibility) | §3, p. 10 | Required | GitHub | **STUDENT** | — | Only after the pre-publication audit (R61) and the student's authorization | **Yes** |
 | R57 | Check the link in a private or incognito window | §3, p. 10 | Required | Browser | **STUDENT** | — | After R56 | **Yes** |
-| R58 | Count documents: three required case documents | §3, p. 10 | Required | `case-study/`, `exports/` | NOT STARTED | — | — | No |
+| R58 | Count documents: three required case documents | §3, p. 10 | Required | `case-study/`, `exports/` | DONE (three documents) | — | — | No |
 | R59 | Submit deliverables per Canvas instructions: (1) two-page report PDF; (2) case PDF(s); (3) Pledge in the repo; (4) public repo with Main Case, Supplement, Additional Sources, AI usage log, README.md | §3, §3.1, p. 10 | Required | Canvas; GitHub | **STUDENT** | — | **Student confirms Canvas file names and steps** | **Yes** |
-| R60 | README.md present in the public repository | §3.1(4), p. 10 | Required | `README.md` | PARTIAL | The kit README is present; no case overview yet | Update with overview, document links, method and navigation before publication | No |
-| R61 | (Student instruction, supporting R56) Audit tracked files and git history for credentials, personal information and copyrighted full texts before publication | Student instruction (Phase 7) | Required by the student | Git history | NOT STARTED | `.gitignore` excludes `sources/_restricted/` and `assignment/*.pdf` | Run before R56 | No |
+| R60 | README.md present in the public repository | §3.1(4), p. 10 | Required | `README.md` | DONE (case overview added) | The kit README is present; no case overview yet | Update with overview, document links, method and navigation before publication | No |
+| R61 | (Student instruction, supporting R56) Audit tracked files and git history for credentials, personal information and copyrighted full texts before publication | Student instruction (Phase 7) | Required by the student | Git history | DONE (see D45): one item for the student, commit-author email in history | `.gitignore` excludes `sources/_restricted/` and `assignment/*.pdf` | Run before R56 | No |
 | R62 | §3.2.1: read READING_A_CASE.md before drafting | p. 10 | Checklist | — | DONE | See R13 | — | **Yes** |
-| R63 | §3.2.2: named protagonist with real background and credentials | p. 11 | Checklist | Main Case | DRAFTED (see R26) | See R26 | — | No |
-| R64 | §3.2.2: compelling opening | p. 11 | Checklist | Main Case | DRAFTED (see R27) | See R27 | — | No |
+| R63 | §3.2.2: named protagonist with real background and credentials | p. 11 | Checklist | Main Case | DONE | See R26 | — | No |
+| R64 | §3.2.2: compelling opening | p. 11 | Checklist | Main Case | DONE | See R27 | — | No |
 | R65 | §3.2.2: **at least 6 substantive, credible sources cited** | p. 11 | Checklist | All documents | DONE (Additional Sources) | 32 sources cited in the Additional Sources draft | Cite at least 6 in the Main Case too | No |
-| R66 | §3.2.2: specific numbers, dates and investment figures, **all verified** | p. 11 | Checklist | Main Case | DRAFTED; independent verification pending (VD28) | Matrix VERIFIED rows | Use only verified figures | No |
-| R67 | §3.2.2: genuine strategic tensions | p. 11 | Checklist | Main Case | DRAFTED (see R29) | — | — | No |
-| R68 | §3.2.2: discussion questions that invite debate | p. 11 | Checklist | Main Case | DRAFTED (see R32) | — | — | No |
-| R69 | §3.2.2: the Supplement provides useful context | p. 11 | Checklist | Supplement | DRAFTED | — | — | No |
+| R66 | §3.2.2: specific numbers, dates and investment figures, **all verified** | p. 11 | Checklist | Main Case | DONE (AI-verified) | Matrix VERIFIED rows | Use only verified figures | No |
+| R67 | §3.2.2: genuine strategic tensions | p. 11 | Checklist | Main Case | DONE | — | — | No |
+| R68 | §3.2.2: discussion questions that invite debate | p. 11 | Checklist | Main Case | DONE | — | — | No |
+| R69 | §3.2.2: the Supplement provides useful context | p. 11 | Checklist | Supplement | DONE | — | — | No |
 | R70 | §3.2.2: (optional) Teaching Note elements | p. 11 | Optional | — | Not planned | — | — | **Yes** |
-| R71 | §3.2.3: every key factual claim traced to a named source | p. 11 | Checklist | Verification | NOT STARTED | — | `/verify-all` | No |
-| R72 | §3.2.3: checked for fabricated quotes, names or statistics | p. 11 | Checklist | Verification | NOT STARTED | — | `/verify-quotes` within `/verify-all` | No |
-| R73 | §3.2.3: AI narrative compared against what sources actually say | p. 11 | Checklist | Verification | NOT STARTED | — | — | No |
+| R71 | §3.2.3: every key factual claim traced to a named source | p. 11 | Checklist | Verification | DONE (AI) | — | `/verify-all` | No |
+| R72 | §3.2.3: checked for fabricated quotes, names or statistics | p. 11 | Checklist | Verification | DONE (AI) | — | `/verify-quotes` within `/verify-all` | No |
+| R73 | §3.2.3: AI narrative compared against what sources actually say | p. 11 | Checklist | Verification | DONE (AI) | — | — | No |
 | R74 | §3.2.3: corrections documented in the AI usage log | p. 11 | Checklist | `ai-usage-log.md` | ONGOING | Errors tables per session | — | No |
 | R75 | §3.2.3: VERIFICATION_PLEDGE.md completed and committed | p. 11 | Checklist | Pledge | **STUDENT** | — | See R46 | **Yes** |
 | R76 | §3.2.4: specific examples of AI strengths and limitations | p. 11 | Checklist | Two-page report | Material ready | `research/ai-error-log.md` | — | **Yes** |
 | R77 | §3.2.4: concrete errors found and corrected | p. 11 | Checklist | Two-page report | Material ready | E01–E17 | — | **Yes** |
-| R78 | §3.2.4: strategic insights about the DT initiative | p. 11 | Checklist | Two-page report | NOT STARTED | — | — | **Yes** |
-| R79 | §3.2.4: connections to ITEC-617 themes | p. 11 | Checklist | Two-page report | NOT STARTED | — | **Student names the course themes** (Claude does not have the syllabus) | **Yes** |
-| R80 | §3.2.4: honest assessment of what you would do differently | p. 11 | Checklist | Two-page report | NOT STARTED | — | — | **Yes** |
-| R81 | §3.2.5: report header complete; all rubric sections with examples; fits two pages | p. 11 | Checklist | Two-page report | NOT STARTED | — | — | **Yes** |
+| R78 | §3.2.4: strategic insights about the DT initiative | p. 11 | Checklist | Two-page report | STUDENT (report §3) | — | — | **Yes** |
+| R79 | §3.2.4: connections to ITEC-617 themes | p. 11 | Checklist | Two-page report | STUDENT (report §3) | — | **Student names the course themes** (Claude does not have the syllabus) | **Yes** |
+| R80 | §3.2.4: honest assessment of what you would do differently | p. 11 | Checklist | Two-page report | STUDENT (report §3/§4) | — | — | **Yes** |
+| R81 | §3.2.5: report header complete; all rubric sections with examples; fits two pages | p. 11 | Checklist | Two-page report | DRAFTED; student to complete and fit to two pages | — | — | **Yes** |
 | R82 | §3.2.6: AI usage log maintained throughout | p. 11 | Checklist | `ai-usage-log.md` | ONGOING | — | — | No |
 | R83 | §3.2.6: multiple commits showing iterative progress | p. 11 | Checklist | Git | ONGOING | See R48 | — | No |
-| R84 | §3.2.6: all required case documents complete | p. 11 | Checklist | `case-study/` | NOT STARTED | — | — | No |
+| R84 | §3.2.6: all required case documents complete | p. 11 | Checklist | `case-study/` | DONE (three documents) | — | — | No |
 
 **Recommended, not graded (PDF §4, p. 12):**
 - Start each session with the log prompt (adopted, R22).

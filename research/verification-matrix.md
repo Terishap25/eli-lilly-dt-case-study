@@ -12,7 +12,7 @@ A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
 **Last updated**: 2026-12-14 (source-level verification; C23 added after follow-up)
-**Summary** (computed): 46 claims · PARTIAL 6 · SUPPORTED 7 · VERIFIED 33
+**Summary** (computed): 46 claims · PARTIAL 7 · SUPPORTED 6 · VERIFIED 33
 
 ---
 
@@ -80,7 +80,7 @@ MECHANISM claims, record which of these was verified.
 | C14 | Enough public information (6+ substantive sources) | ELIGIBILITY | BRIEF | VERIFIED | 14 sources retrieved and checked across all four assignment categories | Claude Code 2026-12-14 | Quantity is met; independence is weaker (source-assessment.md) |
 | C15 | TuneLab's "over $1 billion" is the estimated historical cost of the data, not spending on the platform | QUANT | SOURCE | VERIFIED | A1: "proprietary data obtained at a cost of over $1 billion" | Claude Code 2026-12-14 | Lilly's own estimate, not independently checked. **Never add it to the lab's $1B ceiling** |
 | C16 | Lilly FY2024: revenue $45,042.7M; R&D $10,990.6M; net income $10,590.0M | QUANT | SOURCE | VERIFIED | A12 via SEC XBRL (accn 0000059478-25-000067) + MD&A text for revenue | Claude Code 2026-12-14 | Acquired IPR&D ($3,280M per bibliography) and capex **UNVERIFIED** |
-| C17 | On 2026-01-12 the supercomputer was not yet confirmed operational | DATE | SOURCE | SUPPORTED (no contrary pre-decision evidence) | A3 "is building"; A10 (ASR) "should be done by the end of the year" | Claude Code 2026-12-14 | The Feb 2026 go-live is hindsight. The case should say "under construction / expected" |
+| C17 | On 2026-01-12 the supercomputer was not yet confirmed operational | DATE | SOURCE | PARTIAL (revised 2026-12-14) | A3 "is building"; A10 (ASR) "should be done by the end of the year" | Claude Code 2026-12-14 | The Feb 2026 go-live is hindsight. The case should say "under construction / expected" **2026-12-14 independent verification (F01/F02): B1 (Jan 12) says the lab "follows the buildout" of Lilly's supercomputer, an "existing footprint". Documents now cite B1 and say only that no source gives an in-service date.** |
 | C18 | AI-discovered molecules: Phase I 21/24 successful; Phase II 4/10 (as of Dec 2023) | QUANT | SOURCE | VERIFIED | A22 text | Claude Code 2026-12-14 | Authors call it "preliminary"; BCG authors (INTERESTED). Benchmarks per A22: Phase I 40% to 55–65%, Phase II 30–40%, from separate cited studies. The authors list three caveats (small sample; AI-native biotechs only; overlapping categories) |
 | C19 | FDA's Jan 2025 draft AI guidance does not cover AI used in drug discovery | EXISTENCE | SOURCE | VERIFIED | A13: "This guidance does not address the use of AI models (1) in drug discovery…" | Claude Code 2026-12-14 | Lilly sets its own validation bar for discovery AI. Scope only: this does not establish the absence of other validation obligations (E26) |
 | C20 | Federated learning across 10 pharma partners produced modest gains on an audited platform (MELLODDY) | MECHANISM | SOURCE | VERIFIED | A23 | Claude Code 2026-12-14 | Evidence of feasibility elsewhere. Says nothing about TuneLab's security. Independence: not Lilly-affiliated, but INTERESTED in the method (partner-company authors; two Owkin employees) |

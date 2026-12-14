@@ -14,7 +14,7 @@
 #
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
-last_updated: "2026-12-14"  # final editing pass
+last_updated: "2026-12-14"  # independent verification and correction round
 document_debt_count: 10   # VD19-VD20 (Additional Sources), VD23-VD28 (Main Case), VD29-VD30 (Supplement); VD02, VD21, VD22 resolved
 items:
   - id: VD01
@@ -40,10 +40,10 @@ items:
 
   - id: VD04
     claim: "The AI supercomputer was not yet operational on 2026-01-12"
-    refs: [C17, A3, A10]
-    status: flagged
+    refs: [C17, A3, A10, B1]
+    status: removed  # 2026-12-14: claim withdrawn (contradicted in part by B1)
     blocks: "Stating it as fact. Supported only by absence of contrary pre-decision evidence ('is building', A3; ASR 'end of the year', A10)"
-    resolution: "Pre-cutoff source on commissioning status; otherwise write 'Lilly described it as under construction'"
+    resolution: "Pre-cutoff source on commissioning status; otherwise write 'Lilly described it as under construction'. 2026-12-14 (independent verification F01/F02): B1, NVIDIA's same-day release already in the corpus, says the lab 'follows the buildout' of Lilly's DGX SuperPOD and AI factory, an 'existing footprint'; A5 calls it the most powerful in the industry. The claim 'not yet operational' is withdrawn; the documents now cite B1 and say no source gives an in-service date"
 
   - id: VD05
     claim: "TuneLab's data-protection security (no independent assessment exists in the corpus)"
@@ -148,8 +148,7 @@ items:
     refs: [case-study/Lilly_Additional_Sources.md]
     status: flagged
     blocks: "Treating the document as verified for submission"
-    resolution: "Independent verification pass (fresh session or another person) via /verify-all. Same-session checks after revision: 48 quoted spans and 135 numeric tokens traced by script. The student+ChatGPT document-level review (research/document-review-2026-12-14.md) read the draft, not the sources"
-
+    resolution: "Independent verification pass (fresh session or another person) via /verify-all. Same-session checks after revision: 48 quoted spans and 135 numeric tokens traced by script. The student+ChatGPT document-level review (research/document-review-2026-12-14.md) read the draft, not the sources. 2026-12-14: independent AI verification run (research/verification-report-2026-12-14.md); corrections in 602b919; re-verification of the correction round by a second independent AI session pending/recorded in research/reverification-report-2026-12-14.md. AI verification, not human verification. Close only on the author's judgment after re-verification"
   - id: VD20
     claim: "Jacobson's 90% vs. <65% safety and tolerability comparison (A24)"
     refs: [A24]
@@ -204,26 +203,22 @@ items:
     refs: [A5, A16, A2, C07, C25]
     status: flagged
     blocks: "Presenting absence of public evidence as evidence that controls or metrics do not exist"
-    resolution: "Scoped to public evidence in the text. Leakage research (F03, F04) concerns other systems, and the text says so. Lock-in is not asserted (F01 is a sector concern; F02 portability)"
-
+    resolution: "Scoped to public evidence in the text. Leakage research (F03, F04) concerns other systems, and the text says so. Lock-in is not asserted (F01 is a sector concern; F02 portability). 2026-12-14: Main Case header now states that statements of absence refer to the sources reviewed (verification F10)"
   - id: VD28
     claim: "Lilly_Main_Case.md as a whole: quotations, figures, attributions and framing"
     refs: [case-study/Lilly_Main_Case.md]
     status: flagged
     blocks: "Treating the Main Case as verified for submission"
-    resolution: "Independent verification pass (fresh session or another person), as for VD19. Same-session audit at completion: 33 quoted spans (32 matched by script; the BCG quotation matched by reading, PDF ligature); 23 citation IDs all present in the Additional Sources list; 57.4% and 24.4% each appear once and recompute. The §6 alternatives are classroom constructs, labelled as such"
-
+    resolution: "Independent verification pass (fresh session or another person), as for VD19. Same-session audit at completion: 33 quoted spans (32 matched by script; the BCG quotation matched by reading, PDF ligature); 23 citation IDs all present in the Additional Sources list; 57.4% and 24.4% each appear once and recompute. The §6 alternatives are classroom constructs, labelled as such. 2026-12-14: as VD19 (same reports)"
   - id: VD29
     claim: "Technical Supplement passages marked '(general background)': drug development stages (§2), machine learning, generative and foundation models (§3), discovery still subject to preclinical and clinical requirements (§7), and glossary definitions without a citation"
     refs: [case-study/Lilly_Technical_Supplement.md]
     status: flagged  # largely resolved 2026-12-14
     blocks: "Presenting them as sourced"
-    resolution: "Written from general knowledge and marked in the text. Can be closed by citing an introductory FDA or textbook source, or accepted as background by the student. FINAL EDITING PASS (2026-12-14): lifecycle stages, phase purposes and sizes, IND and NDA requirements now cite FDA (F14); ML definition cites the FDA draft guidance (A13); foundation model and fine-tuning cite F01; GPU cites F13; capitalized cost cites F08/F09. Remaining items still marked (general background): generative models (§3), and glossary entries for agentic AI, dry/wet lab, incretin and target. Student to accept or source"
-
+    resolution: "Written from general knowledge and marked in the text. Can be closed by citing an introductory FDA or textbook source, or accepted as background by the student. FINAL EDITING PASS (2026-12-14): lifecycle stages, phase purposes and sizes, IND and NDA requirements now cite FDA (F14); ML definition cites the FDA draft guidance (A13); foundation model and fine-tuning cite F01; GPU cites F13; capitalized cost cites F08/F09. Remaining items still marked (general background): generative models (§3), and glossary entries for agentic AI, dry/wet lab, incretin and target. Student to accept or source. 2026-12-14: remaining uncited background statements now marked (verification F09); BLA marked background (F08)"
   - id: VD30
     claim: "Lilly_Technical_Supplement.md as a whole: quotations, figures, attributions"
     refs: [case-study/Lilly_Technical_Supplement.md]
     status: flagged
     blocks: "Treating the Supplement as verified for submission"
-    resolution: "Independent verification pass, as for VD19 and VD28. Same-session check: 9 quoted spans traced (IQVIA figure on deck page 4); 24 citation IDs present in the Additional Sources list"
-
+    resolution: "Independent verification pass, as for VD19 and VD28. Same-session check: 9 quoted spans traced (IQVIA figure on deck page 4); 24 citation IDs present in the Additional Sources list. 2026-12-14: as VD19 (same reports)"

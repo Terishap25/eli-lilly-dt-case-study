@@ -23,7 +23,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Final editing pass complete (D44). All three documents drafted and edited. **Next: independent verification in a fresh session** (`research/independent-verification-brief.md`), after the student's approval. No Teaching Note.
+**Phase**: Submission preparation (D45). Documents final-edited and AI-verified in three independent passes (not human). PDFs in `exports/` (provisional names). Remaining: student-only actions (report sections, Pledge, Canvas names, publication) and the Additional Sources word-count decision.
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
 - [~] Additional Sources: 4,853 word tokens (limit 3,000–5,000); F12–F14 added to the source list. Independent verification pending (VD19)

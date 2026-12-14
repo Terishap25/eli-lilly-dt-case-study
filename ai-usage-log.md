@@ -802,3 +802,63 @@ Ten research requirements:
   - Independent verification in a fresh session per the brief.
   - Disclaimers, exports and report afterwards.
 - **Verifier**: author and verifier were the same session. This pass is not independent verification.
+
+## Session 2026-12-14, 09:53 EST (start), Claude Code (Opus 5.5): independent verification and submission preparation
+
+*Time source: Claude Code transcript timestamp of the student's prompt (14:53:20 UTC), converted to EST.*
+
+- **Objectives**:
+  - Phase 2: independent verification, with corrections.
+  - Phase 3: report draft, README, disclaimers, PDF exports, pre-publication audit, assignment review.
+  - Phase 1 had already been completed in commit 7343535.
+- **Tools**:
+  - Claude Code (Bash, file tools, Python, Swift).
+  - Three independent general-purpose AI subagents with no drafting context, run as verifiers.
+- **Key prompts**:
+  - The student's pasted instructions ("All three substantive deliverables are approved for finalization…").
+  - The verifier prompt in `research/independent-verification-brief.md` §5.
+- **Major actions**:
+  - **Verification pass 1** (`research/verification-report-2026-12-14.md`):
+    - Examined 125 quotes, 243 citations, 38 figures and 39 URLs (6 returned 403).
+    - Found 17 problems, 4 of them material.
+    - Each material finding was checked by Claude against the sources before fixing.
+    - Corrections committed as 602b919.
+  - **Pass 2** (`research/reverification-report-2026-12-14.md`):
+    - 13 fixed, 4 partly fixed.
+    - 7 new findings introduced by the fixes, 1 of them material: a methodology note contradicting the new disclaimer.
+    - Fixed in 01b0719.
+  - **Pass 3** (`research/reverification-2-report-2026-12-14.md`):
+    - 10 of 11 fixed; F17 (word-count method) left to the author.
+    - 1 minor new item: reports not yet committed. Closed by committing them.
+  - **Errors logged**: E32–E37, from pass 1.
+  - **Records updated**:
+    - VD04 removed (claim withdrawn).
+    - VD19, VD27–VD30 annotated.
+    - C17 revised.
+  - **Disclaimers**: the "DRAFT" headers were replaced with classroom disclaimers stating AI verification, not human review.
+  - **README**: case overview and navigation added above the kit README.
+  - **Two-page report**: drafted in `research/two-page-report.md`, with sections 3 and 4 (part) left for the student.
+  - **PDF exports**: rendered with a scratchpad converter (Python markdown-to-HTML, Swift HTML-to-PDF) into `exports/`, under provisional names.
+  - **Pre-publication audit**:
+    - No secrets, `_restricted` files or the assignment PDF in tracked files or anywhere in history.
+    - Tracked full texts are press releases, US government works or openly licensed papers.
+    - The only email addresses in sources are published author and press contacts.
+    - Commit metadata carries the student's university email: a student decision.
+- **Corrections**:
+  - A report-draft list put a pass-2 finding among the pass-1 material findings; corrected.
+  - A converter edit accidentally deleted the paragraph handler; restored and tested.
+- **Verification activities**:
+  - Three independent AI passes, as above.
+  - Same-session quote trace after each round.
+  - Word counts three ways (markdown tokens, raw `wc -w`, PDF text).
+- **Word-count finding**:
+  - Additional Sources is 4,952 tokens in markdown (URLs counted as one word each), but about 5,200–5,400 words in PDF text extraction. The extra comes from wrapped URLs and table cells breaking words, and it varies with the layout.
+  - Main Case (PDF 2,959) and Supplement (1,463) are within their limits on every count.
+- **Next steps (student)**:
+  - Decide whether to trim Additional Sources.
+  - Supply the Canvas file names.
+  - Write report sections, add the date, and export the report PDF.
+  - Complete VERIFICATION_PLEDGE.md.
+  - Decide on the commit email.
+  - Authorize publication and test the link in an incognito window.
+- **Verifier**: three independent AI sessions (not human). Author and corrector: this session.

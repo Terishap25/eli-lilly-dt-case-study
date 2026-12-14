@@ -17,7 +17,7 @@ Three classroom alternatives (partnership acceleration, proprietary capability, 
 ### 2. Quality Verification
 
 - **What I checked.** Every quotation was traced by script to a saved source file, and the matches were re-read where text extraction failed. Every financial figure was matched to Lilly's 10-K or Q3 release, and my two calculations were recomputed. Every source carries an independence label: company, interested or independent.
-- **Errors I caught.** I kept an error log of 31 AI errors (`research/ai-error-log.md`). Examples:
+- **Errors I caught.** I kept an error log of 37 AI errors (`research/ai-error-log.md`). Examples:
   - Perplexity attributed a podcast co-host's line to Ricks (E02).
   - Perplexity changed words inside quotation marks (E03).
   - Perplexity labelled a paper by an AI-firm shareholder "independent" (E06, E12).
@@ -27,7 +27,11 @@ Three classroom alternatives (partnership acceleration, proprietary capability, 
   - Claude misdescribed Lilly's income statement (E31).
   - The first quote-checking script reported 79 of 85 quotes unmatched because it was broken, not because the quotes were wrong (E24).
 - **Evidence I could not obtain.** Lilly's own copy of the January 12 release could not be downloaded, so Ricks's statement is paraphrased.
-- **Independent check.** After drafting, a separate AI session with no drafting context verified all three documents against the sources ([VERIFICATION RESULT SUMMARY]). This was AI verification, not human verification. [Student: add how you satisfied yourself, e.g. which claims you checked personally.]
+- **Independent check.** After drafting, a separate AI session with no drafting context verified all three documents against the sources. It examined 125 quotations, 243 citations and 38 figures, and found 17 problems, 4 of them material:
+  - Two findings, in the Main Case and in Additional Sources: both said the supercomputer had not been reported as operational, but NVIDIA's same-day release, already among my sources, described its "buildout" as done.
+  - Ricks's remark that no machine-discovered drug had reached the clinic had been stretched beyond the narrow context he spoke in.
+  - Additional Sources put three phrases from an edited transcript in quotation marks, breaking its own rule.
+- **Checking the fixes.** A second independent pass found that the fixes themselves introduced 7 new problems, including that methodology note. A third pass confirmed the second round: 10 of 11 items were fixed, the remaining one (word-count method) was left to my judgment, and no new defects were found. All of this was AI verification, not human verification. [Student: add how you satisfied yourself, e.g. which claims you checked personally against the sources.]
 
 ### 3. Reflection & Learning
 
