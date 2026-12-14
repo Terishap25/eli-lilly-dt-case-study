@@ -1,4 +1,4 @@
-**Terisha Poudel** · [Date of submission] · **Eli Lilly and Company**\
+**Terisha Poudel** · December 14, 2026 · **Eli Lilly and Company**\
 **DT initiative:** The Algorithm and the Molecule: Eli Lilly's Strategic Bet on Artificial Intelligence\
 **Repository:** https://github.com/Terishap25/eli-lilly-dt-case-study
 
@@ -21,15 +21,17 @@ Three classroom alternatives (partnership acceleration, proprietary capability, 
 
 ### 3. Reflection & Learning
 
-This project changed my understanding of AI from a productivity tool to a system that requires intentional oversight, governance and accountability. Although agentic AI accelerated research, drafting and documentation, its ability to produce confident responses did not guarantee accuracy. One of the most significant lessons was that correcting AI-generated errors could introduce new ones, reinforcing the importance of iterative validation.
+This project changed my understanding of AI from a productivity tool to a system that requires intentional oversight, governance and accountability. Although agentic AI accelerated research, drafting and documentation, its ability to produce confident responses did not guarantee accuracy. One of the most significant lessons was that correcting AI-generated errors could introduce new ones, reinforcing the importance of iterative validation and human oversight.
 
 This experience also connected closely to my professional work in healthcare data and analytics, where data quality, provenance and trust are essential. I recognized similarities between governing AI-generated research and managing enterprise data products.
 
-Through studying Lilly, I learned that digital transformation extends beyond technology adoption. Its success depends on organizational alignment, leadership, proprietary capabilities, scientific validation and the ability to translate technological investments into measurable business value. Ultimately, AI can accelerate decision-making, but human judgment remains essential to determining whether those decisions are trustworthy.
+The project reinforced several ITEC-617 themes, particularly digital transformation, organizational change, technology-enabled competitive advantage and business value creation. Lilly's partnership with NVIDIA illustrates the strategic trade-offs between developing internal capabilities and leveraging external technology ecosystems. Its investments also demonstrate that technology adoption alone does not guarantee business value.
+
+Through studying Lilly, I learned that successful digital transformation depends on leadership, organizational alignment, proprietary capabilities, scientific validation and measurable outcomes. Ultimately, AI can accelerate decision-making, but human judgment remains essential to determining whether those decisions are trustworthy.
 
 ### 4. AI Tool Usage & Process
 
 - **Tools and roles.** Perplexity: initial source discovery. Its labels were not treated as verification. Claude Code (Opus 5.5) in VS Code with the Starter Kit v4.5.0: source registration, assessment, drafting, record-keeping and scripted checks. ChatGPT: a document-level review. GitHub: version control, with commits at each milestone.
 - **What worked.** Writing the Main Case section by section, with my review after each section. A verification matrix and a verification-debt list that keep "sourced", "unsourced" and "interpretation" separate. Scripted quote and word counts instead of the AI's own counts. Explicit rules: no quotations from edited transcripts, no material after January 12, 2026, classroom alternatives labelled as such.
 - **What did not.** Some web retrievals were blocked, so key primary documents had to be supplied manually. Tool summaries were persuasive but unreliable.
-- **What I would do differently.** In future projects, I would establish verification criteria before beginning research, prioritize primary sources, and introduce independent checks earlier in the drafting process. I would also define clearer boundaries for each AI agent's responsibilities to reduce redundant work and unnecessary revision cycles. Rather than focusing primarily on the speed of AI-generated outputs, I would place greater emphasis on reliability, traceability and measurable quality.
+- **What I would do differently.** In future projects, I would establish verification criteria before beginning research, prioritize primary sources, and introduce independent checks earlier in the drafting process. I would also define clearer boundaries for each AI agent's responsibilities to reduce redundant work and unnecessary revision cycles. The discovery of formatting and word-count errors during PDF conversion also demonstrated the importance of validating final deliverables rather than relying solely on intermediate outputs. Rather than focusing primarily on the speed of AI-generated outputs, I would place greater emphasis on reliability, traceability and measurable quality.

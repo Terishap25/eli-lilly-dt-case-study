@@ -85,7 +85,7 @@
 | R50 | Two-page report (max) with header: name, date, company, DT initiative title, public repository link | §2.7, p. 9; §3.2.5 | Required | Two-page report PDF (Canvas) | DRAFTED (`research/two-page-report.md`); student sections, date and final PDF pending  Draft is 839 words before the student's sections; must fit two pages | — | Drafted from the logs; **the student's personal learning is the student's to write or confirm** | **Yes** |
 | R51 | Report §1 Case Study Quality: protagonist, initiative, tensions | §2.7(1), p. 9 | Required | Two-page report | DRAFTED | — | — | **Yes** |
 | R52 | Report §2 Quality Verification: what was checked, AI errors caught, how accuracy was established | §2.7(2), p. 9 | Required | Two-page report | DRAFTED (student to add own checks) | `research/ai-error-log.md` | — | **Yes** |
-| R53 | Report §3 Reflection & Learning: specific lessons on AI and on the DT initiative | §2.7(3), p. 9 | Required | Two-page report | WRITTEN by student (2026-12-14), inserted verbatim into `research/two-page-report.md` §3 | — | **Student's own reflection** | **Yes** |
+| R53 | Report §3 Reflection & Learning: specific lessons on AI and on the DT initiative | §2.7(3), p. 9 | Required | Two-page report | WRITTEN by student (revised 2026-12-14), inserted verbatim into `research/two-page-report.md` §3 | — | **Student's own reflection** | **Yes** |
 | R54 | Report §4 AI Tool Usage & Process: tools, prompts that worked, what to do differently | §2.7(4), p. 9 | Required | Two-page report | DRAFTED; student's "what I would do differently" inserted | `ai-usage-log.md` | — | **Yes** |
 
 ## C. Submission and self-assessment (PDF pp. 10–11)
@@ -116,9 +116,9 @@
 | R76 | §3.2.4: specific examples of AI strengths and limitations | p. 11 | Checklist | Two-page report | Material ready | `research/ai-error-log.md` | — | **Yes** |
 | R77 | §3.2.4: concrete errors found and corrected | p. 11 | Checklist | Two-page report | Material ready | E01–E17 | — | **Yes** |
 | R78 | §3.2.4: strategic insights about the DT initiative | p. 11 | Checklist | Two-page report | WRITTEN by student (report §3, third paragraph) | — | — | **Yes** |
-| R79 | §3.2.4: connections to ITEC-617 themes | p. 11 | Checklist | Two-page report | STUDENT: the reflection connects to the student's professional work; ITEC-617 course themes are not named explicitly; student to decide | — | **Student names the course themes** (Claude does not have the syllabus) | **Yes** |
-| R80 | §3.2.4: honest assessment of what you would do differently | p. 11 | Checklist | Two-page report | WRITTEN by student (report §4, "What I would do differently") | — | — | **Yes** |
-| R81 | §3.2.5: report header complete; all rubric sections with examples; fits two pages | p. 11 | Checklist | Two-page report | Fits two pages at 11 pt (test render); date and student §2 note pending | — | — | **Yes** |
+| R79 | §3.2.4: connections to ITEC-617 themes | p. 11 | Checklist | Two-page report | WRITTEN by student (report §3, third paragraph: digital transformation, organizational change, technology-enabled competitive advantage, business value creation) | — | **Student names the course themes** (Claude does not have the syllabus) | **Yes** |
+| R80 | §3.2.4: honest assessment of what you would do differently | p. 11 | Checklist | Two-page report | WRITTEN by student (revised; report §4, "What I would do differently") | — | — | **Yes** |
+| R81 | §3.2.5: report header complete; all rubric sections with examples; fits two pages | p. 11 | Checklist | Two-page report | Header complete (date December 14, 2026, if submitted today); fits two pages at 11 pt (test render, about a fifth of page 2 free); student §2 note pending | — | — | **Yes** |
 | R82 | §3.2.6: AI usage log maintained throughout | p. 11 | Checklist | `ai-usage-log.md` | ONGOING | — | — | No |
 | R83 | §3.2.6: multiple commits showing iterative progress | p. 11 | Checklist | Git | ONGOING | See R48 | — | No |
 | R84 | §3.2.6: all required case documents complete | p. 11 | Checklist | `case-study/` | DONE (three documents) | — | — | No |

@@ -938,3 +938,13 @@ Ten research requirements:
 
 - **Trim omission logged (E38)**: some caveats the trim had cut were caught by the AI recheck and restored.
 - **Flag for the student**: the reflection does not name ITEC-617 course themes explicitly (R79). Whether to add them is the student's decision.
+
+### Continuation, same session (2026-12-14): revised reflection
+
+- **Student input**: revised §3 Reflection & Learning, now naming ITEC-617 themes, and a revised "What I would do differently". Both inserted verbatim. The second section's two paragraphs were joined into the one bullet, with no word changes.
+- **Date**: set to December 14, 2026, as the student instructed for submission today. It must be changed if submission is later.
+- **Fit**: a test render fits two pages at a measured 11.0 pt, with about a fifth of page 2 left for the student's personal-verification note in §2. That note is left open until the student supplies the checks they actually performed.
+- **Student instructions recorded**:
+  - The three case documents are final and approved; they are not reopened.
+  - No new verification cycle and no Git-history change without authorization.
+  - The repository stays private.
