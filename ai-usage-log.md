@@ -1040,3 +1040,22 @@ Ten research requirements:
   - The report header URL matches the `origin` remote.
   - The "generated from" template label **cannot be confirmed by Claude**: the repository is private and Claude has no authenticated GitHub access. File-by-file evidence (93 of 93 identical to the course template) is in `assignment/template-provenance.md`. The student must check this on GitHub.
 - **Not done**: no history rewrite and no publication.
+
+### Continuation, same session (2026-12-14): commit-email history rewrite
+
+- **Student authorization (verbatim)**: "I authorize rewriting the commit history solely to replace my university email with this noreply address."
+- **Student decisions during the rewrite**:
+  - Homebrew was not installed, so the authorized installation could not run; the student chose Git's built-in `filter-branch` instead.
+  - The address was also found in the text of two record files, where Claude had written it in commit 7440606 (error E40); the student chose to replace it there as well.
+- **Actions**:
+  - Backups created outside the repository (`~/CaseStudy/backups/`): a mirror clone, a verified bundle, a folder copy, old hashes, the old tree hash and PDF checksums.
+  - Future-commit email set to the noreply address.
+  - Rewrite run; force-pushed with an explicit lease against the old head (38245fd); local `refs/original` backup refs deleted.
+- **Verification before pushing**:
+  - 38 commits.
+  - Author and committer names, dates and messages identical.
+  - Per-commit file listings compared: only `ai-usage-log.md` and `research/final-verification-status.md` changed, in 2 commits, one line each.
+  - All four PDFs byte-identical.
+  - The address absent from all metadata, messages and file contents.
+- **After the push**: GitHub and local both at 36e10c7. The student's `git status` and `git pull` (run by Claude, after the push) showed clean and up to date. The repository is still private.
+- **Records**: D47 (with the old → new hash table), E40, checklist step 6, compliance R61.

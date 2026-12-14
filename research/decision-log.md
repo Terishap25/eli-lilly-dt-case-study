@@ -57,3 +57,48 @@ revisited. Do not rewrite an old entry; add a new one that supersedes it.
 | D44 | 2026-12-14 | **Final editing pass.** All eight D42 revisions applied; VD29 largely resolved with FDA (F14) and existing sources (A13, F01, F08, F09, F13); market-size statement qualified ("no sufficiently reliable estimate was identified in the sources reviewed"); competitive landscape accepted at current scope; cross-document consistency and word limits checked; independent-verification brief written. VD19, VD28, VD30 stay open. No Teaching Note | Student (instructions); Claude (implementation) | Fresh-session independent verification (`research/independent-verification-brief.md`) after the student's approval | Active |
 | D45 | 2026-12-14 | **Independent AI verification completed in three passes** (verification report: 17 findings, 4 material; re-verification: 13 fixed, 4 partly, 7 new incl. 1 material; second re-verification: 10 of 11 fixed, F17 left to the author, 1 minor new item closed by committing the reports). PDFs exported to `exports/` with provisional names. Classroom disclaimers added. Pre-publication audit done: no secrets, restricted texts or assignment PDF in tracked files or history; commit metadata carries the student's university email. All AI verification, not human verification | Claude (implementation); independent AI sessions (verification) | Student: word-count method for Additional Sources, Canvas file names, report sections, Pledge, publication | Active |
 | D46 | 2026-12-14 | **Submission preparation.** (1) Additional Sources trimmed by about 380 words of redundant commentary; quotations, figures and cited IDs unchanged. (2) Remaining Technical Supplement items marked *(general background)* **accepted as general background definitions** (VD29 resolved); no new research. (3) Git-history email rewrite **prepared, not executed** (`research/git-email-rewrite-procedure.md`). (4) Verification limitations kept: all verification is AI, not human; VD19, VD28 and VD30 stay open as human-verification limitations | Student (instructions); Claude (implementation); fresh AI subagent (targeted recheck) | Main Case and Supplement not rewritten. Repository stays private; nothing published or submitted | Active |
+
+| D47 | 2026-12-14 | **Commit-email history rewrite**, authorized by the student: university email replaced with the GitHub noreply address in author and committer fields of all 38 commits. Also replaced the address in the text of two record files (`ai-usage-log.md`, `research/final-verification-status.md`) in the two commits containing it; the student chose this option. Tool: git filter-branch (Homebrew was not installed; the student chose the built-in fallback). Verified before the force-push: 38 commits; names, dates and messages identical; only those 2 lines changed in only 2 commits; every other file in every commit byte-identical; the four PDFs byte-identical; the address absent from all metadata, messages and contents. Pushed with an explicit `--force-with-lease`. Backups in `~/CaseStudy/backups/` (outside the repository). Future commits use the noreply address. The "generated from" template label is repository metadata and is unaffected | Student |
+
+**D47 old → new commit hashes** (messages unchanged; earlier records cite the old hashes):
+
+| Old | New | Message |
+|---|---|---|
+| 38245fd | 36e10c7 | Submission files: PDFs renamed to Canvas names, verification statement |
+| 7440606 | e87b267 | Finalization: consolidated verification status, R4-12 resolved (FDA li |
+| e095d0d | eef5997 | Human verification: Round 3 recorded (21 confirmed by student at group |
+| e04e148 | 1faddd8 | Human verification: Round 2 results recorded (17 confirmed by student; |
+| ce310ff | 3993c81 | Human verification workbook: Round 2 prepared (32 checks, 7 source gro |
+| 7c08c42 | 0314bd8 | Human verification: R1-08 to R1-12 recorded as confirmed by the studen |
+| 2dcb6da | 8d53640 | Human verification: R1-05 to R1-07 recorded as reported by the student |
+| 90c4de0 | b2cf311 | Human verification: R1-01 to R1-04 recorded as confirmed by the studen |
+| 218f1d0 | 05c36dd | Report: concrete correction-round example, verbatim prompt from the AI |
+| 6364c0d | 692aa38 | Human verification workbook: Round 1 (financial figures) prepared; no  |
+| 99b8a8f | 532b4c2 | Report: student's revised reflection and 'what I would do differently' |
+| 4e717a4 | ac8dcf3 | Report: student's reflection and 'what I would do differently' inserte |
+| 6ad2554 | 839551e | Report draft: fix dangling reference in section 2 |
+| 235ae0c | cccb4eb | Submission preparation: recheck 2 report, VD29 accepted as background  |
+| 4273104 | 80c8436 | Additional Sources: restore caveats flagged by targeted AI recheck; of |
+| 5eb9c9e | 7feaad8 | Trim Additional Sources by 381 words of redundant commentary; re-expor |
+| 19d91b8 | 0041004 | Verification reports (3 passes), PDF exports, compliance and records f |
+| 01b0719 | 85e7ccc | Fix re-verification findings N01-N07 and partial F08/F10/F12/F17 |
+| 602b919 | 45c76ba | Independent AI verification report; correction round for F01-F17; clas |
+| 7343535 | 87565b8 | Final editing pass: apply D42 Main Case revisions, resolve VD29 with F |
+| e750622 | 7d2a9fe | Technical Supplement draft; add F13 (Gefion); record Main Case final-e |
+| 789d1bf | 935d853 | Main Case: complete draft (Sections 6-8); completion audit and records |
+| 146b7fe | 3ecf64d | Main Case: draft Section 5 (scientific, technological and governance t |
+| 77d714c | 8d4b911 | Main Case: trim Section 1, resolve VD22 with FDA label (F12), record E |
+| 4d51ddb | 0bc155f | Main Case: revise Sections 1-2 after review; draft Section 3 (leadersh |
+| 4ed8200 | 04c86fb | Main Case: revise Section 1, draft Section 2; add full Q3 2025 release |
+| ab79971 | 82418e2 | Main Case: header and Section 1 (opening A) for student feedback |
+| 485751e | defa67c | Revise Additional Sources after document-level review; add Main Case p |
+| 51abc6f | 3aedf1c | Additional Sources: correct three bibliography titles (E25); capitalis |
+| 98f3c78 | c400698 | Draft Additional Sources document (awaiting student review) |
+| f806e45 | ce4060c | Add assignment compliance checklist; close analyst and market-size gap |
+| 415c200 | 1255161 | Register follow-up sources; verify affiliations; compare R&D cost esti |
+| 48f8562 | 866e60a | Add follow-up source investigation: 11 pre-cutoff candidates |
+| 35a9c43 | 8b09982 | Register and verify sources; assess corpus as YELLOW |
+| 8aa26e0 | 6f4a94a | Fix ai-error-log status note contradicting entry E01 |
+| 5bc7c18 | 2da3757 | Add source-collection research plan; log setup push milestone |
+| a0ee237 | 9e6902f | Configure Eli Lilly AI case and initialize research records |
+| b1093f2 | 2d1b93c | Initial commit |

@@ -9,7 +9,7 @@ Order matters: steps 7–9 cannot be undone easily, and step 8 must come last be
 | 3 | Fit the report to **two pages** and export it as a PDF | Student (Claude can export once the text is final) | R50, R81 | Exported 2026-12-14 (2 pages, 11.0 pt), pending approval of the §2 statement |
 | 4 | Complete and sign `VERIFICATION_PLEDGE.md`. Fill in only what you can affirm yourself. Statements 1, 2 and 8 describe checks *you* made; so far the source-level checks were done by AI sessions, so either do your own spot checks (step 1) or annotate those statements. Use the open-items table for VD01, VD19, VD28, VD30 and any others you choose to disclose | Student | R46, R75 | ☐ |
 | 5 | Canvas file names | Student (names); Claude (renaming) | R49 | DONE 2026-12-14: `Poudel_Terisha_CaseStudy_SummaryReport.pdf`, `…_1_Narrative.pdf`, `…_2_TechSupplement.pdf`, `…_3_AdditionalSources.pdf` |
-| 6 | Decide on the commit email: run `research/git-email-rewrite-procedure.md` (with Claude, after a backup) **or** leave the university address in history. Must be decided **before** step 8 | Student | R61 | ☐ |
+| 6 | Commit email | Student (decision); Claude (rewrite) | R61 | DONE 2026-12-14: history rewritten to the noreply address and force-pushed (D47) |
 | 7 | Final commit and push, including the signed Pledge and the final report (if you keep a copy in the repository) | Claude, on your instruction | R55 | ☐ |
 | 8 | Check on GitHub that the repository page shows "generated from" the course template (D32); then make the repository **public** (Settings → Danger Zone → Change visibility) | Student | R56, D32 | ☐ |
 | 9 | Open the repository link in a private/incognito window: check README, the three documents, `ai-usage-log.md` and the Pledge all load | Student | R57 | ☐ |

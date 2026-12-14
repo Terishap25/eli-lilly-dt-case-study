@@ -41,7 +41,7 @@ The case documents are frozen at commit 99b8a8f. Details and line references are
 | 14 | A14 (DiMasi): abstract only | Disclosed (T2) | No | Already disclosed |
 | 15 | Six URLs returning 403 to automation (checklist §10) | The student opened A12 and Q3 on SEC.gov and Lilly IR; A1, A5 Lilly copy, A23, F09 not reported | No | Optional |
 | 16 | R06: repository created from the course template | Strong evidence (93 files byte-identical), not confirmed on GitHub | Yes, before publishing | Check that the GitHub page shows "generated from …" |
-| 17 | Commit email `[university email]` in every commit | Becomes public when the repository is made public | **Decision** | Keep, or rewrite with `research/git-email-rewrite-procedure.md` (needs your authorization) |
+| 17 | Commit email `[university email]` in every commit | **Resolved 2026-12-14**: history rewritten to the noreply address (D47) | Done | Keep, or rewrite with `research/git-email-rewrite-procedure.md` (needs your authorization) |
 
 ## C. Verification Pledge: what each statement asks, and what the record supports
 
