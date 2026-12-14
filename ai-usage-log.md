@@ -948,3 +948,21 @@ Ten research requirements:
   - The three case documents are final and approved; they are not reopened.
   - No new verification cycle and no Git-history change without authorization.
   - The repository stays private.
+
+### Continuation, same session (2026-12-14): rubric alignment of the report, human-verification workbook
+
+- **Student input**:
+  - The Canvas rubric descriptors for the four criteria.
+  - Instructions: replace one general reflection sentence with the concrete "seven new problems" example, and add one real prompt from this log to §4.
+- **Report changes**:
+  - §3: the student's general sentence about correcting errors became the concrete example. Verification pass 1 found 17 problems; the corrections introduced 7 new ones, including the methodology note that contradicted the disclaimer.
+  - §4 cites a verbatim prompt from the setup session (this log, lines 99–100).
+  - §4 points the reader to this log.
+  - §2: the description of the fix-checking passes was condensed, since §3 now carries the detail.
+  - §2: E30 is now named as a fabricated quotation that was removed.
+- **Fit**: tested with an 80-word stand-in for the student's verification statement. Two pages at a measured 11.0 pt.
+- **Human verification**:
+  - `research/human-verification-workbook.md` Round 1 has 13 checks of financial figures, with source line references.
+  - The 10-K full text is not in the repository; the student must check it on SEC.gov.
+  - No result has been recorded yet.
+- **Case documents**: unchanged.
