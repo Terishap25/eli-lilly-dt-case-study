@@ -1022,3 +1022,21 @@ Ten research requirements:
   - The 12 screenshots show source content only: 3 viewed, all 12 scanned for metadata.
   - Still public on publication: the commit author email `[university email]` in history, and one local path in this log (line 75).
 - **Case documents**: unchanged.
+
+### Continuation, same session (2026-12-14): submission files
+
+- **Student decisions**:
+  - Approved the §2 personal verification statement as drafted.
+  - Directed that all disclosed verification limitations be retained.
+  - Supplied the Canvas file names.
+  - Chose to protect the university email before publication: noreply guidance requested, no rewrite until explicitly authorized.
+  - Repository stays private.
+- **Actions**:
+  - The four PDFs were renamed with `git mv`; their content is unchanged.
+  - The Pledge's two placeholder rows were completed as factual disclosures. Signature and checkboxes are left to the student.
+  - Compliance R49 and R52 marked done; checklist step 5 done.
+  - The rewrite procedure's commit count was updated.
+- **Checks**:
+  - The report header URL matches the `origin` remote.
+  - The "generated from" template label **cannot be confirmed by Claude**: the repository is private and Claude has no authenticated GitHub access. File-by-file evidence (93 of 93 identical to the course template) is in `assignment/template-provenance.md`. The student must check this on GitHub.
+- **Not done**: no history rewrite and no publication.

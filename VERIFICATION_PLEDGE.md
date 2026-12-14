@@ -63,7 +63,7 @@ the result.
 
 ## Open items disclosed (if any)
 
-*Prepared by Claude from the project records (`research/final-verification-status.md`, Section B). Edit or delete rows before signing: what you disclose is your decision.*
+*Prepared by Claude from the project records (`research/final-verification-status.md`, Section B); disclosures retained at the author's direction (2026-12-14).*
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
@@ -71,8 +71,8 @@ the result.
 | Ricks podcast audio, [A10] (R2-29 to R2-31) | Not verified | Quoted from an uncorrected machine transcript, as the case states; I did not listen to the audio |
 | Lilly's own copy of the January 12, 2026 release (A5) | Not retrieved | The quotation matches NVIDIA's copy; Lilly's site blocked retrieval |
 | VD01: size of the NVIDIA commitment | Unverified | Reuters and Fierce wording ("will spend", "more than") not retrieved; the case uses the release's "up to $1 billion" |
-| Reading checks of the case (R2-32, R3-14, R3-23, R4-27) | [complete or keep] | [your note] |
-| Remaining Round 1–2 items (R1-07 prior range, R1-13, R2-08, R2-13, R2-15, R2-21, R2-22, R2-25, R2-26, R2-28) | AI-checked; not human-confirmed | [confirm or keep] |
+| Reading checks of the case (R2-32, R3-14, R3-23, R4-27): no overstatement, no invented events, labels correct | AI-checked by independent AI sessions; not completed by me as separate checks | Recorded as open in `research/final-verification-status.md`; I approved each document as final |
+| Remaining Round 1–2 items (R1-07 prior range, R1-13, R2-08, R2-13, R2-15, R2-21, R2-22, R2-25, R2-26, R2-28) | AI-checked; not human-confirmed | Not individually confirmed by me; low materiality (statements of absence, secondary details) |
 | Evidence gaps stated in the case (e.g. no independent test of TuneLab's privacy, no lab IP terms) | Disclosed in the case | No public source exists as of January 12, 2026 |
 
 ## Attachments

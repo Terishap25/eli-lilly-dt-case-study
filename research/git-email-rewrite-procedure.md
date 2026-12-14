@@ -4,7 +4,7 @@
 
 ## Why
 
-All 23 commits record the student's university address as author, and 22 also record it as committer; the first commit was made on GitHub's website, with `noreply@github.com` as committer. On a public repository, anyone can read these addresses with `git log`. GitHub's noreply address hides the personal address and still links the commits to the account.
+Every commit records the student's university address as author, and all but the first also record it as committer (37 commits at the 2026-12-14 finalization, before this edit); the first commit was made on GitHub's website, with `noreply@github.com` as committer. On a public repository, anyone can read these addresses with `git log`. GitHub's noreply address hides the personal address and still links the commits to the account.
 
 ## What it changes (read before deciding)
 
