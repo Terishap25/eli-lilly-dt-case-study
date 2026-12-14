@@ -4,7 +4,7 @@
 
 *ITEC-617 Information and Technology, American University, Kogod School of Business, Fall 2026. Prepared by Terisha Poudel.*
 
-> **DRAFT: AI-Assisted Case Study.** Compiled with AI assistance (Claude Code, Opus 5.5) using the Agentic AI Case Study Starter Kit v4.5.0, from sources registered in `sources/Source_Registry.md`. Quotes, data points and claims are being verified. Quotations and figures were matched by script to source files by the same AI session that compiled the document: a draft check, not independent verification. The student and ChatGPT reviewed the draft at document level. Open items are in `verification-debt.yaml` and Section 7. Not a final version.
+> **AI-Assisted Case Study** for classroom discussion, prepared with Claude Code (Opus 5.5) and the Agentic AI Case Study Starter Kit v4.5.0 from sources registered in `sources/Source_Registry.md`. Quotations and figures were traced to source files and checked by independent AI verification sessions, not by human review; the student and ChatGPT reviewed an earlier draft. Open items are in `verification-debt.yaml` and Section 7.
 
 **Information cutoff: January 12, 2026.** Nothing published after that date is used, so readers face the decision as it stood that day.
 
@@ -22,9 +22,9 @@ Text marked ***Author's analysis*** is the compiler's inference, not a finding o
 
 ## 2. Summary of the evidence base
 
-**Sources used: 32.** Twelve concern Lilly: nine are Lilly material (releases, filings, an earnings-call transcript, executive interviews), one is from TuneLab's vendor, and two are trade-press reports relaying Lilly information. Twenty concern the industry: regulators (2), research (12), analysts and data firms (3), a competitor's CEO as reported by two outlets (2), and NVIDIA's same-day release (1). Thirteen registered sources are not cited because they were not retrieved or could not be verified.
+**Sources used: 35.** Twelve concern Lilly: nine are Lilly material (releases, filings, an earnings-call transcript, executive interviews), one is from TuneLab's vendor, and two are trade-press reports relaying Lilly information. Twenty-three concern the industry and its regulators: regulators (4, including Zepbound's FDA labeling and FDA's drug-development pages), research (12), analysts and data firms (3), peers (3: a competitor's CEO as reported by two outlets, and the Novo Nordisk Foundation's supercomputer), and NVIDIA's same-day release (1). Thirteen registered sources are not cited because they were not retrieved or could not be verified.
 
-**Not found in the sources reviewed:** a clinical result, productivity measure or return figure for Lilly's AI programme; a disclosed AI spending figure; a published audit or test of TuneLab's security; an independent analyst assessment of Lilly's AI strategy. Because the Lilly-specific evidence is mostly COMPANY-sourced, these absences may reflect what Lilly chose to publish.
+**Not found in the sources reviewed:** a clinical result, productivity measure or return figure for Lilly's AI program; a disclosed AI spending figure; a published audit or test of TuneLab's security; an independent analyst assessment of Lilly's AI strategy. Because the Lilly-specific evidence is mostly COMPANY-sourced, these absences may reflect what Lilly chose to publish.
 
 ---
 
@@ -79,8 +79,8 @@ Text marked ***Author's analysis*** is the compiler's inference, not a finding o
 > — David Ricks, as given in the spoken.md machine transcript of *Cheeky Pint*, published November 11, 2025 [A10]
 
 Two further remarks, in paraphrase:
-- **Ricks [A10], from the same machine transcript.** He said he knew of no molecule from machine-driven discovery, which he described as machine plus human, that had yet reached the clinic, adding that such molecules were coming.
-- **Fuchs [A25], from an edited transcript.** He described the industry as at a "tipping point", while acknowledging that examples of AI-designed drugs remain few. He said AI generating and validating drug candidates end to end would not arrive in the next two or three years, and mentioned ten years as a possible horizon.
+- **Ricks [A10], from the same machine transcript.** Discussing small molecules aimed at hard-to-drug receptors such as GLP-1's, he said he knew of none from machine-driven discovery, which he described as machine plus human, that had yet reached the clinic, adding that such molecules were coming. Separately, BioPharma Dive reported that several AI-discovered drugs had entered clinical testing [A16].
+- **Fuchs [A25], from an edited transcript.** He described the industry as at a tipping point, while acknowledging that examples of AI-designed drugs remain few. He said AI generating and validating drug candidates end to end would not arrive in the next two or three years, and mentioned ten years as a possible horizon.
 
 ### 4.3 Infrastructure and the NVIDIA partnership
 
@@ -125,11 +125,11 @@ Two further remarks, in paraphrase:
 > "The algorithms and models utilized in AI systems may have limitations, including biases, errors, or inability to handle certain data types"
 > — Lilly, Form 10-K for 2024, risk factors [A12]
 
-### 4.5 Organisational transformation and culture
+### 4.5 Organizational transformation and culture
 
 In his September 2025 interview [A25], Fuchs described three practices. They are paraphrased from an edited transcript and are his descriptions, not verified facts:
 - **Build or buy.** Lilly buys what speeds it up and builds what sets it apart. In his account, what sets it apart is decades of data, including data on molecules that failed.
-- **Review.** An internal "AI registry" tracks what he called hundreds of AI projects. Depending on risk, projects are reviewed for compliance, legal and cybersecurity issues.
+- **Review.** An internal AI registry tracks what he called hundreds of AI projects. Depending on risk, projects are reviewed for compliance, legal and cybersecurity issues.
 - **Persuasion.** Bringing chemists along in what he called a very traditional company takes consensus-building and explanation of what AI can and cannot do.
 
 **Leadership roles.**
@@ -208,7 +208,7 @@ Four academic estimates of cost per approved drug, plus one consultancy cohort m
 
 | Study | Estimate | Basis | Independence | Source |
 |---|---|---|---|---|
-| DiMasi, Grabowski and Hansen (2016) | Mean $2,558 million capitalised pre-approval cost | 2013 dollars; 10.5% capital rate; confidential data from 10 firms; **abstract only read** | UNKNOWN | [A14] |
+| DiMasi, Grabowski and Hansen (2016) | Mean $2,558 million capitalized pre-approval cost | 2013 dollars; 10.5% capital rate; confidential data from 10 firms; **abstract only read** | UNKNOWN | [A14] |
 | Wouters, McKee and Luyten (2020, corrected 2022) | Median $985.3 million; mean $1,335.9 million | 2018 dollars; 10.5%; 63 drugs; public SEC data; excludes the largest firms | INDEPENDENT | [F08] |
 | Sertkaya et al. (2024) | Mean $879.3 million including failures and capital ($378.7–1,756.2 million by therapeutic class) | 2018 dollars; 11.0%; nonclinical costs imputed | INDEPENDENT (HHS-funded) | [F07] |
 | Mulcahy et al., RAND (2025) | Median $708 million; mean $1.31 billion, 26% lower when two outliers are excluded | 2019 dollars; 8.1%; 38 drugs approved in 2019 | INDEPENDENT (funder, Arnold Ventures, has a drug-pricing policy stance) | [F09] |
@@ -233,7 +233,7 @@ Four academic estimates of cost per approved drug, plus one consultancy cohort m
 
 | Finding | Type | Independence | Source |
 |---|---|---|---|
-| MELLODDY: federated training across 10 pharmaceutical companies improved most partners' models, with "a saturating return" from added data | MEASURED | Not Lilly-affiliated; INTERESTED in the method (authors from the partner companies, two employed by Owkin, which commercialises the platform) | [A23] |
+| MELLODDY: federated training across 10 pharmaceutical companies improved most partners' models, with "a saturating return" from added data | MEASURED | Not Lilly-affiliated; INTERESTED in the method (authors from the partner companies, two employed by Owkin, which commercializes the platform) | [A23] |
 | Model updates shared in collaborative drug discovery can leak information about training data; mitigations cost accuracy | MEASURED (preprint, public data) | INTERESTED (MELLODDY-funded; one Owkin author) | [F03] |
 | Some training molecules could be identified from published models: 23 of 859 at a zero false-positive rate in one example | MEASURED | INTERESTED (AstraZeneca authors) | [F04] |
 | Shared gradients can reconstruct training data (images and text) | MEASURED | INDEPENDENT | [F05] |
@@ -244,8 +244,8 @@ None of these studies tested TuneLab. They show that this class of risk exists, 
 
 ## 6. Interpretation notes
 
-- **Two "$1 billion" figures.** One is Lilly's estimate of what TuneLab's data cost to create [A1]. The other is a five-year ceiling on joint investment with NVIDIA [A5]. Neither states Lilly's share or any amount spent, and press reports using other wording were not retrieved [A19], [A20]. ***Author's analysis:*** neither measures Lilly's AI spending, and they should not be added together.
-- **Investor attention.** AI did not come up in the October 30 call transcript [A30]. ***Author's analysis:*** the questions centred on GLP-1 drugs that week, and GLP-1s lift industry returns [A27]. This is not evidence of investors' views on AI.
+- **Two "$1 billion" figures.** One is Lilly's estimate of what TuneLab's data cost to create [A1]. The other is a five-year ceiling on joint investment with NVIDIA [A5]. Neither states Lilly's share or any amount spent, and press reports using other wording (Reuters and Fierce Biotech, January 12, 2026) were not retrieved. ***Author's analysis:*** neither measures Lilly's AI spending, and they should not be added together.
+- **Investor attention.** AI did not come up in the October 30 call transcript [A30]. ***Author's analysis:*** the questions centered on GLP-1 drugs that week, and GLP-1s lift industry returns [A27]. This is not evidence of investors' views on AI.
 - **NVIDIA's other partners.** The lab was announced within a broader NVIDIA platform expansion involving other partners [B1]. That release's unsourced "$300 billion a year" R&D estimate is not used. ***Author's analysis:*** Lilly is a showcase partner, not an exclusive one.
 
 ---
@@ -258,12 +258,12 @@ None of these studies tested TuneLab. They show that this class of risk exists, 
 
 1. **Differing emphases among Lilly executives.**
    - Ricks: "early innings… We don't have big breakthroughs" [A11].
-   - Fuchs: a "tipping point" [A25, edited transcript].
+   - Fuchs: the industry at a tipping point [A25, edited transcript, paraphrased].
    - Different settings, two months apart; both place results in the future. These are differences of emphasis, not a documented disagreement.
 2. **Early clinical success versus selection.**
    - Phase I results for AI-discovered molecules exceed the cited benchmarks [A22].
    - Phase II results do not exceed them, and the samples are small.
-   - Most such molecules act on established targets [A24]. ***Author's analysis:*** that could favour early-phase results.
+   - Most such molecules act on established targets [A24]. ***Author's analysis:*** that could favor early-phase results.
 3. **Data as an asset versus data sharing.**
    - Lilly calls its data a core asset [A3] and shares models trained on it through TuneLab [A1], which it describes as privacy-preserving.
    - Research on other systems shows that shared or published models can leak information about their training data [F03], [F04].
@@ -276,13 +276,13 @@ None of these studies tested TuneLab. They show that this class of risk exists, 
    - Davis et al. find portability across GPU vendors improving, especially through SYCL, though performance is not guaranteed. Their tests used high-performance-computing benchmarks, not AI workloads [F02].
    - No source measures Lilly's switching costs.
 6. **What a drug costs.**
-   - Academic estimates run from a $708 million median [F09] to a $2,558 million mean [A14], on different bases (Section 5.3).
+   - The headline academic estimates include a $708 million median [F09] and a $2,558 million mean [A14], on different bases (Section 5.3); they are not a range.
    - ***Author's analysis:*** any claimed AI saving depends on which baseline is used.
 
 ### 7.2 Limitations of this evidence base
 
 - Lilly-specific evidence is mostly COMPANY-sourced; [A16] and [A26] relay Lilly's information.
-- Executive quotations come from transcripts, not audio; [A10] covers four minutes. No Rau interview was retrieved [A7].
+- Executive quotations come from transcripts, not audio; [A10] covers four minutes. No Rau interview was retrieved (a December 2024 McKinsey interview could not be accessed).
 - [A12] and [Q3] were read through SEC structured data and a web tool, not full PDFs; acquired in-process R&D and capital expenditure are unverified.
 - [A14] was read in abstract only; [F03] and [F04] results tables in part; Bender Part 1 (companion to [F06]) not checked.
 - Fuchs's exact appointment dates are unconfirmed; only an announcement by October 9, 2024, is confirmed [A26].
@@ -291,7 +291,7 @@ None of these studies tested TuneLab. They show that this class of risk exists, 
 
 *Author-generated questions.*
 
-1. **Supercomputer.** Was it operating on January 12, 2026? Ricks expected it "done by the end of the year" [A10]. No pre-cutoff source reviewed confirms completion.
+1. **Supercomputer.** Was it operating on January 12, 2026? Ricks expected it "done by the end of the year" [A10]. On January 12, NVIDIA described the lab as following "the buildout" of Lilly's supercomputer and building beyond this "existing footprint" [B1], an interested party's description; no source gives a date it entered service.
 2. **The lab.** How is the up to $1 billion commitment split between Lilly and NVIDIA, and what would count as success?
 3. **TuneLab ownership.** Who owns models improved with partners' data, and how is contributed data governed?
 4. **TuneLab security.** Has its federated setup been tested against attacks like those in [F03] and [F04]?
@@ -324,18 +324,18 @@ Dates are publication dates. "Restricted" means the full text is held locally fo
 - **[A16]** Gwendolyn Wu, "Lilly to give biotech startups access to AI tools," *BioPharma Dive*, Sept. 9, 2025. https://www.biopharmadive.com/news/eli-lilly-biotech-ai-tunelab-drug-discovery-startups/759630/. TuneLab's participants and data terms. Independent outlet; facts from Lilly. Restricted.
 - **[A26]** Phil Taylor, "Lilly names Thomas Fuchs as its first chief AI officer," *pharmaphorum*, Oct. 9, 2024. https://pharmaphorum.com/news/lilly-names-thomas-fuchs-its-first-chief-ai-officer. Fuchs's appointment and mandate. Independent outlet; facts from Lilly. Restricted.
 
-### Competitor executive (Sanofi)
+### Peers (Sanofi; Novo Nordisk Foundation)
 
 - **[F10]** Andrew Edgecliffe-Johnson, "How Paul Hudson runs Sanofi's AI 'Fight Club'," *Semafor*, Sept. 12, 2025. https://www.semafor.com/article/09/12/2025/how-paul-hudson-runs-sanofis-ai-fight-club. CEO-led AI governance at Sanofi. Independent outlet; a competitor's own claims. Restricted.
 - **[F11]** Alexa Mikhail, "CEO of pharma giant Sanofi says businesses should stop 'AI washing'," *Fortune*, Nov. 11, 2024. https://fortune.com/2024/11/11/sanofi-ceo-ai-washing-biopharma-companies-tech-implementation/. Hudson's caution about overclaiming AI. Independent outlet; a competitor's own claims. Restricted.
-- **[F12]** U.S. Food and Drug Administration, ZEPBOUND (tirzepatide) prescribing information, NDA 217806, revised March 2024. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217806s003lbl.pdf. Identifies Zepbound's active ingredient as tirzepatide, "a GIP receptor and GLP-1 receptor agonist." Labeling text is written by Lilly and approved by the FDA.
 - **[F13]** Novo Nordisk Foundation, "Denmark's first AI supercomputer is now operational," Oct. 23, 2024. https://novonordiskfonden.dk/en/news/denmarks-first-ai-supercomputer-is-now-operational/. The Gefion supercomputer: 1,528 NVIDIA H100 GPUs, owned and operated by a company funded by the Foundation and Denmark's state investment fund, offered to outside customers. A contrasting model of compute access. INTERESTED.
-- **[F14]** U.S. Food and Drug Administration, "The Drug Development Process," Steps 1–4, content current as of Jan. 4, 2018. https://www.fda.gov/patients/drug-development-process/step-3-clinical-research (and linked steps). The stages of drug development, the purpose and size of each clinical-trial phase, the IND process and the NDA. INDEPENDENT (regulator).
 
 ### Regulators
 
 - **[A13]** U.S. Food and Drug Administration, *Considerations for the Use of Artificial Intelligence to Support Regulatory Decision-Making for Drug and Biological Products* (draft guidance), Jan. 2025. https://www.fda.gov/media/184830/download. a risk-based credibility framework; drug discovery is outside its scope. INDEPENDENT.
 - **[F01]** Autorité de la concurrence, "Generative artificial intelligence: the Autorité issues its opinion on the competitive functioning of the sector," June 28, 2024. https://www.autoritedelaconcurrence.fr/en/press-release/generative-artificial-intelligence-autorite-issues-its-opinion-competitive. concern about dependence on CUDA. INDEPENDENT. Press release only.
+- **[F12]** U.S. Food and Drug Administration, ZEPBOUND (tirzepatide) prescribing information, NDA 217806, revised March 2024. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217806s003lbl.pdf. Identifies Zepbound's active ingredient as tirzepatide, "a GIP receptor and GLP-1 receptor agonist." Labeling text is written by Lilly and approved by the FDA.
+- **[F14]** U.S. Food and Drug Administration, "The Drug Development Process," Steps 1–4, content current as of Jan. 4, 2018. https://www.fda.gov/patients/drug-development-process/step-3-clinical-research (and linked steps). The stages of drug development, the purpose and size of each clinical-trial phase, the IND process and the NDA. INDEPENDENT (regulator).
 
 ### Research
 

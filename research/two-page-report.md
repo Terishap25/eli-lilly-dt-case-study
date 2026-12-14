@@ -1,0 +1,55 @@
+**Terisha Poudel** · [Date of submission] · **Eli Lilly and Company**
+**DT initiative:** The Algorithm and the Molecule: Eli Lilly's Strategic Bet on Artificial Intelligence
+**Repository:** https://github.com/Terishap25/eli-lilly-dt-case-study
+
+### 1. Case Study Quality
+
+The case opens on January 12, 2026, when Lilly and NVIDIA announced an AI co-innovation lab backed by up to $1 billion over five years. The protagonist is David A. Ricks, Lilly's chair and CEO. By then Lilly had appointed its first chief AI officer (Thomas Fuchs), launched TuneLab, which shares AI models trained on Lilly's proprietary data with biotech companies through federated learning, and announced what it called the industry's most powerful supercomputer. The case therefore does not ask *whether* to invest in AI but *how*: how to allocate capital, govern a partner that supplies chips, software and platform, and redesign drug discovery to capture value.
+
+It is strategically interesting because the investment rests on financial strength that is also concentrated. Mounjaro and Zepbound, the same molecule (tirzepatide), made up 57.4% of Q3 2025 revenue (my calculation from Lilly's release). The tensions it develops are:
+- scientific validation, where the early evidence is preliminary and the FDA's AI guidance excludes discovery;
+- data and intellectual property, where federated learning's intended privacy is not independently tested;
+- organizational adoption and accountability;
+- differentiation against dependence on NVIDIA.
+
+Three classroom alternatives (partnership acceleration, proprietary capability, a governed hybrid) are presented without a recommendation.
+
+### 2. Quality Verification
+
+- **What I checked.** Every quotation was traced by script to a saved source file, and the matches were re-read where text extraction failed. Every financial figure was matched to Lilly's 10-K or Q3 release, and my two calculations were recomputed. Every source carries an independence label: company, interested or independent.
+- **Errors I caught.** I kept an error log of 31 AI errors (`research/ai-error-log.md`). Examples:
+  - Perplexity attributed a podcast co-host's line to Ricks (E02).
+  - Perplexity changed words inside quotation marks (E03).
+  - Perplexity labelled a paper by an AI-firm shareholder "independent" (E06, E12).
+  - Claude typed counts and citation details from memory (E01, E10, E14, E16).
+  - Claude proposed merging incomparable drug-cost estimates into one range (E13).
+  - Claude put its own words inside quotation marks (E30).
+  - Claude misdescribed Lilly's income statement (E31).
+  - The first quote-checking script reported 79 of 85 quotes unmatched because it was broken, not because the quotes were wrong (E24).
+- **Evidence I could not obtain.** Lilly's own copy of the January 12 release could not be downloaded, so Ricks's statement is paraphrased.
+- **Independent check.** After drafting, a separate AI session with no drafting context verified all three documents against the sources ([VERIFICATION RESULT SUMMARY]). This was AI verification, not human verification. [Student: add how you satisfied yourself, e.g. which claims you checked personally.]
+
+### 3. Reflection & Learning
+
+[Student to write: what you learned about working with AI tools, and about Lilly's digital transformation, with specific examples. Candidate examples from the logs that you may use or replace:
+- the Ricks misattribution;
+- the broken quote checker that looked like failure;
+- confident counts from memory;
+- the difference between announced capabilities and measured outcomes;
+- how hard it is to find independent evidence about a company's AI program;
+- connections to ITEC-617 themes.]
+
+### 4. AI Tool Usage & Process
+
+- **Tools and roles.**
+  - Perplexity: initial source discovery. Its labels were not treated as verification.
+  - Claude Code (Opus 5.5) in VS Code with the Starter Kit v4.5.0: source registration, assessment, drafting, record-keeping and scripted checks.
+  - ChatGPT: a document-level review.
+  - GitHub: version control, with commits at each milestone.
+- **What worked.**
+  - Writing the Main Case section by section, with my review after each section.
+  - A verification matrix and a verification-debt list that keep "sourced", "unsourced" and "interpretation" separate.
+  - Scripted quote and word counts instead of the AI's own counts.
+  - Explicit rules: no quotations from edited transcripts, no material after January 12, 2026, classroom alternatives labelled as such.
+- **What did not.** Some web retrievals were blocked, so key primary documents had to be supplied manually. Tool summaries were persuasive but unreliable.
+- **What I would do differently.** [Student to complete.]

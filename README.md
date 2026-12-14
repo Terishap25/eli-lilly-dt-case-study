@@ -1,4 +1,43 @@
-# Agentic AI Case Study Development Starter Kit
+# The Algorithm and the Molecule: Eli Lilly's Strategic Bet on Artificial Intelligence
+
+An AI-assisted MBA case study package for **ITEC-617 Information and Technology** (American University, Kogod School of Business, Fall 2026), prepared by **Terisha Poudel**.
+
+**The case.** On January 12, 2026, Eli Lilly and Company and NVIDIA announced an AI co-innovation lab backed by up to $1 billion over five years. The case puts the reader in the position of Lilly's chair and CEO, David A. Ricks. Lilly had already committed to AI. The question is how to allocate resources, govern technology partnerships and redesign drug discovery to capture AI's value while protecting scientific integrity, proprietary data and competitive advantage. Sources are limited to material dated on or before January 12, 2026.
+
+## Case documents
+
+| Document | File | Length (word tokens) |
+|---|---|---|
+| Main Case | [case-study/Lilly_Main_Case.md](case-study/Lilly_Main_Case.md) | ~2,900 (limit 1,500–3,000) |
+| Technical Supplement | [case-study/Lilly_Technical_Supplement.md](case-study/Lilly_Technical_Supplement.md) | ~1,480 (limit 500–1,500) |
+| Additional Sources and Evidence | [case-study/Lilly_Additional_Sources.md](case-study/Lilly_Additional_Sources.md) | ~4,850 (limit 3,000–5,000) |
+| PDF exports | [exports/](exports/) | — |
+
+No Teaching Note was prepared (optional).
+
+## How the case was built and checked
+
+| Record | What it shows |
+|---|---|
+| [ai-usage-log.md](ai-usage-log.md) | Every AI session: date and time, objectives, tools, prompts, actions, corrections, verification |
+| [sources/Source_Registry.md](sources/Source_Registry.md) | All sources, with tier, date and independence (company, interested, independent) |
+| [research/verification-matrix.md](research/verification-matrix.md) | Claim-by-claim verification status |
+| [verification-debt.yaml](verification-debt.yaml) | Claims still open or flagged |
+| [research/ai-error-log.md](research/ai-error-log.md) | Errors the AI made and how they were caught |
+| [research/decision-log.md](research/decision-log.md) | Author decisions and approvals |
+| [research/verification-report-2026-12-14.md](research/verification-report-2026-12-14.md) | Independent AI verification (a separate session that did not draft the documents; not human verification) |
+| [assignment/assignment-compliance.md](assignment/assignment-compliance.md) | Assignment requirements and their status |
+| [VERIFICATION_PLEDGE.md](VERIFICATION_PLEDGE.md) | The author's verification pledge |
+
+**Tools**: Claude Code (Opus 5.5) in VS Code, using the Agentic AI Case Study Starter Kit v4.5.0; Perplexity for early source discovery; ChatGPT for a document-level review; GitHub.
+
+**Copyright**: Press releases, U.S. government works and openly licensed papers are committed in full. Journalism, vendor blogs and podcast transcripts appear only as notes with short excerpts. Their full texts were kept locally for quote checking and are not in this repository.
+
+---
+
+# About the starter kit
+
+## Agentic AI Case Study Development Starter Kit
 
 A starter kit for creating Harvard Business School (HBS)-style MBA case studies from digital sources, guided by AI.
 
