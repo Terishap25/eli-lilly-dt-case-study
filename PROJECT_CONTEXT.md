@@ -6,20 +6,20 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 **Case Study**: Lilly — *The Algorithm and the Molecule: Eli Lilly's Strategic Bet on Artificial Intelligence*
 **Initiative**: AI-enabled drug discovery, TuneLab, AI computing infrastructure, and the Lilly–NVIDIA co-innovation laboratory
-**Protagonist**: David A. Ricks, Chair and Chief Executive Officer *(provisional — unverified)*
-**Supporting executive**: Diogo Rau, Chief Information and Digital Officer *(provisional — unverified)*
-**Decision point**: January 12, 2026 *(provisional — needs a sourced, dated event)*
+**Protagonist**: David A. Ricks, Chair and Chief Executive Officer (title verified; background partial)
+**Supporting executive**: Diogo Rau, EVP and Chief Information and Digital Officer (title verified; role in the initiative partial)
+**Decision point**: January 12, 2026 (anchored by the joint NVIDIA–Lilly release, verified)
 **Course**: ITEC-617 Information and Technology at American University, Kogod School of Business, Fall 2026
 **Case Type**: business
 **Session Length**: 80 minutes
 **Governing instructions**: ITEC-617 Individual Assignment Instructions, updated 2026-12-12 (assignment governs where the kit differs)
 **Group project company (must differ)**: Dominion Energy
 
-**Central question**: How should Eli Lilly scale AI-enabled drug discovery while balancing scientific reliability, capital investment, proprietary data protection, competitive advantage, and technology partner dependency?
+**Central question** (reframed 2026-12-14, draft; see `case-config.yaml`): how Ricks should implement, govern and scale Lilly's AI transformation after the Jan 12, 2026 NVIDIA lab announcement
 
 ## Current Status
 
-**Phase**: Source Collection: plan ready (`research/research-plan.md`); no sources gathered yet. Drafting is gated on `/assess-sources` plus the student's approval (D14)
+**Phase**: Source assessment complete: **YELLOW, awaiting the student's approval** (D20). No drafting. Drafting is gated on the student's approval (D14)
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
 - [ ] Additional Sources — not started (target 4,000; range 3,000–5,000)
@@ -29,13 +29,14 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Source Quality
 
-**Source Registry**: Not yet populated (0 files in `sources/`)
-**Last Assessment**: None — NOT RUN (nothing to assess)
+**Source Registry**: 26 core entries: T1 7 · T2 7 · T3 12 (14 retrieved and checked). Parts B and C referenced; Part C quarantined
+**Last Assessment**: 2026-12-14: **YELLOW** (independence cap 0.21 on checked sources; dimensions 3/3/3/3)
 
 ## Verification Debt
 
 **Open Items**: 0 document-level items (no documents drafted)
-**Pre-drafting claims**: 14 provisional claims in `research/verification-matrix.md`, 0 verified
+**Pre-drafting claims**: 22 in `research/verification-matrix.md`: VERIFIED 15 · PARTIAL 5 · SUPPORTED 2
+**AI errors logged**: E01–E10 (`research/ai-error-log.md`)
 See `verification-debt.yaml` and `research/verification-matrix.md`.
 
 ## Research Records
@@ -50,6 +51,9 @@ See `verification-debt.yaml` and `research/verification-matrix.md`.
 | `research/decision-log.md` | Decisions, who made them, and why |
 | `research/rubric-self-assessment.md` | Running self-assessment against assignment §3.2 |
 | `research/research-plan.md` | Prioritized source-collection plan and Perplexity prompts |
+| `research/research-plan-coverage.md` | Which plan prompts the bibliography answered; 7 targeted searches + 5 manual retrievals still needed |
+| `research/source-verification.md` | Source-by-source check of the Perplexity bibliography |
+| `research/perplexity-annotated-bibliography.pdf` | The student's Perplexity bibliography (AI-generated; leads, not evidence) |
 
 ## Key Decisions Made
 
@@ -67,7 +71,8 @@ See `research/decision-log.md`. Headlines:
 
 ## Next Steps
 
-1. Student reads `READING_A_CASE.md` (required before drafting)
-2. Run Phase 1 of `research/research-plan.md` (Perplexity prompts 1A–1D); save the originals into `sources/`
-3. Run `/add-sources`, then `/assess-sources`
-4. Verify matrix claims C01–C08 before any drafting
+1. **Student**: review `research/source-assessment.md` and decide (D20): approve drafting, approve the Additional Sources document only, or collect more first
+2. **Student**: browser-save A19 (Reuters), A20 (Fierce), A7 (McKinsey), the 10-K/Q3 PDFs, and the Lilly IR copies of A1/A3/A5 (G17–G19)
+3. Run the 7 targeted Perplexity searches in `research/research-plan-coverage.md`
+4. Student approves or edits the reframed central question (D17) and decides D19
+5. Read `READING_A_CASE.md` before drafting (assignment §2.1)

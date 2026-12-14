@@ -5,7 +5,7 @@ for the case. Decisions marked *Student* are theirs; decisions marked *Claude* a
 procedural choices made by the AI that the student can overrule. Any decision may be
 revisited. Do not rewrite an old entry; add a new one that supersedes it.
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-14
 
 ---
 
@@ -26,3 +26,8 @@ revisited. Do not rewrite an old entry; add a new one that supersedes it.
 | D13 | 2026-12-13 | The independent-verifier rule (AGENTS.md, "Who Verifies") will be applied: final verification by a fresh session or another person, not the drafting session. If that cannot be done, the report says so | Claude (recommendation); **Student to confirm** | A self-review that is not disclosed reads like an independent one | Proposed |
 | D14 | 2026-12-13 | Drafting does not begin until `/assess-sources` has run and the student has explicitly approved proceeding | Student | Instruction at the start of the source-collection phase | Active |
 | D15 | 2026-12-13 | Commit **and push** after each completed major milestone. The repository stays **private** until final submission, then is made public (assignment §3) | Student | Assignment §2.5 asks for multiple commits showing iterative progress | Active |
+| D16 | 2026-12-14 | **Reframe the dilemma.** The NVIDIA partnership was announced on 2026-01-12 (A5, verified), so the case asks how Ricks should **implement, govern and scale** Lilly's AI transformation from that point, not whether to announce. No undocumented go/no-go decision may be invented | Student | A5 shows the announcement was already public on the decision date; inventing a prior choice would fabricate history | Active |
+| D17 | 2026-12-14 | Proposed central question (working draft; student to edit): see `case-config.yaml` `central_question` | Claude (draft); **Student to approve wording** | Built from the verified tensions: an own-validation bar (FDA guidance excludes discovery, C19); TuneLab data rights (A16); dependence on NVIDIA across layers (A2, A3, A5); a capital ceiling vs. an unproven payoff (A5, A11) | Proposed |
+| D18 | 2026-12-14 | Copyright policy for a public repo: press releases, US government works and CC BY-NC-ND papers (unmodified) are committed in full. Journalism, vendor blogs and podcast transcripts are committed as **notes with short excerpts**; full copies sit in git-ignored `sources/_restricted/` for local quote checks | Claude (procedural); student may overrule | The repo will be made public; the assignment requires respecting copyright | Active |
+| D19 | 2026-12-14 | Part C (post–2026-01-12) sources are **quarantined** from the narrative. The NVIDIA blog on the Jan 13 Ricks–Huang fireside chat is borderline (one day after): **student to decide** whether to treat it as decision-week context | Claude (rule); **Student** (borderline item) | Hindsight bias | Active / Open |
+| D20 | 2026-12-14 | Source assessment verdict **YELLOW** (independence cap 0.21 on checked sources). Drafting has **not** started and awaits the student's approval (D14) | Claude (verdict); **Student (decision)** | See `research/source-assessment.md` | **Pending** |

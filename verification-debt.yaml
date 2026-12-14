@@ -7,10 +7,10 @@
 #
 # Statuses: unverified | verified | removed | flagged
 #
-# Scope note (2026-12-13): no case documents have been drafted yet, so there is no
+# Scope note (2026-12-14, unchanged since 2026-12-13): no case documents have been drafted yet, so there is no
 # document-level debt. Pre-drafting claims (protagonist, titles, decision date,
 # initiative components) are tracked in research/verification-matrix.md. When a
 # drafted document uses one of those claims before it is VERIFIED, log it here too,
 # citing the matrix ID.
-last_updated: "2026-12-13"
+last_updated: "2026-12-14"
 items: []

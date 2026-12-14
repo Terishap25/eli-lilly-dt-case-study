@@ -1,0 +1,197 @@
+Skip to main content
+	•	 Search
+	•	 Account
+	•	Explore content 
+	•	About the journal 
+	•	Publish with us 
+	1	nature npj drug discovery comments article
+Download PDF
+	•	Comment
+	•	Open access
+	•	Published: 04 June 2025
+The AI drug revolution needs a revolution
+	•	Rachel DeVay Jacobson1Â 
+npj Drug Discovery
+volume
+Â 2, ArticleÂ number:Â 10 (2025) Cite this article
+Save article
+View saved research
+	•	10k Accesses
+	•	7 Citations
+	•	22 Altmetric
+	•	Metrics details 
+An Author Correction to this article was published on 28 June 2025
+This article has been updated
+The AI drug revolution has the potential to improve clinical successes and human health, but not if it is limited to drug and target discovery in a human-agnostic manner. Scientists should leverage AI to measure human responses to therapeutic treatments during the preclinical stages of drug development. This requires us to incorporate functional human data, including its inherent variability, into preclinical research and validation studies while maintaining scientific reasoning throughout AI model training and analysis.
+Main
+If I could offer one piece of advice to aspiring scientists, especially those going into drug development, it would be to get very comfortable with failing frequently, royally, completely, and epically.
+My expectation for failure was firmly established when I was a shiny new industry scientist at my first site-wide meeting at the large pharmaceutical company where I had recently been hired. One of our VPs surveyed the room of scientists to see how far we had advanced our therapeutic programs. First, he asked who had delivered a preclinical drug program to the clinic. Roughly half of the scientists proudly raised their hands. Then he asked how many of us had taken a drug all the way from discovery to approval. Not a single hand went up in the air. After being in the industry for 15 years, I still donâ€™t know anyone who has reached that milestone.
+In the years since then, Iâ€™ve learned that preclinical drug development is a notoriously long and winding road littered with failures and dollars. Itâ€™s therefore no surprise that when a compound reaches its first human, it often comes with promotions, parties, and of course the honor of being dubbed clinical stage. The party almost inevitably ends though when the clinical program crashes into one of the many pitfalls that contribute to the nearly 95% failure rate between Phase 1 and BLA1,2. There have been countless articles detailing the many whys and hows drugs rarely make it to approval1,2, but I want to focus here specifically on why drugs fail due to lack of efficacy, and how AI can be leveraged during preclinical development to improve clinical success rates.
+We are unlikely to solve preclinical-to-clinical translation challenges if we fail to incorporate human diversity and physiology into preclinical models
+Before exploring why drugs fail in the clinic due to lack of efficacy, I first want to introduce a hypothetical situation. As mentioned above, the probability that a program will fail in the clinic is high, which makes it difficult to hold companies accountable when their programs donâ€™t maintain rigorous efficacy standards. If a compound is safely delivered to humans, companies can reap the rewards of having a clinical-stage program with little risk of getting caught for cherry-picking the good, hiding the bad, or (gasp) manipulating the data. This is a theoretical ethics question, but given the current gap between preclinical success and clinical efficacy, there is not sufficient evidence to refute it, and so it is worth considering as a realistic problem. A possible solution to this hypothetical problem could be to introduce industry-wide efficacy benchmarks that push for compounds to meet an efficacy threshold before entering the clinic. Ideally, such standards would establish a metric for accountability for drug programs while advancing our ability to predict human responses to therapeutic treatments in a preclinical setting. Such benchmarks could exemplify ways in which scientists can use AI as a tool to dramatically improve downstream drug efficacy rates.
+Solving the drug translatability issue is a major concern for therapeutics companies, and hypotheticals aside, an explanation for how non-efficacious drugs make it to the clinic centers around our belief that we can predict human responses from low-dimensional data generated from preclinical models that have very little (or no) genetic diversity. Humans display high biological variability on top of their impossibly diverse set of individual exposures and stresses, and yet we rely on simple, often non-physiological, readouts from genetically identical cell lines or animals to validate targets and advance therapeutic programs through preclinical development. Thus, it is our inability to embrace our differences that may be largely to blame for the translation gap between drug discovery and clinical efficacy.
+When the AI revolution marched into the drug development sector and flipped biotechs into techbios, it came with the hope that therapeutic program failure rates would fall and the holy grails of cancer, dementia, and even aging would finally be found. We have seen several success stories where AI substantially accelerated preclinical development, including Insilicoâ€™s impressive 30-month sprint3 and their reported average timeline of 12â€“18 months to advance 22 benchmark programs from discovery to IND-enabling studies4. Recursion also reported a speedy advancement of REC-1245 from discovery to IND-enabling studies in just 18 months5.
+These examples exemplify AIâ€™s potential to substantially speed up preclinical timelines, a point which is supported by an independent analysis model that predicts AI can reduce costs and timelines by 40â€“50% for programs built around established chemical families and well-understood targets6. These efficiencies are modeled to be slightly less impactful (35â€“40% faster and 25â€“30% cheaper) for programs built from scratch with new molecules or unvalidated targets, but the conclusion stands that AI can improve the speed of preclinical development.
+While cutting time (and costs) is commendable, we have yet to see these accelerated timelines translate into revolutionary improvements in clinical efficacy. Part of this is due to the relatively small number of AI-first molecules that have yet to make it to the clinic7, and of those, the majority act on previously established targets8. So while safety and tolerability do trend towards improvement over traditionally developed molecules (90% vs. <â€‰65%), their mechanisms of action are generally comparable to drugs weâ€™ve seen before with Phase 2/proof of concept success rates weâ€™ve seen before (40%)8. There is not a sufficient number of cases to power statistical analyses yet, but if these first few AI drugs serve as proverbial canaries in the coal mine, our current AI approaches may not do much to improve clinical efficacy8,9. Thus, while there have been measurable AI-led improvements in program speed and safety, AI efforts so far have not resulted in more effective drugs. This may be because most AI-driven efforts have focused on optimizing molecules without improving our understanding of human biology and physiological responses to potential therapeutics.
+A majority of AI companies limit their use of AI to target discovery and drug design with little focus (<â€‰24% of companies self-reporting) on using it to interrogate human health and disease during preclinical development6,10. If AI-led development is limited to language-based data types (e.g., sequencing or structure) for discovery and human-relevant responses to AI drugs are tested for the first time in the clinic, then AI drugs may face many of the same challenges as traditionally-developed drugs in efficacy studies. That is not to discredit the technological achievements of models like AlphaFold and RosettaFold (and who am I to argue with the Nobel prize committee?) that utilize language-based data types11,12,13,14, and which have largely transformed the fields of structural biology and protein engineering. These models are being leveraged to advance discovery and drug design10, but it really doesnâ€™t matter if we engineer and optimize a drug to be its best self if its target or mechanism of action is rendered moot in a clinical setting by the environment, comorbidities, or compensatory mechanisms. If we do not adequately account for human responses and variability before going into the clinic then we should be prepared for our AI drugs to face the same failures in the clinic as traditionally developed molecules. It will be informative in the coming years to compare the clinical successes and failures of companies that use AI to navigate high-dimensional functional data during preclinical development relative to those that limit AI to the discovery and design stages.
+AI can be leveraged to analyze high-dimensional, functional data to study human responses to drugs before entering clinical trials
+Recent advances in machine learning have provided us with powerful tools that we can use to process high-dimensional data in an unbiased manner that is representative of human health. For example, neural networks for computer vision (e.g. convolutional neural networks or vision transformers), extract high-dimensional features from images and transform them into statistical representations, known as image embeddings15. These embeddings capture the characteristics of the images and can be used to train machine learning models to identify patterns or resolve differences between images. If a picture is worth a thousand words, imagine the amount of information embedded in millions of images from cell-based functional assays [sidenote: I feel like Iâ€™m finally satisfying my graduate advisorâ€™s request to quantify my microscopy images â€“ weâ€™re literally turning pictures into numbers here!].
+At the right scale and quality, such ML tools applied to high-dimensional, functional data (e.g. high-content images of primary human cells) would allow us to measure human responses in a preclinical setting. Other examples of data types that could be used to generate and study physiological human responses in vitro include kinetic or motility data, protein-protein interaction (PPI) network mapping, 3D culture or organ-on-a-chip development, or signaling network mapping, especially when generated from primary human cells or tissue at a high-throughput scale. ML analysis of such complex, functional data would allow us to glean physiologically relevant and translatable insights about how humans respond to perturbations, stresses, or diseases before entering clinical trials.
+As AI capabilities advance, we are improving our abilities to train models that incorporate different types of biological data16,17. Thus, functional data such as what is described above could be paired with data from human omics studies (genomics, transcriptomics, etc) or clinical trials to train multi-modal models that are optimally representative of human physiology18. In the context of drug discovery, this would give us the power to define physiological states during preclinical development that are directly translatable to the human conditions and drug responses we encounter in the clinic, and which could be utilized for target validation, candidate selection, or to establish industry-wide standards for predictive clinical efficacy metrics.
+AI is a tool to enhance, not replace, scientific intuition
+But (thereâ€™s always a but, right?) â€¦ with great power, comes great responsibility. The timeless adage â€œgarbage in, garbage outâ€ is critical for ML analysis, but it is more than just flagging the terrible, horrible, no-good, very-bad data in an unbiased, scalable, and consistent manner. We also need to acknowledge that not all QC-passed data should be created equal. <GASP> I know this may sound like the beginning of a justification for cherry-picking data, and I literally just warned against that about five paragraphs ago, but this is not that. This is an argument that AI has its own biases and failures, and while Iâ€™m confident AI can revolutionize drug development, it can only do so if we (the human scientists!) stay engaged with the data and analyses.
+Models are forced to make decisions on test data based only on features that are in the training data, and while fully automated pipelines produce AI analyses that are free of human biases, the data to which we are applying models (i.e., drug screens, unseen patient data, biology that exists that we donâ€™t control for or know yet) often contains unique, out of distribution features that were not seen in the training dataset and which our models cannot accurately process18,19,20.
+For an oversimplified example, a model trained only on pictures of superhero alter egos and then shown a picture of Waldo (of Whereâ€™s Waldo fame) may think that Waldo is actually Clark Kent [sidenote: this would be a good set-up for a new AI book series called Whoâ€™s Waldo?]. While the world could use more superheroes, insufficiently trained models might be confounded to believe that every brunette bespectacled man can fly.
+In the techbio world, a routinely used AI approach trains models to identify differences between healthy and diseased cells21,22. Model performance is tested and validated on held-out data (i.e. data that we know is either healthy or diseased, but the model has not yet seen), and once the model is performing well on cells from many (many, many) samples, it is applied to screening data to identify compounds that shift diseased cells to a healthy phenotype. Many compounds, however, shift cells instead to a unique phenotype that is neither healthy nor diseased, and the model is forced to classify them even though it has never previously encountered cells like these. This is likely to result in a misclassification where the compounds that induce the biggest and weirdest changes (this is a nice way of saying the toxic ones) often have exaggerated features that confound model performance (like Waldoâ€™s glasses).
+This is where the scientists come in. Because we are so familiar with failure and everything that can go awry in an experiment, we are trained to see the weird and untrustworthy things in data that AI models cannot. We know how to use controls and ground truths to shape hypotheses that we force to failure until eventually, after sifting through enough data and ideas, we discover some nugget of truth. Model training should go through similar iterations of learning, failing, and retraining as we hone in on what controls and data are most representative of the questions at hand. Thus, to maximize the potential of AI-led analyses of scientist-led hypotheses, it is critical that scientists stay in the loop.
+If we want to use AI to revolutionize therapeutic development, we need to humanize it. We need to model human-relevant responses (along with their inherent variability) to compounds before they reach the clinic. To achieve this, we should (1) develop high-dimensional functional assays (such as high-content imaging of perturbed primary human cells) throughout preclinical development and (2) adopt a hybrid scientific method that leverages the complementary capabilities of both AI and scientists and minimizes their respective shortcomings. We can further expand on this and establish feedback loops that channel clinical data into preclinical research to optimize biomarker and target discovery or to establish industry-wide standards that can accurately predict clinical efficacy. AI is not a magic box. It cannot replace scientific intuition and guidance. It is a tool that augments our ability to process complex biological data, recognize patterns, and predict outcomes. When leveraged the right way, it can empower us to translate preclinical efficacy into efficacious medicines that transform human health.
+Explore related subjects
+Discover the latest articles and news in related subjects.
+	•	Drug discovery
+	•	Pharmacology
+	•	Artificial Intelligence Applications in Healthcare Decision Support
+Data availability
+No datasets were generated or analysed during the current study.
+Change history
+	•	28 June 2025 A Correction to this paper has been published: https://doi.org/10.1038/s44386-025-00022-5 
+References
+	1	Chancellor, D. Why Are Clinical Development Success Rates Falling? (2024). At https://insights.citeline.com/IV154612/Why-Are-Clinical-Development-Success-Rates-Falling/.
+	2	Sun, D., Gao, W., Hu, H. & Zhou, S. Why 90% of clinical drug development fails and how to improve it? Acta Pharm. Sin. B 12, 3049â€“3062 (2022). ArticleÂ  PubMedÂ  PubMed CentralÂ  CASÂ  Google ScholarÂ  
+	3	Zhavoronkov, A. From target discovery to phase 1 initiation in under 30 months: AI-discovered and designed drug enters the clinic. Biopharm. Deal. https://www.nature.com/articles/d43747-022-00112-7 (2022).
+	4	Hu, J. Insilico Medicine announces developmental candidate benchmarks and timelines for novel therapeutics discovered using generative AI. (2025). At https://www.eurekalert.org/news-releases/1073344.
+	5	Lin, F. Recursionâ€™s Fast-Track Road to Therapeutics Using AI-Based Maps of Biology. (2024) At https://www.genengnews.com/topics/artificial-intelligence/recursions-fast-track-road-to-therapeutics-using-ai-based-maps-of-biology/
+	6	Wellcome Trust and Boston Consulting Group. Unlocking the potential of AI in drug discovery. Wellcome Trust. Published June 26th, (2023). At https://www.bcg.com/publications/2023/unlocking-the-potential-of-ai-in-drug-discovery
+	7	Meyers, G. Why isnâ€™t AI transforming biopharma as fast as weâ€™d like? (2025). At https://www.statnews.com/2025/01/10/ai-biopharma-drug-discovery-clinical-trials-revolution-slow/
+	8	Jayatunga, M. K. P., Ayers, M., Bruens, L., Jayanth, D. & Meier, C. How successful are AI-discovered drugs in clinical trials? A first analysis and emerging lessons. Drug Discov. Today 29, 104009. https://doi.org/10.1016/j.drudis.2024.104009 (2024). ArticleÂ  CASÂ  Google ScholarÂ  
+	9	Dunn, A. After years of hype, the first AI-designed drugs fall short in the clinic. At https://endpts.com/first-ai-designed-drugs-fall-short-in-the-clinic-following-years-of-hype/
+	10	Druedahl, L. C., Price, W. N. II, Minssen, T., Jur, D. & Sarpatwari, A. Use of Artificial Intelligence in Drug Development. JAMA Netw. Open. 7, e2414139, https://doi.org/10.1001/jamanetworkopen.2024.14139 (2024). ArticleÂ  PubMedÂ  PubMed CentralÂ  Google ScholarÂ  
+	11	Baek, M. et al. Accurate prediction of protein structures and interactions using a three-track neural network. Science 373, 871â€“876 (2021). ArticleÂ  PubMedÂ  PubMed CentralÂ  CASÂ  Google ScholarÂ  
+	12	Krishna, R. et al. Generalized biomolecular modeling and design with RoseTTAFold All-Atom. Science. 384; https://doi.org/10.1126/science.adl2528 (2024).
+	13	Jumper, J. et al. Highly accurate protein structure prediction with AlphaFold. Nature 596, 583â€“589 (2021). ArticleÂ  PubMedÂ  PubMed CentralÂ  CASÂ  Google ScholarÂ  
+	14	Yang, K. K., Wu, Z. & Arnold, F. H. Machine learning-guided directed evolution for protein engineering. Preprint at https://arxiv.org/abs/1811.10775 (2018).
+	15	Wang, Z. et al. ViTally Consistent: Scaling Biological Representation Learning for Cell Microscopy. Preprint at https://arxiv.org/abs/2411.02572 (2024).
+	16	Ashuach, T. et al. MultiVI: Deep generative model for the integration of multimodal data. Nat. Methods 20, 1222â€“1231 (2023). ArticleÂ  PubMedÂ  PubMed CentralÂ  CASÂ  Google ScholarÂ  
+	17	Tang, X. et al. Explainable multi-task learning for multi-modality biological data analysis. Nat. Commun. 14, 1â€“19 (2023). CASÂ  Google ScholarÂ  
+	18	Chen, D. et al. A combined AI and cell biology approach surfaces targets and mechanistically distinct Inflammasome inhibitors. iScience 27, 111404 (2024). ArticleÂ  PubMedÂ  PubMed CentralÂ  CASÂ  Google ScholarÂ  
+	19	Saha, U. et al. Step Forward Cross Validation for Bioactivity Prediction: Out of Distribution Validation in Drug Discovery. Preprint at bioRxiv 2024.07.02.601740 (2024).
+	20	Moshkov, N. et al. Learning representations for image-based profiling of perturbations. Nat. Commun. 15, 1â€“17 (2024). ArticleÂ  Google ScholarÂ  
+	21	Duran, I. et al. Detection of senescence using machine learning algorithms based on nuclear features. Nat. Commun. 15, 1â€“20 (2024). ArticleÂ  Google ScholarÂ  
+	22	Kusumoto, D., Yuasa, S. & Fukuda, K. Induced Pluripotent Stem Cell-Based Drug Screening by Use of Artificial Intelligence. Pharmaceuticals 15, 562 (2022). ArticleÂ  PubMedÂ  PubMed CentralÂ  CASÂ  Google ScholarÂ  
+Download references
+Acknowledgements
+The author would like to thank former members of the Spring Discovery team for their insights and contributions to data generation and analysis that led to the insights for this comment.
+Author information
+Authors and Affiliations
+	1	Powerhouse Biology, San Carlos, CA, USA Rachel DeVay Jacobson
+Authors
+	1	Rachel DeVay JacobsonView author publications Search author on: PubMed Google Scholar 
+Contributions
+R.D.J. conceived of and wrote the manuscript.
+Corresponding author
+Correspondence to Rachel DeVay Jacobson.
+Ethics declarations
+Competing interests
+R.D.J. was an employee of Spring Discovery during the drafting of the manuscript, but no funding was granted for this manuscript.
+Additional information
+Publisherâ€™s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Rights and permissions
+Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the articleâ€™s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the articleâ€™s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+Reprints and permissions
+About this article
+Cite this article
+Jacobson, R.D. The AI drug revolution needs a revolution. npj Drug Discov. 2, 10 (2025). https://doi.org/10.1038/s44386-025-00013-6
+Download citation
+	•	Received06 January 2025
+	•	Accepted28 April 2025
+	•	Published04 June 2025
+	•	Version of record04 June 2025
+	•	DOIhttps://doi.org/10.1038/s44386-025-00013-6
+Explore content
+	•	Research articles
+	•	Reviews & Analysis
+	•	News & Comment
+	•	Collections
+	•	Sign up for alerts
+	•	RSS feed
+About the journal
+	•	Aims & Scope
+	•	Journal Information
+	•	Editors
+	•	Content types
+	•	Open Access Fees and Funding
+	•	Journal Metrics
+	•	Contact
+	•	Q&A with our new Editor-in-Chief
+	•	Editorial Policies
+Publish with us
+	•	For Authors and Referees
+	•	Language editing services
+	•	Open access funding
+	•	Submit manuscript
+Search
+Search articles by subject, keyword or author
+Show results from
+ 
+ 
+ All journals
+ This journal
+ 
+ 
+ 
+Search
+Advanced search
+Quick links
+	•	Explore articles by subject
+	•	Find a job
+	•	Guide to authors
+	•	Editorial policies
+npj Drug Discovery (npj Drug Discov.) ISSN 3005-1452 (online)
+nature.com footer links
+About Nature Portfolio
+	•	About us
+	•	Press releases
+	•	Press office
+	•	Contact us
+Discover content
+	•	Journals A-Z
+	•	Articles by subject
+	•	protocols.io
+	•	Nature Index
+Publishing policies
+	•	Nature portfolio policies
+	•	Open access
+Author & Researcher services
+	•	Reprints & permissions
+	•	Research data
+	•	Language editing
+	•	Scientific editing
+	•	Nature Masterclasses
+	•	Research Solutions
+Libraries & institutions
+	•	Librarian service & tools
+	•	Librarian portal
+	•	Open research
+	•	Recommend to library
+Advertising & partnerships
+	•	Advertising
+	•	Partnerships & Services
+	•	Media kits
+	•	Branded content
+Professional development
+	•	Nature Awards
+	•	Nature Careers
+	•	Nature  Conferences
+Regional websites
+	•	Nature Africa
+	•	Nature China
+	•	Nature India
+	•	Nature Japan
+	•	Nature Middle East
+	•	Privacy Policy
+	•	Use of cookies
+	•	Your privacy choices/Manage cookies
+	•	Legal notice
+	•	Accessibility statement
+	•	Terms & Conditions
+	•	Your US state privacy rights
+© 2026 Springer Nature Limited

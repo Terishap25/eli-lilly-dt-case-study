@@ -55,3 +55,8 @@ node_modules/
 # Eval fixture source corpora (copyright — keep local, commit only the manifest)
 evals/fixtures/*/sources/
 evals/fixtures/*/golden/
+
+# Copyrighted full texts kept LOCALLY for quote verification only.
+# The repository will be made public; journalism, vendor blogs and podcast
+# transcripts are represented in git by NOTES files with short excerpts.
+sources/_restricted/

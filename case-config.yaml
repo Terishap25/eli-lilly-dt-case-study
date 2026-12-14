@@ -18,21 +18,31 @@ case:
   title: "The Algorithm and the Molecule: Eli Lilly's Strategic Bet on Artificial Intelligence"
   topic: "AI-enabled drug discovery, TuneLab, AI computing infrastructure, and the Lilly–NVIDIA co-innovation laboratory"
 
-  # PROVISIONAL — name and title unverified (verification-matrix C02, C03)
+  # Title VERIFIED (10-K FY2024: "Chair, President, and Chief Executive Officer"); background partly verified (C02, C03)
   protagonist_name: "David A. Ricks"
-  protagonist_title: "Chair and Chief Executive Officer"   # provisional; confirm exact title as of the decision date
+  protagonist_title: "Chair and Chief Executive Officer"   # A5 (2026-01-12): "chair and CEO of Lilly"; 10-K adds "President"
 
-  # PROVISIONAL — name and title unverified (verification-matrix C04)
+  # Title VERIFIED (10-K FY2024; A3). Role in the initiative only PARTIAL (C05); see also Thomas Fuchs, SVP & chief AI officer
   supporting_executive_name: "Diogo Rau"
-  supporting_executive_title: "Chief Information and Digital Officer"   # provisional; confirm exact title
+  supporting_executive_title: "Executive Vice President and Chief Information and Digital Officer"
 
-  # PROVISIONAL — case-construction choice; needs a dated, sourced event to anchor it (C08)
+  # Anchored by A5 (joint release dated 2026-01-12, verified; matrix C10)
   decision_point: "2026-01-12"
 
+  # Reframed 2026-12-14 (decision-log D16/D17). The partnership was already announced on
+  # the decision date (A5, verified); the case is about implementation, governance and
+  # scaling. WORKING DRAFT. The student approves the final wording.
   central_question: >-
-    How should Eli Lilly scale AI-enabled drug discovery while balancing scientific
-    reliability, capital investment, proprietary data protection, competitive advantage,
-    and technology partner dependency?
+    With the NVIDIA co-innovation lab announced on January 12, 2026, how should David Ricks
+    implement, govern and scale Lilly's AI transformation: pacing capital across an owned
+    supercomputer still under construction, an "up to $1 billion" joint lab and the TuneLab
+    platform; setting Lilly's own scientific-validation bar for discovery AI that FDA's draft
+    guidance does not cover; governing partner data and model rights in a federated system
+    whose security has not been independently demonstrated; and managing dependence on
+    NVIDIA across hardware, software and the federated stack?
+  # Previous version (2026-12-13): "How should Eli Lilly scale AI-enabled drug discovery while
+  # balancing scientific reliability, capital investment, proprietary data protection,
+  # competitive advantage, and technology partner dependency?"
 
   case_type: "business"
 

@@ -11,8 +11,8 @@ Every company-specific claim the case may rely on, with **what kind of claim it 
 A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
-**Last updated**: 2026-12-13 (setup; no research performed yet)
-**Summary**: 14 claims · 0 VERIFIED · 0 PARTIAL · 0 CONTRADICTED · 14 UNVERIFIED
+**Last updated**: 2026-12-14 (source-level verification)
+**Summary** (computed): 22 claims · PARTIAL 5 · SUPPORTED 2 · VERIFIED 15
 
 ---
 
@@ -49,6 +49,7 @@ contradicts keeps its classification. Do not merge the two columns.
 | SOURCE-LOCATED | A candidate source has been identified but not yet read against the claim |
 | VERIFIED | The claim matches a registered source. Record the source ID, the locator (page, section, timestamp), and who checked it. |
 | PARTIAL | Part of the claim is supported; the rest is unsupported or needs rewording |
+| SUPPORTED | For FRAMING claims, or claims of absence ("not yet operational"): the evidence supports the claim, but it cannot be verified in the strict sense. It remains a judgment |
 | CONTRADICTED | A source says otherwise. Keep the row and log the event in `ai-error-log.md` if an AI originated the claim. |
 | REMOVED | Dropped from the case. Keep the row, with the reason. |
 
@@ -61,22 +62,30 @@ MECHANISM claims, record which of these was verified.
 
 ## Matrix
 
-| ID | Claim (as currently held) | Class | Origin | Status | Source needed | Source found (ID + locator) | Checked by / date | Notes |
-|----|---------------------------|-------|--------|--------|---------------|-----------------------------|-------------------|-------|
-| C01 | The company's legal name is "Eli Lilly and Company" | IDENTITY | BRIEF | UNVERIFIED | 10-K cover page (SEC EDGAR) | — | — | Low risk, but confirm it anyway; the cover page is quick to check |
-| C02 | David A. Ricks was Lilly's Chair and Chief Executive Officer on 2026-01-12 | ROLE | BRIEF | UNVERIFIED | 2025 or 2026 proxy statement or 10-K executive officers list; dated press release | — | — | Confirm the exact title wording **as of the decision date**, not today |
-| C03 | Ricks' background and credentials (career path, tenure as CEO) | BIO | — (not yet stated) | UNVERIFIED | Lilly leadership bio plus an independent profile | — | — | Required by assignment §2.3.1(1). No content held yet; do not draft from memory |
-| C04 | Diogo Rau's title is (Executive Vice President and) Chief Information and Digital Officer | ROLE | BRIEF; CLAUDE-GK concurs | UNVERIFIED | Lilly leadership page; proxy; dated release naming him | — | — | Claude's agreement is not evidence. Confirm the exact title and the date he held it |
-| C05 | Rau has operational responsibility for the AI initiative (TuneLab and/or computing infrastructure) | ATTRIBUTION | BRIEF | UNVERIFIED | A primary source naming Rau in connection with TuneLab or the infrastructure, ideally quoting him | — | — | If no source ties him to the initiative, rethink the supporting role |
-| C06 | "TuneLab" is a Lilly AI/ML drug-discovery platform that offers Lilly-trained models to outside (biotech) companies | EXISTENCE | BRIEF; CLAUDE-GK (launch around Sept 2025) | UNVERIFIED | Lilly announcement of TuneLab plus independent trade-press coverage | — | — | The launch date and the description of who may use it are both unverified |
-| C07 | TuneLab protects participants' proprietary data (CLAUDE-GK: by a federated-learning design) | MECHANISM | CLAUDE-GK | UNVERIFIED | TuneLab technical description; independent technical coverage | — | — | Central to the "proprietary data protection" tension. **High fabrication risk.** Do not describe the mechanism until it is sourced |
-| C08 | Lilly has built large-scale AI computing infrastructure on NVIDIA hardware (CLAUDE-GK: a supercomputer or "AI factory" announced around Oct 2025) | EXISTENCE | BRIEF; CLAUDE-GK | UNVERIFIED | Lilly and/or NVIDIA announcement; independent coverage | — | — | Hardware type, scale, ownership, and date are all unverified. No figures recorded on purpose |
-| C09 | A Lilly–NVIDIA "co-innovation laboratory" exists | EXISTENCE | BRIEF | UNVERIFIED | Joint announcement (Lilly IR or NVIDIA newsroom); independent coverage | — | — | Confirm the official name of the lab |
-| C10 | The co-innovation lab was announced on or around 2026-01-12 | DATE | BRIEF; CLAUDE-GK (around J.P. Morgan Healthcare Conference week) | UNVERIFIED | Dated primary announcement | — | — | C12 depends on this |
-| C11 | Co-innovation lab terms: investment amount, duration, location, staffing | QUANT | — (none recorded) | UNVERIFIED | Primary announcement; filings if material | — | — | **No figure is recorded on purpose.** Do not draft any number until it is sourced |
-| C12 | 2026-01-12 is a defensible decision moment for the case | FRAMING | BRIEF | UNVERIFIED | C10 verified, plus evidence of an open choice facing Ricks at that point | — | — | Author's judgment, once evidence is in. Could move if the sources point to a different moment |
-| C13 | The five tensions in the central question (scientific reliability, capital investment, data protection, competitive advantage, partner dependency) are each supported by sources | FRAMING | BRIEF | UNVERIFIED | At least one source per tension; at least one INDEPENDENT or skeptical voice on AI drug-discovery reliability | — | — | Risk: a tension that only the brief asserts. Track each in `gap-tracker.md` G09–G12 |
-| C14 | Enough public information exists (assignment §1.4(4): at least 5–6 substantive sources; §3.2.2: at least 6 cited) | ELIGIBILITY | BRIEF | UNVERIFIED | Six or more registered, substantive sources across the four assignment categories | — | — | Settled by `/assess-sources`, not by expectation |
+| ID | Claim (as currently held) | Class | Origin | Status | Source found (ID + locator) | Checked by / date | Notes |
+|----|---------------------------|-------|--------|--------|-----------------------------|-------------------|-------|
+| C01 | The company's legal name is "Eli Lilly and Company" | IDENTITY | BRIEF | VERIFIED | A12 cover; A1 "Eli Lilly and Company (NYSE: LLY)" | Claude Code 2026-12-14 | — |
+| C02 | David A. Ricks was Lilly's Chair and CEO on 2026-01-12 | ROLE | BRIEF | VERIFIED | A12: "Chair, President, and Chief Executive Officer (CEO) (since 2017)"; A5 (2026-01-12): "chair and CEO of Lilly" | Claude Code 2026-12-14 | The 10-K adds "President". Use the 10-K form for formal titles |
+| C03 | Ricks's background and credentials | BIO | SOURCE | PARTIAL | A12: 28 years at Lilly; former SVP & president, Lilly Bio-Medicines; CEO since 2017. A11: "I started my career at IBM" | Claude Code 2026-12-14 | Education and an independent profile still missing (G04) |
+| C04 | Diogo Rau is EVP and Chief Information and Digital Officer | ROLE | BRIEF; CLAUDE-GK | VERIFIED | A12: "Executive Vice President and Chief Information and Digital Officer (since 2021)"; A3 (Oct 2025) same title | Claude Code 2026-12-14 | Background: Apple 2011–2021; former McKinsey partner (A12). Note this relationship for A7 |
+| C05 | Rau has operational responsibility for the AI initiative | ATTRIBUTION | BRIEF | PARTIAL | A3: Rau quoted as spokesman on the supercomputer ("decades of data") | Claude Code 2026-12-14 | A3 also quotes **Thomas Fuchs, SVP & chief AI officer**. Responsibility may sit with Fuchs as much as Rau; consider him for the case |
+| C06 | TuneLab is a Lilly AI/ML platform giving biotechs access to Lilly-trained models; launched 2025-09-09 | EXISTENCE | BRIEF; CLAUDE-GK | VERIFIED (that it was announced and is operating) | A1 (2025-09-09); A2 "Now live"; A16 "about a dozen startups have joined" | Claude Code 2026-12-14 | Usefulness is not verified (no benchmarks). Membership figure is Lilly-sourced |
+| C07 | TuneLab protects participants' proprietary data by federated learning | MECHANISM | CLAUDE-GK | PARTIAL: architecture CORROBORATED; security UNVERIFIED | A1 "hosted by a third-party and employs federated learning"; A2 Rhino FCP + NVIDIA FLARE; A16 nodes and central server | Claude Code 2026-12-14 | **No audit, threat model, or test found.** The case may say Lilly *describes* it as privacy-preserving, not that it *is* secure |
+| C08 | Lilly is building large-scale AI compute on NVIDIA hardware | EXISTENCE | BRIEF; CLAUDE-GK | VERIFIED (that it was announced) | A3 (2025-10-28): "is building"; "more than 1,000 B300 GPUs"; owned and operated by Lilly | Claude Code 2026-12-14 | **Not shown to be operational on 2026-01-12** (C17). No cost disclosed |
+| C09 | A Lilly–NVIDIA co-innovation lab exists | EXISTENCE | BRIEF | VERIFIED (that it was announced) | A5: "first-of-its-kind AI co-innovation lab" | Claude Code 2026-12-14 | Announced the same day. Not operating on the decision date |
+| C10 | The co-innovation lab was announced on 2026-01-12 | DATE | BRIEF; CLAUDE-GK | VERIFIED | A5 dated "January 12, 2026", "J.P. Morgan Healthcare Conference" | Claude Code 2026-12-14 | — |
+| C11 | Lab terms: amount, duration, location, staffing | QUANT | SOURCE | PARTIAL | A5: "up to $1 billion in talent, infrastructure and compute over five years"; "San Francisco Bay Area"; "expected to begin in South San Francisco early this year" | Claude Code 2026-12-14 | The split between Lilly and NVIDIA, cash vs. in-kind, and staffing are **not disclosed**. Reported conflicts (A19, A20) **unverified**: sources not retrieved |
+| C12 | 2026-01-12 is a defensible decision moment | FRAMING | BRIEF | SUPPORTED (author's judgment) | C10 verified; reframed per D16: implementation, governance and scaling, not whether to announce | Student decision | Do not invent an undocumented go/no-go decision |
+| C13 | Each of the five tensions has source support | FRAMING | BRIEF | PARTIAL | Reliability: A22, A24, A10, A11. Capital: A5, A12, Q3. Data protection: A1, A2, A16, A23. Competitive advantage: A18 (unchecked), B1. Partner dependency: A2, A3, A5 (NVIDIA at several layers) | Claude Code 2026-12-14 | Partner dependency rests on stack facts, not on any outside analysis (G10). Competitive advantage is thin (G12) |
+| C14 | Enough public information (6+ substantive sources) | ELIGIBILITY | BRIEF | VERIFIED | 14 sources retrieved and checked across all four assignment categories | Claude Code 2026-12-14 | Quantity is met; independence is weaker (source-assessment.md) |
+| C15 | TuneLab's "over $1 billion" is the estimated historical cost of the data, not spending on the platform | QUANT | SOURCE | VERIFIED | A1: "proprietary data obtained at a cost of over $1 billion" | Claude Code 2026-12-14 | Lilly's own estimate, not independently checked. **Never add it to the lab's $1B ceiling** |
+| C16 | Lilly FY2024: revenue $45,042.7M; R&D $10,990.6M; net income $10,590.0M | QUANT | SOURCE | VERIFIED | A12 via SEC XBRL (accn 0000059478-25-000067) + MD&A text for revenue | Claude Code 2026-12-14 | Acquired IPR&D ($3,280M per bibliography) and capex **UNVERIFIED** |
+| C17 | On 2026-01-12 the supercomputer was not yet confirmed operational | DATE | SOURCE | SUPPORTED (no contrary pre-decision evidence) | A3 "is building"; A10 (ASR) "should be done by the end of the year" | Claude Code 2026-12-14 | The Feb 2026 go-live is hindsight. The case should say "under construction / expected" |
+| C18 | AI-discovered molecules: Phase I 21/24 successful; Phase II 4/10 (as of Dec 2023) | QUANT | SOURCE | VERIFIED | A22 text | Claude Code 2026-12-14 | Authors call it "preliminary"; BCG authors (INTERESTED) |
+| C19 | FDA's Jan 2025 draft AI guidance does not cover AI used in drug discovery | EXISTENCE | SOURCE | VERIFIED | A13: "This guidance does not address the use of AI models (1) in drug discovery…" | Claude Code 2026-12-14 | Lilly sets its own validation bar for discovery AI |
+| C20 | Federated learning across 10 pharma partners produced modest gains on an audited platform (MELLODDY) | MECHANISM | SOURCE | VERIFIED | A23 | Claude Code 2026-12-14 | Evidence of feasibility elsewhere. Says nothing about TuneLab's security |
+| C21 | Ricks publicly said AI science is at an early stage ("early innings… We don't have big breakthroughs") | ATTRIBUTION | SOURCE | VERIFIED (publisher transcript) | A11 | Claude Code 2026-12-14 | Not checked against audio. Quote exactly, disfluencies included, or paraphrase |
+| C22 | Q3 2025: revenue $17,600.8M (+54%); R&D $3,465.7M; FY25 guidance $63.0–63.5B | QUANT | SOURCE | VERIFIED | Q3 8-K Ex. 99.1 tables | Claude Code 2026-12-14 | — |
 
 ---
 
@@ -99,3 +108,4 @@ so they are kept out of the matrix count.
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-13 | Matrix created; C01–C14 entered as UNVERIFIED | Claude Code (setup session) |
+| 2026-12-14 | C01–C14 updated from retrieved sources; C15–C22 added. Statuses SUPPORTED (framing or absence-of-contrary) added | Claude Code |

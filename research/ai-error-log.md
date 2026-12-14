@@ -5,16 +5,17 @@ with how each was caught and what was done about it. This is primary evidence fo
 **Quality Verification** and **Reflection & Learning** sections of the two-page report.
 Per `AGENTS.md`, these are material worth naming, not mistakes to hide.
 
-**Last updated**: 2026-12-13
-**Entries**: 1
+**Last updated**: 2026-12-14
+**Entries**: 10 (E01–E10). E04 is unresolved
 
-## Status as of 2026-12-13
+## Status as of 2026-12-14
 
-**No company-specific AI claim has been checked yet**, so there are no entries about the
-case content. One process error, E01, was caught in Claude's own logging. An empty
-section of this log means nothing has been examined there, not that the AI output is
-clean. The ChatGPT planning output (see `ai-usage-log.md`) has not been compared against any
-source. Its claims sit in `verification-matrix.md` as UNVERIFIED.
+The Perplexity bibliography was checked against retrieved originals for 14 sources
+(`source-verification.md`). **Eight entries (E02–E09) came from that check.** The ChatGPT
+review could not be checked, because no copy of it is in the repository (see
+`ai-usage-log.md`). Sources that were not retrieved (A7, A19, A20, and most of Parts B
+and C) were **not examined**: no entry for them means nothing was looked at, not that
+they are clean.
 
 Excluded from this log: **disagreements between the starter kit and the assignment**
 (the Teaching Note requirement and the default word counts). Those are differences
@@ -46,3 +47,12 @@ STUDENT-KNOWLEDGE · VERIFY-SKILL (a `/verify-*` run) · INDEPENDENT-VERIFIER (a
 | ID | Date found | Tool that erred | Where (file or prompt) | Error type | What the AI said | What the source says (ID + locator) | How caught | Correction made | Matrix ID |
 |----|-----------|-----------------|------------------------|-----------|------------------|-------------------------------------|-----------|-----------------|-----------|
 | E01 | 2026-12-13 | Claude Code (Opus 5.5) | `ai-usage-log.md`, milestone 2 entry | FABRICATION (a count stated from memory) | "22 Perplexity prompts" | `research/research-plan.md` contains 25 prompts (`grep -c '^> **Prompt '`) | SOURCE-CHECK (Claude recounted before committing) | Corrected to 25 before commit | — |
+| E02 | 2026-12-14 | Perplexity | Bibliography A10 (Cheeky Pint) | MISATTRIBUTION | Attributes "AI has not been all that helpful at that step" to Ricks | The co-host (Patrick) says it, summarizing a third party's argument ("his two claims are…"), then asks Ricks whether he agrees. Ricks answers with the "more complete repository of biological knowledge" passage. Machine transcript, around 2:45–3:26 | SOURCE-CHECK | Not used. Notes file flags it; any quote must go to the correct speaker | C13 |
+| E03 | 2026-12-14 | Perplexity | Bibliography A11 (T. Rowe Price) | DISTORTION (unmarked edit inside quotation marks) | "I think it's early innings…"; "investing in this NVIDIA supercomputer to build foundational models for science" | Publisher transcript: "I think we're it's early innings"; "to build, like, foundational models for science". Words removed with no ellipsis or brackets | SOURCE-CHECK | Exact transcript wording recorded in the notes file; use ellipses or brackets if tidied | C13 |
+| E04 | 2026-12-14 | Perplexity (possible) | Bibliography A5, a quote marked "verified in release" | FABRICATION? **UNRESOLVED** | "Combining our volume of data and scientific knowledge…" | NVIDIA newsroom copy: "Combining our **volumes** of data…". Lilly's own copy (the URL Perplexity cited) returned 403, so the copies may differ | SOURCE-CHECK | Use "volumes" (the verified copy) until Lilly's copy is checked. **Student**: open the Lilly IR page in a browser and compare | C02 |
+| E05 | 2026-12-14 | Perplexity | Bibliography A23 (MELLODDY) | DISTORTION | "a median gain of more than 4% in AUC-PR and 2% in R² for most partners" | "for the majority of those partners, they benefitted with a RIPtoP of more than 4% in AUC-PR and 2% in R2". The metric is relative improvement (RIPtoP), stated for the majority of partners, not as a median | SOURCE-CHECK | Use the paper's wording and metric name | C13 |
+| E06 | 2026-12-14 | Perplexity | Bibliography A24 | MISCLASSIFICATION (independence) | "INDEPENDENT"; "the author's affiliation was not captured" | Nature page: author affiliation "Powerhouse Biology, San Carlos, CA, USA". The author recommends functional human data, which is her company's field | SOURCE-CHECK | Registered as INTERESTED | C13 |
+| E07 | 2026-12-14 | Web-search tool (AI result summary) | Search for the A5 lab release | MISATTRIBUTION (link) | Listed an NVIDIA "download_pdf" link under the lab-release title | The PDF is a different release (NVIDIA BioNeMo adoption, which is B1). Caught when the PDF text did not contain the lab announcement | SOURCE-CHECK | Registered as B1; the lab release is taken from the newsroom HTML | C09 |
+| E08 | 2026-12-14 | **Claude Code** | `research/research-plan.md` prompts 3A-1, 3A-2 and 1D-1 | PROCESS (hindsight risk) | Asked for the Q4 2025 earnings release and call (published Feb 2026), and for Ricks's statements "between October 2025 and February 2026", without marking them as post-decision | The decision date is 2026-01-12. Material from Feb 2026 is retrospective and cannot be used in the narrative | Claude, while mapping the bibliography to the plan | Plan coverage file marks these as retrospective; Q3 2025 used instead | C12 |
+| E09 | 2026-12-14 | Perplexity | Bibliography Part E ("How many TuneLab members… Only later figures exist") | UNSUPPORTED (omission) | Says no launch-period membership figure exists | Its own source A16 reports: "about a dozen startups have joined up so far" (attributed to TuneLab head Aliza Apple, Sept 9, 2025) | SOURCE-CHECK | Figure recorded, attributed to Lilly | C06 |
+| E10 | 2026-12-14 | **Claude Code** | `research/research-plan-coverage.md` summary line | FABRICATION (a count stated from memory; **second occurrence after E01**) | "ADDRESSED 10 · ADDRESSED-UNCHECKED 4 · PARTIAL 7" | Counting the table's own rows gives 12 · 3 · 6 (total 25) | SOURCE-CHECK (script count before commit) | Corrected. A third instance the same day: "14 of 16 priority sources retrieved" (actually 13 of 16) in `source-verification.md` and `ai-usage-log.md`, caught by listing the items before commit. **Pattern**: summary counts Claude writes are now computed from lists, never typed | — |

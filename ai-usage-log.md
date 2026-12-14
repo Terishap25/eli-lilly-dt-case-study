@@ -203,3 +203,57 @@ prepare the source-collection research plan. No drafting.
 - **Next**: the student runs Phase 1 prompts (1A–1D) in Perplexity and saves the original
   sources into `sources/`, then Claude runs `/add-sources`. The student reads
   `READING_A_CASE.md`.
+
+---
+
+## Session 2026-12-14, Claude Code (Opus 5.5): research milestone
+
+**Where we left off**: Setup and the research plan were pushed (`8aa26e0`); source collection was next.
+**Plan**: Document the student's Perplexity and ChatGPT research, map it to the plan, retrieve and verify priority sources, register and assess them, reframe the dilemma, commit and push, then stop for approval. **No drafting.**
+
+### Reported by the student (not observed by Claude)
+
+- **Perplexity research**: the student ran comprehensive research in Perplexity, which produced an annotated bibliography: **24 core pre-decision sources (A1–A24), 14 supplementary (B1–B14), and a separate retrospective section** (Part C, 14 entries counted by Claude), plus verification notes (Part D), conflicts and gaps (Part E), and a retrieval priority list (Part F). The bibliography's header says it was prepared December 13, 2026. The prompts used are not in the repository.
+- **ChatGPT independent review**: ChatGPT reviewed the bibliography and ran preliminary source checks; it located the FY2024 10-K IR page. **No copy of ChatGPT's review is in the repository**, so its findings could not be compared with Claude's.
+- The student said the bibliography was saved as `research/perplexity-annotated-bibliography.md`.
+
+### Observed / verified by Claude
+
+- **The markdown file did not exist.** The bibliography was found as a PDF in `~/Downloads/` (saved 2026-12-14 00:02) and copied unchanged to `research/perplexity-annotated-bibliography.pdf`; a pointer note now sits at the `.md` path.
+- **ChatGPT's 10-K identification is correct**: accession 0000059478-25-000067 is the FY2024 10-K, filed 2025-02-19.
+- **Retrieval**: **13 of the 16 priority items** (15 listed sources plus Q3) were retrieved fully or partly, plus one unplanned release (B1), giving 14 sources checked. **Not retrieved (3)**: A7 (McKinsey; timed out), A19 (Reuters; 401), A20 (Fierce; 403).
+  - investor.lilly.com and lilly.gcs-web.com blocked every automated request (403), so A1, A3 and A5 came from syndicated or partner copies.
+  - SEC.gov blocks automated requests without a contact email. **None was sent** (privacy), so the 10-K and Q3 release were read through a web-fetch tool and SEC's XBRL API, and only partially.
+  - **A second attempt at A19/A20 via syndicated copies was refused by Claude Code's permission system as unauthorized access.** It was not attempted again by any other route.
+- **Verification**: see `research/source-verification.md`. Headline findings:
+  - Verified: the lab's "**up to** $1 billion" over five years is a ceiling; TuneLab's "over $1 billion" is the **cost of the data**, not new spending; Ricks's and Rau's titles; A22's 21/24 Phase I and 4/10 Phase II; MELLODDY figures; FY2024 and Q3 2025 financials.
+  - **New**: the FDA draft guidance explicitly excludes AI used "in drug discovery".
+  - **On 2026-01-12** the supercomputer was announced and under construction, not confirmed operational. The lab had just been announced. TuneLab had been operating since Sept 2025 with "about a dozen" startups (Lilly-sourced).
+  - The federated **architecture** is corroborated; **security** is not demonstrated by any source found.
+  - Independent journalism mostly relays Lilly's own facts. The genuinely independent evidence is about the field, not about Lilly.
+
+### Where AI output was wrong (logged in `research/ai-error-log.md`)
+
+| Entry | Tool | What |
+|------|------|------|
+| E02 | Perplexity | Attributed a **co-host's** line ("AI has not been all that helpful at that step") to Ricks |
+| E03 | Perplexity | Silently tidied Ricks quotations (A11) |
+| E04 | Perplexity? | "volume" vs. "volumes" in the A5 Ricks quote. **Unresolved**: the Lilly copy was unreadable |
+| E05 | Perplexity | Misdescribed MELLODDY's metric as a "median gain" |
+| E06 | Perplexity | Labeled an interested author (A24, Powerhouse Biology) as independent |
+| E07 | Web-search tool | Gave a wrong PDF link for the A5 release (it was B1) |
+| E08 | **Claude** | The research plan asked for post-decision (Feb 2026) materials without flagging hindsight |
+| E09 | Perplexity | Said no launch-period TuneLab membership figure exists; its own source A16 gives one |
+| E10 | **Claude** | Typed a wrong summary count again (after E01). Counts are now computed from tables |
+
+**Lesson for the report**: Perplexity's "[VERIFIED]" label on the A5 quote, and its confident attributions on A10, did not survive contact with the source text. The most serious error (E02) is one the kit's quoting rules name explicitly: attributing a venue's words to the subject.
+
+### Process notes
+- `/add-sources` normally asks the author about each file. Here metadata was taken from the sources themselves, because the student asked for an end-to-end run. **Student: spot-check the registry.**
+- Copyright: journalism, vendor and podcast material is committed only as notes with short excerpts; full copies are in git-ignored `sources/_restricted/` (D18).
+- Dilemma reframed per the student's instruction (D16); a draft central question is in `case-config.yaml` for the student to edit (D17).
+
+### Closing summary
+- **Completed**: retrieval, verification, registry (26 core entries: T1 7 / T2 7 / T3 12), assessment (**YELLOW**), all research records updated, milestone commit and push.
+- **Not done**: no drafting (awaiting approval, D20); 7 targeted Perplexity searches and 5 manual retrievals listed in `research/research-plan-coverage.md`.
+- **Next**: student reviews the assessment and decides; student saves A19, A20, A7 and the financial PDFs.
