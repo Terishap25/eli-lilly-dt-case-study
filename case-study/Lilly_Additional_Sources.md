@@ -58,7 +58,7 @@ Text marked ***Author's analysis*** is the compiler's inference, not a finding o
 
 ## 4. Key quotations by theme (Exhibit 2)
 
-**Quotation sources.** Release, filing and article quotations are verbatim from the source text, with titles as printed. No executive interview was checked against audio: [A11] quotations are from T. Rowe Price's published transcript; [A10] quotations are from an unofficial, uncorrected machine transcript of the first four minutes; [A25], an edited transcript, is paraphrased only.
+**Quotation sources.** Release, filing and article quotations are verbatim from the source text, with titles as printed; quotations from [A3] and [A12] come from research-tool excerpts of those documents, whose full texts were not saved. No executive interview was checked against audio: [A11] quotations are from T. Rowe Price's published transcript; [A10] quotations are from an unofficial, uncorrected machine transcript of the first four minutes; [A25], an edited transcript, is paraphrased only.
 
 ### 4.1 Strategy and the promise of AI
 
@@ -366,4 +366,4 @@ Dates are publication dates. "Restricted" means the full text is held locally fo
 
 ---
 
-*AI methodology: the student gathered leads with Perplexity and ChatGPT. Claude Code (Opus 5.5) retrieved, registered and read the sources and compiled this document. Quotations and figures were checked by script against source files by the same session. The student and ChatGPT then reviewed the draft at document level; that review relied on the draft, not on a re-reading of the original sources. No independent verification pass of the sources has yet been run.*
+*AI methodology: the student gathered leads with Perplexity and ChatGPT. Claude Code (Opus 5.5) retrieved, registered and read the sources and compiled this document. Quotations and figures were checked by script against source files by the same session. The student and ChatGPT then reviewed the draft at document level; that review relied on the draft, not on a re-reading of the original sources. Independent AI verification sessions, not human review, then checked the documents against the sources and re-checked the corrections (`research/verification-report-2026-12-14.md`, `research/reverification-report-2026-12-14.md`).*

@@ -24,7 +24,7 @@ Attrition is steep. Historical industry success rates cited in one review were a
 
 The FDA defines **machine learning** as "a set of techniques that can be used to train AI algorithms to improve performance at a task based on data" [A13]. In discovery, such models learn from past experiments to predict properties of untested molecules, as TuneLab's do [A1]. **Generative** models go further and produce new content, here candidate molecular structures *(general background)*. A **foundation model** is the product of an initial, compute-intensive training phase on large datasets, which can then be adapted to narrower tasks through fine-tuning [F01]; NVIDIA and Lilly said they would build such models "for biology and chemistry" [A5].
 
-Property prediction from historical data is already offered commercially, for example through TuneLab [A1]. Faster timelines and higher clinical success are anticipated benefits. Early evidence is promising but limited: most AI-first molecules in the clinic act on "previously established targets" [A24], and the main analysis of their clinical success describes itself as preliminary [A22].
+Property prediction from historical data is already available to outside companies, for example through TuneLab in exchange for their data [A1]. Faster timelines and higher clinical success are anticipated benefits. Early evidence is promising but limited: most AI-first molecules in the clinic act on "previously established targets" [A24], and the main analysis of their clinical success describes itself as preliminary [A22].
 
 ## 4. Federated Learning and Data Privacy
 
@@ -34,9 +34,9 @@ Federated learning reduces exposure; it does not by itself guarantee privacy. Re
 
 ## 5. Accelerated Computing
 
-Training large models requires processors that perform many calculations at once. **Graphics processing units (GPUs)**, originally designed for graphics, do this far faster than general-purpose chips for AI workloads [F13]. France's competition authority called NVIDIA's GPUs, with its **CUDA** programming software, essential for training generative AI, alongside other firms' accelerators, and reported concern about the sector's dependence on CUDA [F01]. Code can increasingly be moved across GPU vendors through portable programming models, though performance is not guaranteed and the cited tests used scientific-computing benchmarks rather than AI workloads [F02].
+Training large models requires processors that perform many calculations at once. **Graphics processing units (GPUs)**, originally designed for graphics, do this far faster than general-purpose chips for AI workloads [F13]. France's competition authority called NVIDIA's GPUs and **CUDA** programming software essential for training generative AI, alongside other firms' accelerators, and reported concern about dependence on CUDA [F01]. Code can increasingly be moved across GPU vendors through portable programming models, though performance is not guaranteed and the cited tests used scientific-computing benchmarks rather than AI workloads [F02].
 
-*(General background.)* Companies can rent cloud capacity, share national facilities or own a system. Lilly chose ownership [A3]. Denmark's Gefion supercomputer, by contrast, is owned and operated by a company funded by the Novo Nordisk Foundation and Denmark's state investment fund, and offered to outside customers; it runs on 1,528 NVIDIA H100 GPUs [F13]. GPU counts across generations are not directly comparable *(general background)*.
+Companies can rent cloud capacity, share national facilities or own a system *(general background)*. Lilly chose ownership [A3]. Denmark's Gefion supercomputer, by contrast, is owned and operated by a company funded by the Novo Nordisk Foundation and Denmark's state investment fund, and offered to outside customers; it runs on 1,528 NVIDIA H100 GPUs [F13]. GPU counts across generations are not directly comparable *(general background)*.
 
 ## 6. Competitive Landscape
 
@@ -51,11 +51,10 @@ No source in this case compares AI spending across pharmaceutical companies.
 
 ## 7. Scientific and Regulatory Validation
 
-*(General background.)* A model's prediction is a hypothesis, not a result. It gains credibility through **prospective testing**: predicting the outcome of experiments not yet run, then running them. The FDA's January 2025 draft guidance sets out a risk-based framework for establishing an AI model's credibility for a defined **context of use**, but it applies to AI that produces information supporting regulatory decisions and states that it "does not address the use of AI models (1) in drug discovery" [A13]. That exclusion does not leave discovery unregulated in effect: any candidate a model helps find must still complete preclinical research, the IND process and clinical trials, and be approved through an NDA, like any other drug (or, for biologics, a BLA) [F14].
+A model's prediction is a hypothesis, not a result; it gains credibility through **prospective testing**, predicting the outcome of experiments not yet run and then running them *(general background)*. The FDA's January 2025 draft guidance sets out a risk-based framework for establishing an AI model's credibility for a defined context of use (the specific role a model plays in a decision), but it applies to AI that produces information supporting regulatory decisions and states that it "does not address the use of AI models (1) in drug discovery" [A13]. That exclusion does not leave discovery unregulated in effect: any candidate a model helps find must still complete preclinical research, the IND process and clinical trials, and be approved through an NDA, like any other drug [F14]; biologics use a BLA *(general background)*.
 
 ## 8. Glossary
 
-- **Agentic AI** *(general background)*: AI systems that plan and carry out multistep tasks with limited human direction.
 - **NDA / BLA**: New Drug Application, which must "demonstrate that a drug is safe and effective for its intended use" [F14]; a Biologics License Application is the counterpart for biologics *(general background)*.
 - **Capitalized cost**: R&D cost including the cost of capital (the return forgone while money is tied up) [F08, F09].
 - **Dry lab / wet lab** *(general background)*: computational research / physical laboratory experiments.
