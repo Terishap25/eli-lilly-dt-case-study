@@ -13,7 +13,7 @@
 
 | Round | Scope | Status |
 |---|---|---|
-| 1 | Financial figures and calculations | In progress: R1-01 to R1-06 human-verified; R1-07 partly; R1-08 to R1-13 awaiting the student's results (screenshots saved) |
+| 1 | Financial figures and calculations | 11 of 13 human-verified (R1-01 to R1-06, R1-08 to R1-12); R1-07 prior range and R1-13 pending at the student's request |
 | 2 | AI investments, NVIDIA partnership, TuneLab, supercomputer | Not started |
 | 3 | Leadership, organizational transformation, executive quotations | Not started |
 | 4 | Scientific evidence, drug-discovery economics, regulatory claims | Not started |
@@ -80,35 +80,35 @@ If either figure were wrong, the strategic question "what sustains growth beyond
 - **Document wording**: "Lilly raised its full-year revenue guidance to $63.0–63.5 billion" (Main Case §2, p. 1). Also "$63.0–63.5 billion, raised from $60.0–62.0 billion" (Additional Sources §5.1, p. 5).
 - **Source**: Q3 release, line 9: "Increased our 2025 full-year revenue guidance to be in the range of $63.0 billion to $63.5 billion". Line 477 gives the prior guidance, "$60.0 to $62.0 billion", and line 478 the new range.
 - **Qualification**: guidance is a FORECAST, not a result. The Additional Sources table labels it that way.
-- **Result (HUMAN-VERIFIED by the student, 2026-12-14, partial)**: ☑ The increased guidance of $63.0 billion to $63.5 billion is confirmed. Evidence: `research/human-verification-evidence/R1_Q3-2025_full-year-guidance.png` and `research/human-verification-evidence/R1_Q3-2025_highlights-guidance-and-Ricks-quote.png`. The student's message was cut off at this item. **The prior range of $60.0–62.0 billion, which appears only in Additional Sources §5.1, is not yet confirmed by the student.**
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14, partial)**: ☑ The increased guidance of $63.0 billion to $63.5 billion is confirmed. Evidence: `research/human-verification-evidence/R1_Q3-2025_full-year-guidance.png` and `research/human-verification-evidence/R1_Q3-2025_highlights-guidance-and-Ricks-quote.png`. The student's message was cut off at this item. **PENDING at the student's request: the prior range of $60.0–62.0 billion, which appears only in Additional Sources §5.1.**
 
 ### R1-08 · Ricks quotation on growth
 - **Document wording**: Ricks attributed the growth to "continued demand for our incretin portfolio." (Main Case §2, p. 1).
 - **Source**: Q3 release, line 14: "Lilly delivered another strong quarter, with 54% revenue growth year-over-year driven by continued demand for our incretin portfolio," said David A. Ricks, Lilly chair and CEO.
 - **Qualification**: this is a quotation from a company press release, so it is the company's own framing.
-- **Result**: ☐ Matches ☐ Does not match. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches exactly in Lilly's original Q3 release. Evidence: `research/human-verification-evidence/R1_Q3-2025_highlights-guidance-and-Ricks-quote.png`.
 
 ### R1-09 · Mounjaro description
 - **Document wording**: "Mounjaro, which Lilly describes as "a GIP/GLP-1 dual receptor agonist,"" (Main Case §2, p. 1).
 - **Source**: Q3 release, line 407: "Lilly's Mounjaro (tirzepatide), a GIP/GLP-1 dual receptor agonist, …"
-- **Result**: ☐ Matches ☐ Does not match. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches exactly. Evidence: `research/human-verification-evidence/R1_Q3-2025_Mounjaro-GIP-GLP-1-description.png`.
 
 ### R1-10 · Mounjaro Q3 revenue
 - **Document wording**: Mounjaro "rose 109% to $6.52 billion" (Main Case §2, p. 1).
 - **Source**: Q3 release, line 391: "worldwide Mounjaro revenue increased 109% to $6.52 billion". The table at line 275 shows Mounjaro $6,515.1 vs $3,112.7, 109%.
-- **Result**: ☐ Matches ☐ Does not match. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches: worldwide Mounjaro revenue of $6,515.1 million, up 109%. Evidence: `research/human-verification-evidence/R1_Q3-2025_selected-revenue-highlights-table.png`.
 
 ### R1-11 · Zepbound Q3 revenue
 - **Document wording**: Zepbound rose "185% to $3.59 billion" (Main Case §2, p. 1).
 - **Source**: the Q3 release's Selected Products table, Zepbound row (around line 292): 3,588.1 vs 1,257.8, 185%. This is **worldwide** revenue.
 - **Watch for this**: the narrative at line 392 gives **U.S.-only** Zepbound revenue, "increased 184% to $3.57 billion". The case uses the worldwide table figure, which is consistent with the worldwide Mounjaro figure and total revenue. Confirm you are comparing like with like.
-- **Result**: ☐ Matches ☐ Does not match. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches: **worldwide** Zepbound revenue of $3,588.1 million, up 185%. Evidence: `research/human-verification-evidence/R1_Q3-2025_selected-revenue-highlights-table.png`.
 
 ### R1-12 · Calculation: tirzepatide share of Q3 revenue
 - **Document wording**: "together they made up 57.4% of the quarter's revenue (author's calculation)" (Main Case §2, p. 1, continuing to p. 2).
 - **Calculation**: (6,515.1 + 3,588.1) ÷ 17,600.8 = 10,103.2 ÷ 17,600.8 = **57.4%**.
 - **Qualification**: this is the author's arithmetic, not a Lilly-reported figure. The same number appears in the two-page report §1.
-- **Result**: ☐ Recomputed and matches ☐ Does not match. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ The student recalculated the combined share and confirmed 57.4%.
 
 ### R1-13 · AI spending not disclosed
 - **Document wording**: "Neither measures Lilly's own AI spending, which its third-quarter results do not break out of research and development [Q3]" (Main Case §2, p. 2). Also "AI spending | Not found in the filings reviewed" (Additional Sources §5.1, p. 5).
@@ -117,6 +117,6 @@ If either figure were wrong, the strategic question "what sustains growth beyond
   - the forward-looking-statements risk list, at line 602.
 - **What to look for**: no AI cost line in the income statement table (lines 616 onward).
 - **Qualification**: this is an absence claim. It means "not found in the sources reviewed", not that no such spending exists. The 10-K was read only in part, so absence there is not established.
-- **Result**: ☐ Confirmed absence in the Q3 release ☐ Found an AI spending figure. Notes:
+- **Result**: ⏳ PENDING at the student's request: the full-release search for AI mentions is not yet done. A screenshot shows one "artificial intelligence" match, in the forward-looking risk list (`research/human-verification-evidence/R1_Q3-2025_forward-looking-AI-risk-mention.png`). The student has not yet reported a full count.
 
 **Round 1 summary.** To be completed after the student records results.
