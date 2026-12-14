@@ -587,3 +587,46 @@ Ten research requirements:
 - **Process note**: after one write, the draft file on disk had been changed by something other than these edits: prose had become bullet lists. The cause was not identified. The sections were rewritten as prose, and a later check found no bullet lists left. A partial edit had also duplicated a phrase; it was fixed in the rewrite. Neither is a factual AI error, so neither is in the error log.
 - **Next step**: student review of Sections 1–2, then Section 3 (leadership and organizational transformation).
 - **Verifier**: author and verifier were the same session.
+
+## Session 2026-12-14, 01:30 EST (start), Claude Code (Opus 5.5): Main Case, Sections 1–2 revision and Section 3
+
+*Time source: Claude Code transcript timestamp of the student's prompt (06:30:33 UTC), converted to EST.*
+
+- **Objectives**: apply the student's revisions to Sections 1–2; attempt verification of the Ricks quotation (VD02) and Zepbound's mechanism (VD22) against primary sources; draft Section 3.
+- **Student decisions**: Sections 1–2 approved conditionally, with a revision list (D38). Section 3 specified: leadership, the CAIO role, structure, talent, cross-functional work, the discovery operating model and accountability; no assumed reporting lines, resistance, governance mechanisms, culture or outcomes.
+- **Tools**: Claude Code (Bash, file tools, Python); two web searches; one attempted HTTP fetch (refused).
+- **Key prompts**: the student's revision list and Section 3 specification (pasted message).
+- **Major actions**:
+  - **Section 1**:
+    - "Every experiment would train the models" removed. The release's continuous learning system is now described as an aim, not a working system.
+    - The closing paragraph now poses the dilemma as questions on capital, build versus partner, reorganization, evidence of value and proprietary data.
+    - 301 words.
+  - **Section 2**:
+    - 57.4% used throughout.
+    - Deloitte's figures labelled as industry-level estimates, not Lilly's returns.
+    - The phrase "the problem AI promises to address" replaced with balanced wording.
+    - Research-process phrases removed ("in the text reviewed", "the sources reviewed", "the filings reviewed").
+    - The earnings-call sentence now states only what the transcript records.
+    - 337 words.
+  - **Section 3 drafted**: 335 words. Executive roles from A12, A1 and A26. Fuchs's account from A25 is paraphrased, because that source is EDITED, and is labelled as management's description. Gaps are framed as management questions in a labelled author's analysis.
+  - **Verification attempts**:
+    - Web searches located candidate pages: Lilly's own copy of the Jan 12 release, the FDA's 2023 Zepbound approval release, and Lilly's Zepbound approval release.
+    - A curl fetch of those pages was **refused by the Claude Code permission system**. It was not retried by any other route. The search-result summaries were not used as evidence.
+    - VD02 and VD22 stay open.
+- **Useful outputs**: revised §§1–2; new §3; matrix C34–C37; VD24–VD25.
+- **Corrections**:
+  - A draft sentence said Lilly's financial statements report R&D "as a single expense line". That is inaccurate: acquired IPR&D is a separate line. Caught before commit and reworded to rest on the Q3 release only (C37). Not logged as an AI error because it never left the working draft. The student may choose to log it.
+  - A recheck of "AI did not come up" in the Q3 call transcript found four "AI" strings. All four were page navigation, an advertisement or the publisher's disclaimer, not the call. The absence finding stands (C30).
+- **Verification activities** (same session):
+  - 15 quoted spans in §§1–3 traced to source files: all matched.
+  - 57.4% recomputed.
+  - Word counts by script.
+  - Zero bullet lists in the document.
+  - YAML parsed: 25 items.
+  - Matrix status counts recomputed: 37 claims.
+- **Next steps**:
+  - Student review of §§1–3.
+  - To close VD02 and VD22, the student saves Lilly's Jan 12 release and an FDA or Lilly Zepbound page into `sources/`, or allows the fetch.
+  - Then Section 4.
+- **Verifier**: author and verifier were the same session.
+
