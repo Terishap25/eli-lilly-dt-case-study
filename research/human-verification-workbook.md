@@ -13,7 +13,7 @@
 
 | Round | Scope | Status |
 |---|---|---|
-| 1 | Financial figures and calculations | Prepared; awaiting student |
+| 1 | Financial figures and calculations | In progress: R1-01 to R1-04 human-verified; R1-05 to R1-13 pending |
 | 2 | AI investments, NVIDIA partnership, TuneLab, supercomputer | Not started |
 | 3 | Leadership, organizational transformation, executive quotations | Not started |
 | 4 | Scientific evidence, drug-discovery economics, regulatory claims | Not started |
@@ -43,26 +43,26 @@ If either figure were wrong, the strategic question "what sustains growth beyond
 - **Expected source figure**: 45,042.7 for 2024 and 34,124.1 for 2023, in $ millions.
 - **Calculation**: $45,042.7 million rounds to $45.04 billion.
 - **Qualification**: these are audited company figures; the source is labelled COMPANY.
-- **Result**: ☐ Matches ☐ Does not match ☐ Could not check. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches. The student opened the original 10-K on SEC.gov, Item 8, Consolidated Statements of Operations, and confirmed revenue of 45,042.7 (2024) and 34,124.1 (2023). Evidence: `research/human-verification-evidence/R1_10-K-FY2024_Item8-consolidated-statements-of-operations.png` (student's screenshot of the SEC.gov filing).
 
 ### R1-02 · 2024 net income
 - **Document wording**: "net income of $10.59 billion" (Main Case §2, p. 1). Also "$10,590.0 million" (Additional Sources §5.1, p. 4).
 - **Source**: A12 10-K, Consolidated Statements of Operations, "Net income".
 - **Expected source figure**: 10,590.0.
-- **Result**: ☐ Matches ☐ Does not match ☐ Could not check. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches. 2024 net income of 10,590.0 confirmed in Item 8. Evidence: `research/human-verification-evidence/R1_10-K-FY2024_Item8-consolidated-statements-of-operations.png` (student's screenshot of the SEC.gov filing).
 
 ### R1-03 · 2024 R&D expense
 - **Document wording**: "research and development expense of $10.99 billion, excluding acquired in-process R&D" (Main Case §2, p. 1). Also "$10,990.6 million (2023: $9,313.4 million)" (Additional Sources §5.1, p. 4).
 - **Source**: A12 10-K, Consolidated Statements of Operations. "Research and development" is a separate line from "Acquired in-process research and development".
 - **Expected source figure**: 10,990.6 for 2024 and 9,313.4 for 2023.
 - **Qualification**: the separate acquired-IPR&D line is why the case says "excluding". An earlier AI draft wrongly said R&D was a single line; that is error E31. The acquired-IPR&D amount itself was **not verified** and is not used in the case.
-- **Result**: ☐ Matches ☐ Does not match ☐ Could not check. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Matches. R&D of 10,990.6 (2024) and 9,313.4 (2023) confirmed, and "Acquired in-process research and development" confirmed as a separate line. The student's screenshots show acquired IPR&D of 3,280.4 (2024); the case does not use that figure. Evidence: `research/human-verification-evidence/R1_10-K-FY2024_Item8-consolidated-statements-of-operations.png` (student's screenshot of the SEC.gov filing); also `R1_10-K-FY2024_MDA-gross-margin-costs-expenses.png` (MD&A table).
 
 ### R1-04 · Calculation: R&D as a share of revenue, 2024
 - **Document wording**: "R&D was about 24.4% of revenue (author's calculation)" (Main Case §2, p. 1).
 - **Calculation**: 10,990.6 ÷ 45,042.7 = 0.2440, or **24.4%**. Recomputed by script, and correct if R1-01 and R1-03 match.
 - **Qualification**: this excludes acquired IPR&D. Including it would give a higher share.
-- **Result**: ☐ Recomputed and matches ☐ Does not match. Notes:
+- **Result (HUMAN-VERIFIED by the student, 2026-12-14)**: ☑ Recomputed independently: 24.4% after rounding.
 
 ### R1-05 · Q3 2025 revenue and growth
 - **Document wording**: "In the third quarter of 2025, revenue rose 54% to $17.60 billion" (Main Case §2, p. 1). Also "$17,600.8 million, +54% year on year" (Additional Sources §5.1, p. 4).
