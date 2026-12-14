@@ -14,7 +14,7 @@
 | Round | Scope | Status |
 |---|---|---|
 | 1 | Financial figures and calculations | 11 of 13 human-verified (R1-01 to R1-06, R1-08 to R1-12); R1-07 prior range and R1-13 pending at the student's request |
-| 2 | AI investments, NVIDIA partnership, TuneLab, supercomputer | Not started |
+| 2 | AI investments, NVIDIA partnership, TuneLab, supercomputer | Prepared (32 checks in 7 source groups); awaiting student |
 | 3 | Leadership, organizational transformation, executive quotations | Not started |
 | 4 | Scientific evidence, drug-discovery economics, regulatory claims | Not started |
 | 5 | Source independence, bias, missing evidence, strategic interpretations | Not started |
@@ -120,3 +120,155 @@ If either figure were wrong, the strategic question "what sustains growth beyond
 - **Result**: ⏳ PENDING at the student's request: the full-release search for AI mentions is not yet done. A screenshot shows one "artificial intelligence" match, in the forward-looking risk list (`research/human-verification-evidence/R1_Q3-2025_forward-looking-AI-risk-mention.png`). The student has not yet reported a full count.
 
 **Round 1 summary.** To be completed after the student records results.
+
+---
+
+## Round 2: AI investments, the NVIDIA partnership, TuneLab and the supercomputer
+
+**Why this round matters.** Almost everything here is a company describing its own plans. The case's discipline is to keep three things apart:
+- what was **announced**: the lab, its "up to $1 billion", the supercomputer "is building";
+- what is **claimed**: "over $1 billion" of data, "hundreds of thousands" of molecules, privacy without "exposing" data;
+- what was **demonstrated**: nothing yet, publicly.
+
+When you check a passage, look at the verb as well as the number. "Is building", "expected to begin" and "up to" are not "built", "began" and "spent". The biggest error the independent AI check found was here. An earlier draft said the supercomputer "had not been reported as operational", but NVIDIA's same-day release (B1) says the lab "follows the buildout" (error E32, fixed).
+
+**How to work.** Each group below is one source. Open it once, run the searches, take the screenshots listed, then tell me your result for each check ID.
+- Use the **original link** where it opens.
+- If it does not open, use the repository copy and tell me you did, so I record which version you checked.
+- Line numbers refer to the repository copy.
+- "Search" means Ctrl/Cmd+F.
+- Apostrophes in the sources are often curly (’). If a search fails, search a shorter phrase without the apostrophe.
+
+### Group A: NVIDIA–Lilly joint release, January 12, 2026 [A5]
+
+**Where to read it:**
+- Original: https://nvidianews.nvidia.com/news/nvidia-and-lilly-announce-co-innovation-lab-to-reinvent-drug-discovery-in-the-age-of-ai
+- Lilly's copy: https://investor.lilly.com/news-releases/news-release-details/nvidia-and-lilly-announce-co-innovation-ai-lab-reinvent-drug. This was blocked to automated retrieval and **never read by Claude**. If it opens for you, it is worth a screenshot (see R2-07).
+- Repository copy: `sources/news/2026-01-12_NVIDIA-Lilly_co-innovation-lab-release.md`
+
+**Screenshots to take:**
+- the opening paragraph with "up to $1 billion";
+- Ricks's quotation;
+- the paragraph with "expected to begin in South San Francisco".
+
+| ID | Case wording (document, section, PDF page) | Search the release for | Expected (line) | Result |
+|---|---|---|---|---|
+| R2-01 | "a first-of-its-kind AI co-innovation lab" … backed by up to $1 billion "in talent, infrastructure and compute over five years" (Main Case §1, p. 1); AS §4.3 quotation and §5.1 row (pp. 3, 5) | `first-of-its-kind`; `infrastructure and compute` | Lines 20–21: "The two companies will invest up to $1 billion in talent, infrastructure and compute over five years" | ☐ |
+| R2-02 | "continuous learning system" … "continuously inform and improve one another" (MC §1, p. 1) | `continuous learning` | Line 25 | ☐ |
+| R2-03 | "co-locate Lilly domain experts in biology, science and medicine with top AI model builders and engineers from NVIDIA" … "to support biologists and chemists" (MC §3, p. 2) | `co-locate`; `biologists and chemists` | Lines 22, 25 | ☐ |
+| R2-04 | "next-generation foundation and frontier models for biology and chemistry" on BioNeMo; it "expands on Lilly's previously announced AI supercomputer" (MC §4, p. 3); "for biology and chemistry" (Supplement §3, p. 2) | `frontier models`; `previously announced` | Lines 26–27 | ☐ |
+| R2-05 | TuneLab would add NVIDIA's Clara models "as part of a future workflow offering"; partners would "explore opportunities" (MC §4, p. 3) | `future workflow`; `explore opportunities` | Lines 29, 32 | ☐ |
+| R2-06 | Work "expected to begin in South San Francisco early this year" (MC §4 p. 3; §7 p. 5) | `South San Francisco` | Line 34. **This is a plan, not a start** | ☐ |
+| R2-07 | Ricks quotation, AS §4.1 (p. 2): "Combining our volumes of data and scientific knowledge … neither company could achieve alone." The Main Case §1 **paraphrases** it | `volumes of data` | Line 24 (NVIDIA's copy). **If Lilly's copy opens**, check whether it says "volumes" or "volume". ChatGPT reported "volume" (VD02, never checked). Record what each copy says | ☐ |
+| R2-08 | Absence: the release does not say how the $1 billion is split, who owns models or discoveries, or how success is judged (MC §1 p. 1; §5; §6) | `split`, `own`, `ownership`, `intellectual property`, `milestone` | No statement of split, ownership or success measures expected | ☐ |
+
+### Group B: NVIDIA BioNeMo release, January 12, 2026 [B1]
+
+**Where to read it:**
+- Original: https://nvidianews.nvidia.com/news/nvidia-bionemo-platform-adopted-by-life-sciences-leaders-to-accelerate-ai-driven-drug-discovery
+- Repository PDF: `sources/news/2026-01-12_NVIDIA_BioNeMo-adoption-release_B1.pdf`
+
+**Screenshots to take:**
+- the "follows the buildout … existing footprint" paragraph;
+- the opening, with "an open development platform" and Thermo Fisher.
+
+| ID | Case wording | Search for | Expected | Result |
+|---|---|---|---|---|
+| R2-09 | NVIDIA described the lab as following "the buildout" of Lilly's supercomputer, **without saying when it entered service** (MC §7, p. 5); "existing footprint" (AS §7.3, p. 7) | `buildout`; `existing footprint` | "Standing up this co-innovation lab follows the buildout of Lilly's NVIDIA DGX SuperPOD™ and AI factory, the most powerful in biopharma. The new initiative expands beyond this existing footprint …" Also confirm that **no date** is given for when it began operating | ☐ |
+| R2-10 | NVIDIA "also announced a collaboration with Thermo Fisher" and describes BioNeMo as "an open development platform" (MC §5, p. 4; Supplement §6) | `Thermo Fisher`; `open development platform` | Both near the top of the release | ☐ |
+
+**Why it matters:** B1 is an **interested** source, because NVIDIA sells the hardware. It is the only pre-cutoff source suggesting the supercomputer was built, and it gives no date. The case therefore says neither "operational" nor "not operational".
+
+### Group C: Lilly TuneLab launch release, September 9, 2025 [A1]
+
+**Where to read it:**
+- Original: https://investor.lilly.com/news-releases/news-release-details/lilly-launches-tunelab-platform-give-biotechnology-companies. This is one of the six URLs that refused automated checks.
+- Repository copy: `sources/news/2025-09-09_Lilly-PRN_TuneLab-launch-release.md`, a syndicated PR Newswire text.
+
+**Screenshots to take:**
+- the headline with "over $1 billion";
+- the paragraph with "hundreds of thousands of unique molecules" and "In return for access".
+
+| ID | Case wording | Search for | Expected (line) | Result |
+|---|---|---|---|---|
+| R2-11 | TuneLab's "over $1 billion" is Lilly's estimate of what it historically cost to generate the data (MC §2 p. 2; AS §5.1 p. 5, §6) | `over $1 billion` | Headline and line 13. Check that it describes **research investment behind the data**, not new AI spending | ☐ |
+| R2-12 | Models trained on Lilly's drug disposition, safety and preclinical data, "representing experimental data obtained with hundreds of thousands of unique molecules" (MC §4, p. 3; AS §5.1) | `hundreds of thousands` | Line 15 | ☐ |
+| R2-13 | "In return for access, selected biotech partners contribute training data" (MC §4; AS §4.4) | `In return for access` | Line 15 | ☐ |
+| R2-14 | Hosted by a third party; federated learning; biotechs use models "without directly exposing their proprietary data or Lilly's" (MC §4, p. 3) | `hosted`; `federated`; `without directly exposing` | Line 15. **This is Lilly's description, not a tested result.** No security test was found (AS §2) | ☐ |
+| R2-15 | TuneLab sits within Lilly Catalyze360 (MC §4); research led by Daniel Skovronsky, chief scientific officer and president of Lilly Research Laboratories (MC §3) | `Catalyze360`; `Skovronsky` | Lines 14, 16–17 | ☐ |
+
+### Group D: Lilly supercomputer release, October 28, 2025 [A3]
+
+**Where to read it:**
+- Original: https://www.prnewswire.com/news-releases/lilly-partners-with-nvidia-to-build-the-industrys-most-powerful-ai-supercomputer-supercharging-medicine-discovery-and-delivery-for-patients-302597285.html
+- Lilly's own copy is listed in the Q3 release as an "announcement" link.
+- **Limitation**: the repository holds **excerpts only** (`sources/news/2025-10-28_Lilly-PRN_AI-supercomputer-release_NOTES.md`), read through a tool that capped quotations at 125 characters. The case discloses this. **Your check against the full original release is the first complete reading of A3 in this project**, which makes these screenshots valuable.
+
+**Screenshots to take:**
+- the headline and opening paragraph;
+- the Rau and Fuchs quotations.
+
+| ID | Case wording | Search for | Expected (excerpt line) | Result |
+|---|---|---|---|---|
+| R2-16 | Lilly said it "is building" a supercomputer "powered by more than 1,000 B300 GPUs" (MC §4, p. 3; AS §4.3, §5.1) | `is building`; `B300` | Lines 12, 14. Check the tense: **building**, not built | ☐ |
+| R2-17 | "the most powerful supercomputer owned and operated by a pharmaceutical company" (MC §1, p. 1; AS §4.3) | `owned and operated` | Line 12. This is the company's claim; no independent benchmark was found | ☐ |
+| R2-18 | Some proprietary models would be offered through TuneLab (MC §4, p. 3) | `TuneLab` | Line 16 | ☐ |
+| R2-19 | Fuchs: "Lilly is shifting from using AI as a tool to embracing it as a scientific collaborator" (AS §4.1) | `scientific collaborator` | Line 22 | ☐ |
+| R2-20 | Rau: "As a 150-year-old medicine company, one of our most powerful assets is decades of data." (AS §4.4) | `decades of data` | Line 18 | ☐ |
+| R2-21 | Absence: no cost and no completion date stated (AS §5.1, p. 5) | `cost`, `$`, `complete`, `operational`, `2026` | None expected | ☐ |
+| R2-22 | "developed in partnership with NVIDIA [Q3]" (MC §4, p. 3) | In the **Q3 release** you already checked, search `supercomputer` | Q3 release line 416, announcement title: "Lilly partners with NVIDIA to build the industry's most powerful AI supercomputer …" | ☐ |
+
+### Group E: BioPharma Dive, "Lilly to give biotech startups access to AI tools," September 9, 2025 [A16]
+
+**Where to read it:**
+- Original: https://www.biopharmadive.com/news/eli-lilly-biotech-ai-tunelab-drug-discovery-startups/759630/
+- The full text is held locally but not committed, for copyright reasons: `sources/_restricted/2025-09-09_BioPharmaDive_TuneLab.txt`.
+
+**Screenshot to take:** the paragraph with "about a dozen" and Aliza Apple.
+
+| ID | Case wording | Search for | Expected (line) | Result |
+|---|---|---|---|---|
+| R2-23 | Lilly's head of TuneLab said about a dozen start-ups had joined (MC §4; AS §5.1, attributed to Aliza Apple); some, such as Insitro, joined (Supplement §6) | `dozen`; `Insitro` | Line 47 | ☐ |
+| R2-24 | "In return, Lilly can refine its AI models and use data contributed by participating companies," (MC §5; AS §4.4) | `refine its AI models` | Line 46. These are the reporter's words, so the case attributes them to BioPharma Dive | ☐ |
+| R2-25 | Models trained on each participant's local data; updates shared with a central server (MC §4; Supplement §4) | `central server` | Line 51 | ☐ |
+| R2-26 | Several AI-discovered drugs had entered clinical testing; one of the first to report results had fallen short of expectations (MC §5, p. 3; AS §4.2, p. 2) | `fell short` | Line 53, which names Recursion | ☐ |
+
+### Group F: Rhino Federated Computing blog, September 9, 2025 [A2]
+
+**Where to read it:**
+- Original: https://www.rhinofcp.com/blog/federated-computing-provides-decentralized-intelligence-for-drug-development-at-scale
+- Restricted local copy: `sources/_restricted/2025-09-09_Rhino_TuneLab-blog.txt`
+
+**Screenshot to take:** the paragraph with 16 models and FLARE.
+
+| ID | Case wording | Search for | Expected (line) | Result |
+|---|---|---|---|---|
+| R2-27 | The platform launched with 16 models on a backend that deploys NVIDIA's FLARE software (MC §4; AS §5.1) | `16`; `FLARE` | Lines 11, 15. The source is an **interested vendor** | ☐ |
+| R2-28 | "Lilly TuneLab™ is Eli Lilly's new Federated AI program that lets biotechs securely run inference and fine-tune Lilly models on their own data - without moving data or IP." (AS §4.4) | `Federated AI program` | Line 11. "Securely" is the vendor's word | ☐ |
+
+### Group G: Ricks on *Cheeky Pint*, published November 11, 2025 [A10]: optional, but the strongest check available
+
+**Where to listen and read:**
+- Audio: https://podcasts.apple.com/podcast/id1821055332?i=1000736247308
+- Machine transcript: https://spoken.md/episode/dave-ricks-ceo-of-eli-lilly-on-glp-1s-and-1000736247308
+
+**Why it is worth the time.** Every document says executive transcripts were **not checked against audio**. Listening to these three timestamps would be the first audio check in the project. If you do it, the case documents stay as they are, and the report can say you did.
+
+| ID | Case wording | Listen at | Expected | Result |
+|---|---|---|---|---|
+| R2-29 | Ricks said the system "should be done by the end of the year" (MC §4 p. 3; AS §4.3, §7.3) | about 0:41 | "…well underway actually, should be done by the end of the year, but building a supercomputer on-prem for us…" | ☐ |
+| R2-30 | He knew of none from "the machine-driven discovery process, which is really machine plus human" that had yet reached the clinic (MC §5, p. 3; AS §4.2, p. 2) | about 1:37–2:45 | Also listen to the **context**: GLP-1 and hard-to-drug receptors. The case limits the remark to that context (error E33, fixed) | ☐ |
+| R2-31 | "And today, I don't know, I would estimate we might know 10 to 15 percent of human biology." (AS §4.2) | about 3:26 | Word-for-word match, including "I don't know" | ☐ |
+
+### Round 2: the announced-versus-demonstrated test
+
+R2-32 is a reading check of the case, not of a source. In Main Case §§4 and 7, confirm that:
+- the lab is described as planned;
+- the supercomputer is described as "is building", plus NVIDIA's "buildout" with no date;
+- TuneLab's data and privacy features are described as Lilly's claims.
+
+Also confirm that no sentence says any of these had produced a scientific or financial result.
+
+☐ Confirmed ☐ Found an overstatement (quote it).
+
+**Round 2 summary.** To be completed after the student records results.
