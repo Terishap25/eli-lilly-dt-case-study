@@ -8,11 +8,12 @@ Per `AGENTS.md`, these are material worth naming, not mistakes to hide.
 **Last updated**: 2026-12-13
 **Entries**: 1
 
-## Status as of setup (still true for company claims)
+## Status as of 2026-12-13
 
-**No AI errors have been caught yet, because no AI output has been checked yet.** Zero
-entries here means nothing has been examined. It does not mean the AI output is clean.
-The ChatGPT planning output (see `ai-usage-log.md`) has not been compared against any
+**No company-specific AI claim has been checked yet**, so there are no entries about the
+case content. One process error, E01, was caught in Claude's own logging. An empty
+section of this log means nothing has been examined there, not that the AI output is
+clean. The ChatGPT planning output (see `ai-usage-log.md`) has not been compared against any
 source. Its claims sit in `verification-matrix.md` as UNVERIFIED.
 
 Excluded from this log: **disagreements between the starter kit and the assignment**
