@@ -862,3 +862,55 @@ Ten research requirements:
   - Decide on the commit email.
   - Authorize publication and test the link in an incognito window.
 - **Verifier**: three independent AI sessions (not human). Author and corrector: this session.
+
+## Session 2026-12-14, 10:13 EST (start), Claude Code (Opus 5.5): final submission preparation
+
+- **Objectives**:
+  - Trim Additional Sources by about 350–400 words of redundant commentary and confirm the PDF is under 5,000 words.
+  - Run a targeted independent recheck of the trimmed document.
+  - Accept the remaining general background definitions.
+  - Prepare, but do not run, a Git-history email rewrite.
+  - Show the report draft, the Pledge and a submission checklist.
+  - List the six URLs that need a browser check.
+- **Tools**:
+  - Claude Code (Opus 5.5) in VS Code.
+  - Two fresh Claude subagents, used for verification.
+  - Python and Swift scratchpad tools, used for export and counting.
+- **Key prompt**: "The three substantive deliverables are approved. Resume from commit 19d91b8. Proceed with final submission preparation…"
+- **Major actions**:
+  - **Additional Sources trim** (commit 5eb9c9e):
+    - 381 words removed.
+    - Cuts: summary detail, duplicate notes, the timeline "Type" column and four timeline rows duplicating §5, repeated limitations, and shortened §8 annotations.
+    - Quotations unchanged.
+  - **Recheck 1** (`research/reverification-3-report-2026-12-14.md`, fresh AI subagent):
+    - No material findings; 8 minor, mostly small caveats the trim had removed.
+    - Findings 1–5 and 8 restored.
+    - Offsetting duplicate cuts made, and §7.2 turned into prose (commit 4273104).
+  - **Recheck 2** (`research/reverification-4-report-2026-12-14.md`, another fresh AI subagent):
+    - All six restorations landed; no new defects.
+    - Two minor losses left to the student: [A10] is no longer in the timeline, and the F13 ownership detail now appears only in the Supplement and the Registry.
+  - **Background definitions**: VD29 resolved, with the remaining items accepted as general background (D46).
+  - **Email rewrite**: procedure prepared in `research/git-email-rewrite-procedure.md`. Not executed.
+  - **Checklist**: `research/final-submission-checklist.md` written, with the six 403 URLs.
+  - **Two-page report**: "What I checked" relabelled as Claude's scripted checks, so it does not read as human verification. The supercomputer wording aligned with the case. The rechecks added.
+- **Useful outputs**:
+  - **Final net trim**: 397 words.
+  - **Additional Sources counts**:
+
+    | Measure | Words |
+    |---|---|
+    | Markdown, word tokens | 4,555 |
+    | Markdown, raw `wc -w` (inflated by table syntax) | 5,045 |
+    | PDF text, whitespace words | 4,883 |
+    | PDF text, word tokens | 4,803 |
+
+- **Corrections**:
+  - The first trim cut some caveats along with the repetition; the recheck caught this, and they were restored.
+  - The report draft attributed Claude's scripted checks to the student in the first person; corrected.
+- **Verification activities**:
+  - Scripted quote-span comparison after each round: 79/79 unchanged.
+  - ID resolution against §8.
+  - PDF re-export and text count.
+  - Two independent AI rechecks.
+  - All of this is AI verification, not human verification.
+- **Next steps (student)**: see `research/final-submission-checklist.md`.

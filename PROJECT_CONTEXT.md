@@ -23,7 +23,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Submission preparation (D45). Documents final-edited and AI-verified in three independent passes (not human). PDFs in `exports/` (provisional names). Remaining: student-only actions (report sections, Pledge, Canvas names, publication) and the Additional Sources word-count decision.
+**Phase**: Submission preparation (D45, D46). Documents final-edited and AI-verified in three independent passes plus a targeted AI recheck of the trimmed Additional Sources (not human). Additional Sources trimmed to 4,571 markdown words (PDF text 4,856). PDFs in `exports/` (provisional names). Remaining: student-only actions in `research/final-submission-checklist.md` (report sections, Pledge, Canvas names, email-history decision, publication, Canvas upload).
 
 **Documents** (required per assignment: Additional Sources, Main Case, Technical Supplement):
 - [~] Additional Sources: 4,853 word tokens (limit 3,000–5,000); F12–F14 added to the source list. Independent verification pending (VD19)

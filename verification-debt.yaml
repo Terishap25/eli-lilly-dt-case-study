@@ -15,7 +15,7 @@
 # Fields: id, claim, refs, status, blocks (what may not be written until resolved),
 # resolution (who can close it, and how).
 last_updated: "2026-12-14"  # independent verification and correction round
-document_debt_count: 10   # VD19-VD20 (Additional Sources), VD23-VD28 (Main Case), VD29-VD30 (Supplement); VD02, VD21, VD22 resolved
+document_debt_count: 9   # VD19-VD20 (Additional Sources), VD23-VD28 (Main Case), VD30 (Supplement); VD02, VD21, VD22, VD29 resolved
 items:
   - id: VD01
     claim: "Size of the NVIDIA co-innovation lab commitment: 'up to $1 billion' (A5) vs. reported 'will spend $1 billion' (A19, Reuters) and 'more than $1 billion' (A20, Fierce)"
@@ -213,9 +213,10 @@ items:
   - id: VD29
     claim: "Technical Supplement passages marked '(general background)': drug development stages (§2), machine learning, generative and foundation models (§3), discovery still subject to preclinical and clinical requirements (§7), and glossary definitions without a citation"
     refs: [case-study/Lilly_Technical_Supplement.md]
-    status: flagged  # largely resolved 2026-12-14
+    status: resolved  # 2026-12-14 (submission preparation): remaining items accepted by the student as general background (D46)
     blocks: "Presenting them as sourced"
-    resolution: "Written from general knowledge and marked in the text. Can be closed by citing an introductory FDA or textbook source, or accepted as background by the student. FINAL EDITING PASS (2026-12-14): lifecycle stages, phase purposes and sizes, IND and NDA requirements now cite FDA (F14); ML definition cites the FDA draft guidance (A13); foundation model and fine-tuning cite F01; GPU cites F13; capitalized cost cites F08/F09. Remaining items still marked (general background): generative models (§3), and glossary entries for agentic AI, dry/wet lab, incretin and target. Student to accept or source. 2026-12-14: remaining uncited background statements now marked (verification F09); BLA marked background (F08)"
+    resolution: "Written from general knowledge and marked in the text. Can be closed by citing an introductory FDA or textbook source, or accepted as background by the student. FINAL EDITING PASS (2026-12-14): lifecycle stages, phase purposes and sizes, IND and NDA requirements now cite FDA (F14); ML definition cites the FDA draft guidance (A13); foundation model and fine-tuning cite F01; GPU cites F13; capitalized cost cites F08/F09. Remaining items still marked (general background): generative models (§3), and glossary entries for agentic AI, dry/wet lab, incretin and target. Student to accept or source. 2026-12-14: remaining uncited background statements now marked (verification F09); BLA marked background (F08). SUBMISSION PREPARATION (2026-12-14): the student accepted the remaining items marked (general background) as general background definitions: generative models; cloud, national and owned compute; GPU-generation comparability; prospective testing; BLA; dry/wet lab; incretin; target. They stay marked in the text and are not presented as sourced. No new research (D46)"
+
   - id: VD30
     claim: "Lilly_Technical_Supplement.md as a whole: quotations, figures, attributions"
     refs: [case-study/Lilly_Technical_Supplement.md]
