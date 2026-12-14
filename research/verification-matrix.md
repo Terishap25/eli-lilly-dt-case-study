@@ -12,7 +12,7 @@ A claim can be well classified and completely unverified. A claim that a source
 contradicts keeps its classification. Do not merge the two columns.
 
 **Last updated**: 2026-12-14 (source-level verification; C23 added after follow-up)
-**Summary** (computed): 23 claims · PARTIAL 6 · SUPPORTED 2 · VERIFIED 15
+**Summary** (computed): 31 claims · PARTIAL 6 · SUPPORTED 3 · VERIFIED 22
 
 ---
 
@@ -87,6 +87,14 @@ MECHANISM claims, record which of these was verified.
 | C21 | Ricks publicly said AI science is at an early stage ("early innings… We don't have big breakthroughs") | ATTRIBUTION | SOURCE | VERIFIED (publisher transcript) | A11 | Claude Code 2026-12-14 | Not checked against audio. Quote exactly, disfluencies included, or paraphrase |
 | C22 | Q3 2025: revenue $17,600.8M (+54%); R&D $3,465.7M; FY25 guidance $63.0–63.5B | QUANT | SOURCE | VERIFIED | Q3 8-K Ex. 99.1 tables | Claude Code 2026-12-14 | — |
 | C23 | Thomas Fuchs is Lilly's SVP and chief AI officer, appointed in October 2024, and spoke publicly about Lilly's AI programme before 2026-01-12 | ROLE | SOURCE (student, D22) | PARTIAL | A3 (Lilly, 2025-10-28): "senior vice president and chief AI officer at Lilly"; A26 (pharmaphorum, 2024-10-09): first chief AI officer, role starting "later this month"; A25 (ICE, 2025-09-04) interview | Claude Code 2026-12-14 | Title and month VERIFIED. Exact announcement and effective dates unverified (VD08). Middle initial unverified. A25 is EDITED: indirect speech only |
+| C24 | The lab commitment is "up to $1 billion" over five years, joint with NVIDIA, for "talent, infrastructure and compute" | QUANT | SOURCE (A5) | VERIFIED (NVIDIA copy) | A5 body text | Claude Code 2026-12-14 | Split between the companies undisclosed. Lilly IR copy unread (VD02). Not an AI budget |
+| C25 | No independent benchmark supports "most powerful supercomputer owned and operated by a pharmaceutical company" | ABSENCE | SOURCE (A3) | SUPPORTED (none found) | A3 is the only source; A4, A18 not retrieved | Claude Code 2026-12-14 | Present as a corporate assertion |
+| C26 | TuneLab launched with 16 models (vendor) and "about a dozen startups" (Lilly's head of TuneLab, via press) | QUANT | SOURCE | VERIFIED (as attributed) | A2; A16 | Claude Code 2026-12-14 | Corporate assertions, not independent counts |
+| C27 | Published drug-discovery models can leak training-set membership: 23 of 859 molecules identified at zero false-positive rate in one model | MECHANISM | SOURCE | VERIFIED | F04 Results, example model (Fig. 5 text) | Claude Code 2026-12-14 | Published models, not TuneLab. AstraZeneca authors |
+| C28 | Industry cost-per-drug estimates: DiMasi $2,558M mean; Wouters $985.3M median / $1,335.9M mean; Sertkaya $879.3M mean; RAND $708M median / $1.31B mean | QUANT | SOURCE | VERIFIED (A14 abstract only) | A14, F07, F08, F09; `rd-cost-comparison.md` | Claude Code 2026-12-14 | Different bases: never average or present as a range |
+| C29 | Deloitte top-20 cohort forecast IRR 5.9% (3.8% excluding GLP-1s); cost per asset $2.23B | QUANT | SOURCE | VERIFIED | A27 (restricted PDF text) | Claude Code 2026-12-14 | Cohort membership unverified (VD18) |
+| C30 | No AI-related term appears in the transcribed Q3 2025 earnings call | ABSENCE | SOURCE | VERIFIED (transcript) | A30, script search | Claude Code 2026-12-14 | Transcript partly LLM-generated; not checked against the webcast |
+| C31 | The French competition authority named the sector's dependence on NVIDIA's CUDA software as a concern (June 28, 2024) | ATTRIBUTION | SOURCE | VERIFIED | F01 press release | Claude Code 2026-12-14 | Full opinion not read. Says nothing about Lilly's own switching costs (VD06) |
 
 ---
 
@@ -110,3 +118,4 @@ so they are kept out of the matrix count.
 |------|--------|----|
 | 2026-12-13 | Matrix created; C01–C14 entered as UNVERIFIED | Claude Code (setup session) |
 | 2026-12-14 | C01–C14 updated from retrieved sources; C15–C22 added. Statuses SUPPORTED (framing or absence-of-contrary) added | Claude Code |
+| 2026-12-14 | C24–C31 added from the Additional Sources draft (claims used there and not already in the matrix) | Claude Code (same session as the draft) |

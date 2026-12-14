@@ -417,3 +417,57 @@ Ten research requirements:
   - student checks the template "generated from" line;
   - student supplies the Canvas file names before export.
 - **Verifier**: author and verifier were the same session.
+
+## Session 2026-12-14, 01:00 EST (start), Claude Code (Opus 5.5): Additional Sources draft
+
+*Time source: Claude Code transcript timestamp of the student's prompt (06:00:59 UTC), converted to EST. The session continued after an automatic context compaction. End time: see the commit for this milestone. The commit time records when the work was saved, not when the session started.*
+
+- **Where we left off**: compliance milestone committed (f806e45); the student was asked to confirm having read READING_A_CASE.md.
+- **Objectives (student)**:
+  - confirm reading READING_A_CASE.md (the student confirmed it in the prompt);
+  - draft the Additional Sources document, target 4,000–4,500 words, with:
+    - all sources used, with URLs, dates and descriptions;
+    - quotations by theme;
+    - a quantitative table and a timeline;
+    - conflicting evidence, limitations and unresolved questions;
+    - the AI disclaimer.
+  - check the draft against the compliance checklist and run a claim-by-claim self-check;
+  - update the records; commit and push; stop before the Main Case.
+- **Tools**: Claude Code (Bash, file tools); the local Swift PDF extractor; Python scripts for tracing and counting. No web access was used in this session.
+- **Key prompt** (student): "I approve proceeding with the Additional Sources document … Prioritize quality and relevance rather than forcing all 45 registered sources into the document … Stop after Additional Sources and provide the complete document for my review." The prompt ended with a truncated word ("The").
+- **Major actions**:
+  - **Draft**: wrote `case-study/Lilly_Additional_Sources.md` with 32 of the 45 registered sources, chosen for relevance.
+    - Company-specific and industry evidence are separated.
+    - Every row and quotation carries an independence or claim-type label.
+    - [A25] (Fuchs) is in indirect speech; the [A10] machine-transcript convention is stated.
+  - **Word count**: the first draft ran to 5,456 words, above the PDF maximum of 5,000.
+    - Overlapping sections were condensed (§§1, 2, 6, 7.2, the front matter and the bibliography's unused list). No evidence item was removed.
+    - Final count: 4,963 words, counted by script, excluding URLs and markdown symbols.
+- **Verification activities**: all same-session (self-check).
+  - **Quotations**: 58 quoted spans in §§1–7 traced by script to the source files, including restricted copies. Five did not match at first, and all five were resolved by hand:
+    - two PDF ligature losses ("eld" for "field");
+    - one thin-space encoding difference;
+    - one capitalised heading;
+    - one phrase that was not a quotation, so its quotation marks were removed.
+  - **Figures**: 144 numeric tokens checked for presence in the source and research files; none missing. This shows each figure appears in a source, not that it is used in the right context.
+  - **Author names and titles**: author names, titles and the Huang title checked against the source texts. The 23-of-859 figure was checked in F04.
+  - **Claims**: claim-by-claim read of §§2, 6 and 7 against the sources. Three overstatements found and fixed (E23).
+  - **Compliance**: checked against PDF §2.3 and §2.3.3, and checklist rows R13, R23, R24, R37–R40 and R65.
+- **Corrections** (E18–E24, all caught before commit):
+  - author initials typed from memory (Jacobson, Mulcahy);
+  - MELLODDY date;
+  - the course name, assumed as "Digital Transformation";
+  - a hindsight leak in the cutoff note itself;
+  - overstated claims;
+  - a quote-tracing script that paired quotation marks across lines and reported 79 false mismatches.
+- **Useful outputs**:
+  - the draft document;
+  - matrix rows C24–C31;
+  - debt items VD19–VD21;
+  - updated compliance statuses (R13 DONE; R37–R40 DRAFTED).
+- **Not done**: no Main Case work. No independent verification.
+- **Next steps**: three decisions for the student:
+  - review and approve the Additional Sources document, or ask for changes;
+  - decide whether 4,963 words is acceptable against the 4,000–4,500 target (it is within the PDF's 3,000–5,000);
+  - then the Main Case opening options (R25).
+- **Verifier**: author and verifier were the same session.

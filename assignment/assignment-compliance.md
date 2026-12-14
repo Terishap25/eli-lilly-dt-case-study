@@ -45,7 +45,7 @@
 
 | ID | Requirement | PDF § / page | Type | Repository file / deliverable | Status | Evidence | Outstanding action | Approval? |
 |----|------|------|------|------|------|------|------|------|
-| R13 | **Read READING_A_CASE.md before drafting** (required reading, about 10 minutes) | §2.1, p. 6; §3.2.1, p. 10 | Required | Student | **STUDENT** | Not yet confirmed | **Student confirms personally having read it before Additional Sources drafting** | **Yes** |
+| R13 | **Read READING_A_CASE.md before drafting** (required reading, about 10 minutes) | §2.1, p. 6; §3.2.1, p. 10 | Required | Student | DONE | Student confirmed in session, 2026-12-14 01:00 EST: "I confirm that I have personally read READING_A_CASE.md" | — | **Yes** |
 | R14 | Research includes executive interviews | §2.2(1), p. 6 | Required | `sources/transcripts/` | DONE | A10, A11 (Ricks); A25 (Fuchs) | Rau's own interview optional (VD11) | No |
 | R15 | Research includes financial data (earnings reports, SEC filings, investor presentations) | §2.2(2), p. 6 | Required | `sources/financial/` | DONE | A12 (10-K FY2024 figures via SEC XBRL); Q3 (8-K Ex. 99.1). Full PDFs not saved: retrieval limitation, **not a blocker** (D29) | Optional: save PDFs (VD03) | No |
 | R16 | Research includes news coverage from credible business publications | §2.2(3), p. 6 | Required | `sources/news/` | DONE | A16 BioPharma Dive; F10 Semafor; F11 Fortune; A26 pharmaphorum. Reuters/Fierce (A19, A20) unretrieved | Optional: A19, A20 (VD01) | No |
@@ -55,8 +55,8 @@
 | R20 | Use Perplexity for research queries and source discovery | Prerequisites, p. 3; §2.2, p. 6 | Required on all paths | `ai-usage-log.md`; `research/perplexity-annotated-bibliography.pdf` | DONE | Perplexity bibliography (2026-12-14). Now at its usage limit (D25) | — | No |
 | R21 | Session log content (Cowork prompt): current date **and time**; a one-sentence summary of where the last session left off; plan; major actions, prompts, helpful output, corrections; closing entry | §2.2, p. 7 | Required for Cowork; adopted here as the standard | `ai-usage-log.md` | PARTIAL → corrected | Times added from transcript timestamps for every Claude Code session (2026-12-14). The pre-repository ChatGPT work is marked "Exact session time not recorded". **Past entries lack a one-line "where we left off" summary**: not reconstructed | All future entries follow R22 | No |
 | R22 | Future session entries: date, time, timezone, objectives, tools, prompts, major actions, useful outputs, corrections, verification activities, next steps | Student instruction implementing §2.2, p. 7 | Required (student standard) | `ai-usage-log.md` | ONGOING | First applied in the 2026-12-14 00:49 EST entry | — | No |
-| R23 | Write in order: Additional Sources → Main Case → Technical Supplement | §2.3, p. 7 | Required | `case-study/` | NOT STARTED | Additional Sources approved (D27) | Begin after R13 | **Yes** (R13) |
-| R24 | If a gap appears while writing, pause, find the source, add it to `sources/`, continue | §2.3, p. 7 | Required | Workflow | ONGOING | — | — | No |
+| R23 | Write in order: Additional Sources → Main Case → Technical Supplement | §2.3, p. 7 | Required | `case-study/` | IN PROGRESS | Additional Sources drafted first (`case-study/Lilly_Additional_Sources.md`, 2026-12-14); Main Case not started | Student approves Additional Sources before the Main Case | **Yes** (R13) |
+| R24 | If a gap appears while writing, pause, find the source, add it to `sources/`, continue | §2.3, p. 7 | Required | Workflow | ONGOING | Gaps found while drafting were recorded, not searched (Perplexity at its limit; D25): VD19–VD21 | — | No |
 | R25 | **Main Case:** offer 2–3 opening-scene options first; write section by section, pausing for feedback | §2.3 prompt, p. 7 | Required (prompt given) | `case-study/` | NOT STARTED | — | Present options for approval | **Yes** |
 | R26 | Main Case: named protagonist with background | §2.3.1(1), p. 7 | Required | Main Case | NOT STARTED (evidence ready) | Ricks: title verified (C02); background partly verified (C03) | Education unverified: use only verified background | No |
 | R27 | Main Case: compelling opening at a decision or tension | §2.3.1(2), p. 7 | Required | Main Case | NOT STARTED | Decision point 2026-01-12 (C10, D16) | — | **Yes** (R25) |
@@ -69,10 +69,10 @@
 | R34 | Supplement: competitive landscape | §2.3.2(2), p. 8 | Required | Technical Supplement | NOT STARTED (thin) | F10, F11 (Sanofi); B1 (NVIDIA's other partners). Other competitors absent | Use competitors' company releases as labelled COMPANY claims if needed | No |
 | R35 | Supplement: technology concepts or frameworks | §2.3.2(3), p. 8 | Required | Technical Supplement | NOT STARTED (evidence ready) | F02–F05, A13, A23 | — | No |
 | R36 | Supplement: glossary | §2.3.2(4), p. 8 | Required | Technical Supplement | NOT STARTED | — | — | No |
-| R37 | Additional Sources: all sources used, with URLs, dates and brief descriptions | §2.3.3(1), p. 8 | Required | Additional Sources | NOT STARTED (evidence ready) | `sources/Source_Registry.md` | — | No |
-| R38 | Additional Sources: key quotes by theme, with speaker attribution | §2.3.3(2), p. 8 | Required | Additional Sources | NOT STARTED | Quote sources and processing labels in the registry (ASR/EDITED rules apply) | — | No |
-| R39 | Additional Sources: data-points table with source references | §2.3.3(3), p. 8 | Required | Additional Sources | NOT STARTED (evidence ready) | `research/verification-matrix.md` | — | No |
-| R40 | Additional Sources: timeline of significant events | §2.3.3(4), p. 8 | Required | Additional Sources | NOT STARTED | — | — | No |
+| R37 | Additional Sources: all sources used, with URLs, dates and brief descriptions | §2.3.3(1), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DRAFTED (student review) | §8: 32 sources with original URLs, dates, brief descriptions, independence labels; 13 registered-but-unused listed | Student review | No |
+| R38 | Additional Sources: key quotes by theme, with speaker attribution | §2.3.3(2), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DRAFTED (student review) | §4: seven themes; 58 quoted spans traced by script to source files; speaker and title as printed; ASR/edited conventions stated | Independent check (VD19) | No |
+| R39 | Additional Sources: data-points table with source references | §2.3.3(3), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DRAFTED (student review) | §5: five tables (Lilly; clinical; cost of a drug; market; data protection), each row with source ID and MEASURED/FORECAST/ASSERTION label | Independent check (VD19) | No |
+| R40 | Additional Sources: timeline of significant events | §2.3.3(4), p. 8 | Required | `case-study/Lilly_Additional_Sources.md` | DRAFTED (student review) | §3: 24 dated events, 2016 to 2026-01-12, each with source ID | Student review | No |
 | R41 | Teaching Note | §2.3.4, p. 8 | **Optional, ungraded** | — | NOT STARTED (not planned) | — | Only if the student approves | **Yes** |
 | R42 | Verify: check every factual claim against sources; trace or remove | §2.4(1), p. 8 | Required | `/verify-all` report | NOT STARTED | Pre-drafting matrix (23 claims) | After drafting | No |
 | R43 | Verify: look for fabricated details | §2.4(2), p. 8 | Required | Verification report | ONGOING (pre-drafting) | Error log E01–E17 | After drafting | No |
@@ -80,7 +80,7 @@
 | R45 | Verify: document errors found, corrections and how key claims were verified | §2.4(4), p. 8 | Required | `research/ai-error-log.md`; `ai-usage-log.md` | ONGOING | 17 errors logged with corrections | — | No |
 | R46 | Complete VERIFICATION_PLEDGE.md (required self-assessment) | §2.4(5), p. 8; §3, p. 10; §3.1(3) | Required | `VERIFICATION_PLEDGE.md` | **STUDENT** | Not started | Claude prepares the evidence; **the student completes and signs it. Claude never signs** | **Yes** |
 | R47 | Claude Code users: run `/verify-all` | §2.4, p. 9 | Required | Verification report | NOT STARTED | — | After drafting. Disclose same-session verification | No |
-| R48 | Commit and push after each major stage; multiple commits showing iterative progress | §2.5, p. 9; §3.2.6 | Required | Git history | ONGOING | 7 commits pushed before this milestone (`git rev-list --count HEAD`); this milestone adds one | Continue | No |
+| R48 | Commit and push after each major stage; multiple commits showing iterative progress | §2.5, p. 9; §3.2.6 | Required | Git history | ONGOING | 8 commits pushed before this milestone (`git rev-list --count HEAD`); this milestone adds one | Continue | No |
 | R49 | Export PDFs with the AI methodology disclaimer; save in `exports/`; **name files as shown on the Canvas page** | §2.6, p. 9 | Required | `exports/` | NOT STARTED | — | **Student supplies the Canvas file names** | **Yes** (names) |
 | R50 | Two-page report (max) with header: name, date, company, DT initiative title, public repository link | §2.7, p. 9; §3.2.5 | Required | Two-page report PDF (Canvas) | NOT STARTED | — | Drafted from the logs; **the student's personal learning is the student's to write or confirm** | **Yes** |
 | R51 | Report §1 Case Study Quality: protagonist, initiative, tensions | §2.7(1), p. 9 | Required | Two-page report | NOT STARTED | — | — | **Yes** |
@@ -99,10 +99,10 @@
 | R59 | Submit deliverables per Canvas instructions: (1) two-page report PDF; (2) case PDF(s); (3) Pledge in the repo; (4) public repo with Main Case, Supplement, Additional Sources, AI usage log, README.md | §3, §3.1, p. 10 | Required | Canvas; GitHub | **STUDENT** | — | **Student confirms Canvas file names and steps** | **Yes** |
 | R60 | README.md present in the public repository | §3.1(4), p. 10 | Required | `README.md` | PARTIAL | The kit README is present; no case overview yet | Update with overview, document links, method and navigation before publication | No |
 | R61 | (Student instruction, supporting R56) Audit tracked files and git history for credentials, personal information and copyrighted full texts before publication | Student instruction (Phase 7) | Required by the student | Git history | NOT STARTED | `.gitignore` excludes `sources/_restricted/` and `assignment/*.pdf` | Run before R56 | No |
-| R62 | §3.2.1: read READING_A_CASE.md before drafting | p. 10 | Checklist | — | **STUDENT** | See R13 | — | **Yes** |
+| R62 | §3.2.1: read READING_A_CASE.md before drafting | p. 10 | Checklist | — | DONE | See R13 | — | **Yes** |
 | R63 | §3.2.2: named protagonist with real background and credentials | p. 11 | Checklist | Main Case | NOT STARTED | See R26 | — | No |
 | R64 | §3.2.2: compelling opening | p. 11 | Checklist | Main Case | NOT STARTED | See R27 | — | No |
-| R65 | §3.2.2: **at least 6 substantive, credible sources cited** | p. 11 | Checklist | All documents | Evidence ready | 32 retrieved and checked | Cite at least 6 in the documents | No |
+| R65 | §3.2.2: **at least 6 substantive, credible sources cited** | p. 11 | Checklist | All documents | DONE (Additional Sources) | 32 sources cited in the Additional Sources draft | Cite at least 6 in the Main Case too | No |
 | R66 | §3.2.2: specific numbers, dates and investment figures, **all verified** | p. 11 | Checklist | Main Case | NOT STARTED | Matrix VERIFIED rows | Use only verified figures | No |
 | R67 | §3.2.2: genuine strategic tensions | p. 11 | Checklist | Main Case | NOT STARTED | — | — | No |
 | R68 | §3.2.2: discussion questions that invite debate | p. 11 | Checklist | Main Case | NOT STARTED | — | — | No |
@@ -150,8 +150,8 @@
 
 | Blocks | Item | Why it is a real blocker |
 |---|---|---|
-| Drafting any document | **R13**: the student confirms having read READING_A_CASE.md | PDF §2.1: "required reading before you begin drafting" |
-| Main Case drafting order | R23: Additional Sources first | PDF §2.3 writing order |
+| ~~Drafting any document~~ | ~~**R13**~~: **cleared 2026-12-14** (student confirmed) | PDF §2.1: "required reading before you begin drafting" |
+| Main Case drafting order | R23: Additional Sources drafted 2026-12-14; **awaiting the student's approval** before the Main Case | PDF §2.3 writing order; student instruction |
 | Main Case opening | R25: student picks an opening option | PDF §2.3 Main Case prompt |
 | Submission | R46/R75 Pledge (student); R49 Canvas file names (student); R56–R57 publication (student); R59 Canvas steps (student) | Student-only actions named in the PDF |
 
