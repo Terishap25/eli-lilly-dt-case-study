@@ -2,7 +2,7 @@
 
 **Question (decision-log D11):** was this repository created from the course template named in the assignment (`RSilverAU/Agentic-AI-Case-Study-Development-Starter-Kit-Fall2026`), or from the upstream kit (`leifulstrup/Agentic-AI-Case-Study-Development-Starter-Kit`)?
 
-**Status: strong evidence for the course template. NOT CONFIRMED.** GitHub's "generated from" record has not been checked: the repository is private and Claude has no authenticated GitHub access. **Student to verify manually** (see the last section).
+**Status: CONFIRMED (2026-12-14).** After the student made the repository public, the GitHub API reported `template_repository: RSilverAU/Agentic-AI-Case-Study-Development-Starter-Kit-Fall2026`. GitHub's own record therefore shows the repository was generated from the course template, which agrees with the file-by-file comparison below. *(The earlier status, "strong evidence, not confirmed", applied while the repository was private.)*
 
 ## Earlier records
 
@@ -37,7 +37,7 @@
 
 **What it does not show:** how the repository was created. A clone or copy of the course template would produce the same files as "Use this template".
 
-## Student action (manual, about 1 minute)
+## Student action (manual, about 1 minute): no longer needed; confirmed above
 
 1. Open https://github.com/Terishap25/eli-lilly-dt-case-study while signed in.
 2. Under the repository name, look for **"generated from RSilverAU/Agentic-AI-Case-Study-Development-Starter-Kit-Fall2026"**.
