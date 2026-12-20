@@ -1124,3 +1124,7 @@ Ten research requirements:
   - The Pledge, `exports/`, Additional Sources and Technical Supplement are untouched.
   - Author and verifier were the same session.
 - **Open**: the Lilly IR links could not be confirmed live by script; they need a browser check. CI results on GitHub's servers may differ from local results.
+- **Follow-up (2026-12-19, from the transcript)**: the first CI run after the push passed Lint Markdown and failed Validate Links. The student pasted the job summary, which Claude could not read without signing in. All 11 failures came from bot-blocking of GitHub's cloud servers:
+  - FDA.gov redirected the runner to an "abuse-detection-apology" page, which returned 404;
+  - BioPharma Dive and claude.ai/code returned 403.
+  Every FDA and BioPharma Dive URL returned 200 from a normal connection. `.lycheeignore` now also skips www.fda.gov and biopharmadive.com, and the claude.ai rule was widened. FDA label files on accessdata.fda.gov are still checked.

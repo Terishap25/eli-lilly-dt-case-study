@@ -13,10 +13,20 @@
 # resolves to this page through doi.org.
 ^https://pubs\.acs\.org/
 # RAND (CloudFront), Perplexity and Claude (Cloudflare) return 403 to lychee,
-# sometimes only intermittently, but 200 to a browser.
+# sometimes only intermittently. RAND and Perplexity return 200 to a browser;
+# claude.ai/code also refuses browser-like scripted requests.
 ^https://www\.rand\.org/
 ^https://www\.perplexity\.ai/
-^https://claude\.ai/?$
+^https://claude\.ai/
+# Blocked only from GitHub's cloud servers (first seen in the 2026-12-20 CI run).
+# Each returned 200 from a normal connection on 2026-12-19.
+# FDA redirects cloud servers to an "abuse-detection-apology" page, which then
+# returns 404. The FDA label files on accessdata.fda.gov passed in CI and are
+# still checked.
+^https://www\.fda\.gov/
+# BioPharma Dive returns 403 to cloud servers.
+^https://www\.biopharmadive\.com/
+#
 # Truncated "https://www." in the verbatim TuneLab press-release copy
 # (sources/news/2025-09-09_Lilly-PRN_TuneLab-launch-release.md).
 ^https://www\.?/?$
