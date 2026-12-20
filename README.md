@@ -50,7 +50,7 @@ The case was researched, drafted and checked with **Claude Code (Opus 5.5)** in 
 
 ---
 
-# About the starter kit
+## About the starter kit
 
 ## Agentic AI Case Study Development Starter Kit
 
@@ -59,9 +59,7 @@ A starter kit for creating Harvard Business School (HBS)-style MBA case studies 
 [![Template Version](https://img.shields.io/badge/template-v4.5.0-blue)](TEMPLATE_VERSION)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
 
-
 ---
-
 
 > **Start here:** The **Assignment Instructions PDF** on Canvas defines what you must produce and how it is graded. If anything in this repository conflicts with it, the PDF governs. This README orients you to the repository and helps you choose a tool path; your quickstart covers the step-by-step mechanics.
 

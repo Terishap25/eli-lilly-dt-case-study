@@ -86,4 +86,3 @@ On January 12, 2026, the lab's work was "expected to begin in South San Francisc
 3. With no measured AI outcome yet, what milestones should Ricks use to judge the NVIDIA lab, and who should own them?
 4. Who should lead AI at Lilly: the CEO, the chief information and digital officer or the chief AI officer? What does Sanofi's approach suggest, and where does the comparison break down?
 5. The FDA's draft guidance leaves discovery-stage AI outside its scope. What validation standard should a company set for itself, and how would outsiders know it is being met?
-

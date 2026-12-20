@@ -10,7 +10,7 @@ retrieve, register, and score the sources below. Treat this as one reader's asse
 
 ---
 
-# Source Assessment Report
+## Source Assessment Report
 
 Generated: 2026-12-14
 Case: Eli Lilly and Company — AI-enabled drug discovery, TuneLab, AI computing infrastructure, and the Lilly–NVIDIA co-innovation lab

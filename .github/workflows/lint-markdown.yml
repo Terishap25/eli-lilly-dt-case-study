@@ -15,15 +15,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
 
+      # Pinned so a new rule release cannot turn the check red without a change here.
       - name: Install markdownlint-cli
-        run: npm install -g markdownlint-cli
+        run: npm install -g markdownlint-cli@0.48.0
 
       - name: Lint Markdown files
+        # Rule settings: .markdownlint.json. Files kept as-is: .markdownlintignore.
         run: markdownlint '**/*.md' --ignore node_modules --ignore .github

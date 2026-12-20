@@ -1,0 +1,22 @@
+# Links lychee must skip (one regular expression per line).
+# Each site below blocks automated requests. These are NOT broken links.
+# Checked 2026-12-19; recheck these by hand in a browser.
+#
+# SEC EDGAR returns 403 unless the request declares a contact in its
+# User-Agent. Both filings returned 200 when one was declared.
+^https://www\.sec\.gov/
+# Lilly investor-relations sites (Akamai) return 403 to all scripted requests,
+# including browser-like ones. Lilly's releases are also held in sources/news/.
+^https://investor\.lilly\.com/
+^https://lilly\.gcs-web\.com/
+# ACS Publications (Cloudflare) returns 403. The DOI 10.1021/acs.jcim.3c00799
+# resolves to this page through doi.org.
+^https://pubs\.acs\.org/
+# RAND (CloudFront), Perplexity and Claude (Cloudflare) return 403 to lychee,
+# sometimes only intermittently, but 200 to a browser.
+^https://www\.rand\.org/
+^https://www\.perplexity\.ai/
+^https://claude\.ai/?$
+# Truncated "https://www." in the verbatim TuneLab press-release copy
+# (sources/news/2025-09-09_Lilly-PRN_TuneLab-launch-release.md).
+^https://www\.?/?$

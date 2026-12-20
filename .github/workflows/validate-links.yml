@@ -16,16 +16,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Link Checker
-        uses: lycheeverse/lychee-action@v1
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
+          # Sites that block automated requests are listed, with reasons, in .lycheeignore.
+          lycheeVersion: v0.24.2
           args: >-
             --verbose
             --no-progress
             --accept 200,204,206,301,302,307,308
-            --exclude-mail
             --exclude "^https://github.com/\\[username\\]"
             --exclude "localhost"
             --exclude "127.0.0.1"

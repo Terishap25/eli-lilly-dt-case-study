@@ -664,7 +664,6 @@ Ten research requirements:
 - **Next steps**: student review of §4; student saves Lilly's 2026-01-12 PDF to close VD02; then Section 5.
 - **Verifier**: author and verifier were the same session.
 
-
 ## Session 2026-12-14, 09:26 EST (start), Claude Code (Opus 5.5): Main Case, Section 5
 
 *Time source: Claude Code transcript timestamp of the student's prompt (14:26:00 UTC), converted to EST.*
@@ -1091,3 +1090,37 @@ Ten research requirements:
 - **Layout adjustment, no text change**: the new sentence pushed the report's last line onto a third page. Because no other text could change, the report's top and bottom margins were reduced from 0.75 in to about 0.69 in (54 pt to 50 pt).
 - **Result**: 2 pages, no blank page, body text measured at 11.0 pt, repository link clickable.
 - **Not modified**: the reflection, the verification statement and attestations, the Main Case, the Technical Supplement and Additional Sources.
+
+### Continuation (2026-12-15, 09:56 EST, from the transcript timestamp): professor's tips email checked
+
+- **Objectives**: check the project against the professor's email of tips (use the 12/12 PDF; use current starter-kit documents; §3.2 checklist; §4 tips; rubric).
+- **Tools**: Claude Code (Opus 5.5); git; a fresh clone of the course template.
+- **Verification**:
+  - Every starter-kit file the project did not edit is byte-identical to the current course template (last updated 2026-12-12). The 8 edited files match the template's current versions as they were at repository creation.
+  - At 10:19 EST, the instructions PDF downloaded from Canvas was found byte-identical to the one used throughout.
+- **Result**: no changes. Reading the announcement and the Canvas page itself are the student's to confirm.
+
+### Continuation (2026-12-19, 20:36 EST, from the transcript timestamp): GitHub Actions failures fixed; screenshot evidence page
+
+- **Student instruction**: fix the repeatedly failing Lint Markdown and Validate Links workflows without changing academic content, findings, statistics, citations, PDFs or the Pledge; keep history; do not disable the workflows; show changes before committing. At 20:45 EST: approved, and asked to post the human-verified screenshots.
+- **Tools**: Claude Code (Opus 5.5); portable copies of markdownlint-cli 0.48.0 and lychee 0.24.2 in the session scratchpad; curl; the GitHub public API (full CI logs need sign-in, so both failures were reproduced locally).
+- **Root causes**:
+  - Lint: 235 violations. Among them, a real display defect: 22 rows of workbook Rounds 2–3 had a stray empty cell, so GitHub hid the "Student confirmed" results. Error-log rows E18–E24 and registry rows F12–F14 were missing cells.
+  - Links: 32 failures. Only one was a dead link: the old FDA drug-development address (404). One was a URL truncated inside a verbatim press release; 30 were sites blocking automated requests (SEC, Lilly IR, ACS, RAND, Perplexity, Claude).
+- **Changes**:
+  - Table cells realigned. Empty cells were inserted where values were missing, not invented.
+  - Extra blank lines and duplicate top-level headings fixed. The Main Case change is one trailing blank line only.
+  - The workbook's FDA link was updated, with the old address noted.
+  - Two lint rules (bare URLs, adjacent quotations) were turned off, because fixing them would rewrite citations.
+  - `.markdownlintignore` keeps the Pledge and two verbatim releases unchanged.
+  - `.lycheeignore` lists the bot-blocking sites with reasons.
+  - The link-check action was updated to v2.9.0 (lychee 0.24.2); checkout and setup-node were updated; markdownlint was pinned.
+  - New `research/human-verification-evidence/README.md` displays the 12 existing screenshots, each with the workbook checks that cite it.
+- **Corrections during the session**: Claude's first draft of the screenshot page called R2-07 student-confirmed. The workbook records it as pending (VD02), and this was corrected before committing.
+- **Verification**:
+  - Local lint and link checks both exit 0.
+  - Without the ignore file, only the three protected files fail. A planted error and a known dead URL still fail the checks.
+  - Ignoring pipes, `#` and whitespace, the text of every edited file is unchanged apart from the FDA link line.
+  - The Pledge, `exports/`, Additional Sources and Technical Supplement are untouched.
+  - Author and verifier were the same session.
+- **Open**: the Lilly IR links could not be confirmed live by script; they need a browser check. CI results on GitHub's servers may differ from local results.

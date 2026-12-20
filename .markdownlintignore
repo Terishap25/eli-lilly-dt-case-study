@@ -1,0 +1,10 @@
+# Files markdownlint must not reformat (read automatically by markdownlint-cli).
+#
+# Signed attestation: the signature line uses underscores, which trip the
+# emphasis rules (MD049/MD050). The signed text must not be changed.
+VERIFICATION_PLEDGE.md
+#
+# Verbatim press-release copies. Their tabs and spacing come from the
+# original text and are kept as retrieved.
+sources/news/2025-09-09_Lilly-PRN_TuneLab-launch-release.md
+sources/news/2026-01-12_NVIDIA-Lilly_co-innovation-lab-release.md
